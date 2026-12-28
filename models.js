@@ -48,12 +48,41 @@
       `<li><b>${esc(k)}.</b> ${esc(t.options[k])}</li>`
     ).join("");
     return `<div class="transfer-box">` +
-      `<div class="transfer-head">未见检验 · 不是 404 原题</div>` +
+      `<div class="transfer-head">学习内新例 · 不是独立验证材料</div>` +
       `<p class="transfer-q">${esc(t.q)}</p>` +
       `<ul class="transfer-options">${opts}</ul>` +
       `<details><summary>先自己选，点开看答案与解释</summary>` +
       `<div class="transfer-answer"><b>答案：${esc(t.answer)}</b>　${esc(t.explanation || "")}</div>` +
       `</details>` +
+    `</div>`;
+  }
+
+  function judgeHtml(model) {
+    const rows = (model.judge || []).map(([label, text]) =>
+      `<div class="judge-row"><b>${esc(label)}</b><span>${esc(text)}</span></div>`
+    ).join("");
+    return rows ? `<div class="model-judge"><h4>判联拆解</h4>${rows}</div>` : "";
+  }
+
+  function systemHtml(model) {
+    if (!model.system_ask) return "";
+    return `<div class="model-system">` +
+      `<h4>系统挂接</h4>` +
+      `<p class="system-ask">${esc(model.system_ask)}</p>` +
+      `<div class="system-branches">` +
+        `<span><b>同化</b> 旧模型能解释，新术语挂上去</span>` +
+        `<span><b>顺应</b> 旧模型解释不了，且旧模型本身要改</span>` +
+        `<span><b>补零件</b> 方向对，只缺一个条件</span>` +
+      `</div>` +
+    `</div>`;
+  }
+
+  function languageHtml(model) {
+    const terms = (model.terms || []).map(t => `「${esc(t)}」`).join("");
+    if (!terms) return "";
+    return `<div class="model-language"><h4>语言路径</h4>` +
+      `<p><b>符号 → 含义</b>：看到 ${terms}，不看图说出其位置、关系或功能。</p>` +
+      `<p><b>图 / 含义 → 符号</b>：遮住名称，用图或功能描述说出这些术语。</p>` +
     `</div>`;
   }
 
@@ -73,14 +102,17 @@
       `<p class="model-lead">${esc(model.lead)}</p>` +
       `<div class="model-io"><b>输入 / 输出</b>${esc(model.io)}</div>` +
       `<div class="model-figures" data-count="${(model.images || []).length}">${figures}</div>` +
+      `<div class="model-observe"><h4>三例先看</h4><p class="observe-prompt">先别看规则：这三个例子有什么共同的结构关系？</p><ul>${examples}</ul></div>` +
       `<div class="model-grid">` +
         `<div class="model-rules"><h4>模型规则</h4><ul>${rules}</ul></div>` +
-        `<div class="model-notes">` +
-          `<div class="model-note example"><h4>正例</h4><ul>${examples}</ul></div>` +
-          `<div class="model-note contrast"><h4>对比 / 反例</h4><p>${esc(model.contrast || "")}</p></div>` +
-        `</div>` +
+        `<div class="model-note contrast"><h4>对比 / 反例</h4><p>${esc(model.contrast || "")}</p></div>` +
       `</div>` +
       transferHtml(model.transfer) +
+      `<div class="model-training">` +
+        judgeHtml(model) +
+        systemHtml(model) +
+        languageHtml(model) +
+      `</div>` +
       `<details class="model-memory"><summary>记忆层：${chunkCount} 个组块 · ${modelQuestionCount(model)} 题（点击展开）</summary>` +
         `<div class="chunk-chips">${chunkChips(model)}</div>` +
       `</details>` +

@@ -27,6 +27,7 @@
       <a href="chunks.html">组块记忆</a>
       <a href="study.html">今日带背</a>
       <a href="#path">学习路径</a>
+      <a href="#seven">七维补全</a>
       <a href="#maps">系统地图</a>
       <a href="#models">模型索引</a>
     </nav>
@@ -48,6 +49,7 @@
         <div class="learn-cta">
           <a class="btn primary" href="#models">从模型 01 开始</a>
           <a class="btn" href="chunks.html">去组块记忆</a>
+          <a class="btn" href="validation.html">独立验证卷</a>
           <a class="btn" href="exports/系统解剖学1_404题_模型先行图解手册.pdf" download>下载图解手册 PDF</a>
         </div>
       </div>
@@ -100,7 +102,7 @@
         <article class="path-step">
           <span class="mono">05 / 存入</span>
           <h3>新情境 → 404</h3>
-          <p>先做未见检验；能输出后，再回到 66 组块、404 原题和间隔重复。</p>
+          <p>先做学习内新例；独立验证用另卷；能输出后，再回到 66 组块、404 原题和间隔重复。</p>
         </article>
       </div>
 
@@ -119,9 +121,33 @@
       </div>
     </section>
 
-    <section class="study-section section-alt" id="maps" aria-labelledby="mapsTitle">
+    <section class="study-section" id="seven" aria-labelledby="sevenTitle">
       <header class="section-head">
         <span class="section-index">02</span>
+        <div class="section-copy">
+          <h2 id="sevenTitle">七维补全：这次补了什么</h2>
+          <p>上一版只有模型图解和组块；这一版把方向、判联、系统、语言、复用、内隐、原创逐项落到任务。七维不要求同时上，先挑当前最卡的两项。</p>
+        </div>
+        <span class="section-aside mono">7 DIMENSIONS</span>
+      </header>
+      <div class="seven-grid">
+        <article class="seven-card"><span class="mono">方向</span><h3>三例先看，规则后置</h3><p>每个模型先给 3 个正例，再看规则，再做对比和新例；不再先塞结论。</p></article>
+        <article class="seven-card"><span class="mono">判联</span><h3>输入 / 输出 / 联结</h3><p>每个模型拆成 3 行：输入判别、输出判别、联结规则，分别自问。</p></article>
+        <article class="seven-card"><span class="mono">系统</span><h3>先问旧模型接不接</h3><p>每个模型前加“你原来怎么解释？”；再分同化、顺应、补零件。</p></article>
+        <article class="seven-card"><span class="mono">语言</span><h3>符号→含义，含义→符号</h3><p>每个模型给两条术语任务：看术语说结构，看图/功能说术语。</p></article>
+        <article class="seven-card"><span class="mono">复用</span><h3>六级阶梯</h3><p>识记 → 嫁接 → 冲突 → 组合 → 创造 → 延伸；在模型之后单独练。</p></article>
+        <article class="seven-card"><span class="mono">内隐</span><h3>识图热身（不冒充达标）</h3><p>用模型图做快速识图/术语反应；真正的自动化需要长期重复。</p></article>
+        <article class="seven-card"><span class="mono">原创</span><h3>创验挑战</h3><p>自己改条件、写新情境题；本课程主线仍是继承，原创作为加练。</p></article>
+      </div>
+      <div class="seven-note">
+        <span class="mono">独立验证</span>
+        <p>“未见检验”放在模型页里，只算学习中的新例。真正验证用另一份不展示的 <a href="validation.html">独立验证卷</a>；不要先翻答案。</p>
+      </div>
+    </section>
+
+    <section class="study-section section-alt" id="maps" aria-labelledby="mapsTitle">
+      <header class="section-head">
+        <span class="section-index">03</span>
         <div class="section-copy">
           <h2 id="mapsTitle">四张系统模型地图</h2>
           <p>先看系统级思维导图：每一支是模型入口，不是要背的目录；看完再进入具体模型。</p>
@@ -150,10 +176,10 @@
 
     <section class="study-section" id="models" aria-labelledby="modelsTitle">
       <header class="section-head">
-        <span class="section-index">03</span>
+        <span class="section-index">04</span>
         <div class="section-copy">
           <h2 id="modelsTitle">模型索引</h2>
-          <p>每个模型：输入输出、结构图、模型规则、正例/反例、未见检验。图可点开放大；下方是可回到记忆层的组块。</p>
+          <p>每个模型：结构图、三例先看、模型规则、对比/反例、判联拆解、系统挂接、语言路径。图可点开放大；下方是记忆组块。</p>
         </div>
         <span class="section-aside mono">MODEL INDEX</span>
       </header>
@@ -161,14 +187,52 @@
       <div class="model-filter" id="modelFilter" role="group" aria-label="模型筛选"></div>
       <div class="result-bar">
         <span id="modelResultCount">正在读取模型…</span>
-        <span class="microcopy">先做“未见检验”，再看答案；不要只看图片和规则</span>
+        <span class="microcopy">先看三例，再看规则；独立验证在学完模型后另做</span>
       </div>
       <div id="modelList"></div>
+
+      <div class="validation-band">
+        <div>
+          <span class="mono">HOLDOUT / NOT IN MODEL PAGES</span>
+          <h3>独立验证卷</h3>
+          <p>11 道未见情境，题面不放在模型页；学完模型后限时独立完成。答案在另一页。</p>
+        </div>
+        <a class="btn primary" href="validation.html">打开验证卷 →</a>
+      </div>
+
+      <div class="reuse-wrap" id="reuse">
+        <header class="section-head compact-head">
+          <span class="section-index">7</span>
+          <div class="section-copy">
+            <h2>复用阶梯：同一模型的六种用法</h2>
+            <p>复用不是“再做一遍”；按六阶走，直到能创造和延伸。</p>
+          </div>
+          <span class="section-aside mono">REUSE LADDER</span>
+        </header>
+        <div class="reuse-grid">
+          <article class="reuse-card"><span class="mono">01 识记</span><h3>原题重现</h3><p>背本模型对应的组块与 404 原题；用带背页按间隔重复。</p></article>
+          <article class="reuse-card"><span class="mono">02 嫁接</span><h3>同构新例</h3><p>做模型页内的新例，再去做独立验证卷；把旧模型挂到新情境。</p></article>
+          <article class="reuse-card"><span class="mono">03 冲突</span><h3>反例回归</h3><p>找反例或边界例，先让旧模型解释，再看冲突在哪里。</p></article>
+          <article class="reuse-card"><span class="mono">04 组合</span><h3>模型拼接</h3><p>把两个模型组合：如心泵 M05 + 门静脉 M06；脊髓 M07 + 通路 M11。</p></article>
+          <article class="reuse-card"><span class="mono">05 创造</span><h3>自己出题</h3><p>改一个条件，写一道新情境题：输入、输出、规则、答案都写清。</p></article>
+          <article class="reuse-card"><span class="mono">06 延伸</span><h3>换结构/换系统</h3><p>换一个器官或系统，看同一模型是否还成立；例如泵与通道模型。</p></article>
+        </div>
+        <div class="implicit-card" id="implicit">
+          <span class="mono">内隐 / 自动化</span>
+          <h3>识图热身，不冒充长期自动化</h3>
+          <p>本材料主目标是文字选择题，内隐不是主轴。额外练法：每天拿模型页 5 张图，30 秒内看图说名称/结构，再看图注；重复到不假思索。真正的内隐自动化需要长期重复，单靠这份材料不宣称达标。</p>
+        </div>
+        <div class="create-card">
+          <span class="mono">创验挑战 / 原创</span>
+          <h3>自己出一道未见情境题</h3>
+          <p>任选一个模型，改一个条件（结构、平面、方向、血管、神经、压力），写出新题的四项：输入、预测输出、规则、答案。再补一条解释：为什么旧模型能解释，或者为什么需要修正。完成后可作为自己的“原创”练习。</p>
+        </div>
+      </div>
     </section>
 
     <section class="study-section section-alt memory-bridge" id="memory" aria-labelledby="memoryTitle">
       <header class="section-head">
-        <span class="section-index">04</span>
+        <span class="section-index">05</span>
         <div class="section-copy">
           <h2 id="memoryTitle">模型之后，才是记忆层</h2>
           <p>模型层负责理解和迁移；记忆层负责把 404 道原题、考试原题稳定提取出来。两层别混。</p>

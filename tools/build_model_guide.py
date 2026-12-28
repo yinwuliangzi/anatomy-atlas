@@ -101,16 +101,16 @@ def model_with_images(doc, model, page_break):
     p = doc.add_paragraph()
     tight(p, 7, 2, 1.05)
     p.paragraph_format.keep_with_next = True
+    add_plain(p, "三例先看（先别读规则，试着找共同结构）", size=9.0, bold=True, color=GREEN)
+    for ex in model.get("examples", []):
+        bullet(doc, ex, size=8.8, after=1.8)
+
+    p = doc.add_paragraph()
+    tight(p, 7, 2, 1.05)
+    p.paragraph_format.keep_with_next = True
     add_plain(p, "模型规则", size=9.0, bold=True, color=GREEN)
     for rule in model.get("rules", []):
         bullet(doc, rule, size=8.8, after=2.0)
-
-    p = doc.add_paragraph()
-    tight(p, 6, 2, 1.05)
-    p.paragraph_format.keep_with_next = True
-    add_plain(p, "正例", size=9.0, bold=True, color=GREEN)
-    for ex in model.get("examples", []):
-        bullet(doc, ex, size=8.8, after=1.8)
 
     p = doc.add_paragraph()
     tight(p, 5, 3, 1.15)
@@ -124,7 +124,44 @@ def model_with_images(doc, model, page_break):
             if k in t.get("options", {}):
                 lines.append(f"{k}. {t['options'][k]}")
         lines.append(f"答案：{t['answer']}　{t.get('explanation', '')}")
-        add_callout(doc, "未见检验（不是 404 原题）：", lines, fill="#FBEFEC", border="#D9B4A8", title_color=RED)
+        add_callout(doc, "学习内新例（不是独立验证）：", lines, fill="#FBEFEC", border="#D9B4A8", title_color=RED)
+
+    # 判联拆解
+    p = doc.add_paragraph()
+    tight(p, 5, 2, 1.05)
+    p.paragraph_format.keep_with_next = True
+    add_plain(p, "判联拆解", size=9.0, bold=True, color=GREEN)
+    for label, text in model.get("judge", []):
+        p = doc.add_paragraph()
+        p.paragraph_format.left_indent = Cm(0.4)
+        tight(p, 0, 1.8, 1.2)
+        add_plain(p, f"{label}：", size=8.4, bold=True, color=GREEN_2)
+        add_plain(p, text, size=8.4, color=BODY)
+
+    if model.get("system_ask"):
+        p = doc.add_paragraph()
+        tight(p, 5, 2, 1.05)
+        p.paragraph_format.keep_with_next = True
+        add_plain(p, "系统挂接", size=9.0, bold=True, color=GREEN)
+        p = doc.add_paragraph()
+        tight(p, 0, 2, 1.2)
+        add_plain(p, "先问：" + model["system_ask"], size=8.4, color=BODY)
+        p = doc.add_paragraph()
+        tight(p, 0, 2, 1.2)
+        add_plain(p, "同化：能挂上；顺应：旧模型有错，需要重建；补零件：方向对，只缺一个条件。", size=8.2, color=MUTED)
+
+    if model.get("terms"):
+        p = doc.add_paragraph()
+        tight(p, 5, 2, 1.05)
+        p.paragraph_format.keep_with_next = True
+        add_plain(p, "语言路径", size=9.0, bold=True, color=GREEN)
+        terms = "".join(f"「{x}」" for x in model["terms"])
+        p = doc.add_paragraph()
+        tight(p, 0, 2, 1.2)
+        add_plain(p, f"符号→含义：看到{terms}，不看图说出位置、关系或功能。", size=8.4, color=BODY)
+        p = doc.add_paragraph()
+        tight(p, 0, 2, 1.2)
+        add_plain(p, "图/含义→符号：遮住名称，用图或功能描述说出这些术语。", size=8.4, color=BODY)
 
     chunk_text = "、".join(model.get("chunks", []))
     p = doc.add_paragraph()
@@ -273,6 +310,53 @@ def maps(doc):
         add_plain(cap, f"{title}｜{sub}", size=8.4, color=MUTED)
 
 
+def seven_extra(doc):
+    add_heading(doc, "七维补全：复用、内隐、原创与独立验证", 1, page_break_before=True)
+    para(doc, "每个模型已经补了方向（三例前置）、判联（三行自问）、系统（旧模型挂接）和语言（符号两条路径）。这一节补复用、内隐、原创，并把验证材料移出模型页。", 9.6, after=6)
+    add_callout(doc, "七维在这本手册中的位置：", [
+        "方向：每个模型先“三例先看”，再“模型规则”。",
+        "判联：每个模型都拆成输入判别、输出判别、联结三行。",
+        "系统：每个模型都问“你原来怎么解释”，分同化/顺应/补零件。",
+        "语言：每个模型都有“符号→含义”和“图/含义→符号”两条任务。",
+        "复用：本节六级阶梯；内隐：本节热身；原创：本节创验挑战。",
+    ])
+
+    add_heading(doc, "复用阶梯", 2)
+    rows = [
+        ["01 识记", "本模型对应的 66 组块与 404 原题；用带背页按间隔重复。"],
+        ["02 嫁接", "做模型页内的学习新例，再做独立验证卷；把旧模型挂到新情境。"],
+        ["03 冲突", "找反例或边界例，先让旧模型解释，再看冲突在哪里。"],
+        ["04 组合", "把两个模型拼起来：例如心泵 M05 + 门静脉 M06；脊髓 M07 + 通路 M11。"],
+        ["05 创造", "改一个条件，自己写一道新情境题：输入、输出、规则、答案都写清。"],
+        ["06 延伸", "换一个器官或系统，看同一模型是否成立；例如泵、通道、压力模型。"],
+    ]
+    t = doc.add_table(rows=0, cols=2)
+    set_table_width(t, [3.0, 14.0])
+    set_table_borders(t, color=GREEN_BORDER, size=4, inside=True)
+    for form, task in rows:
+        r = t.add_row(); set_cant_split(r)
+        for i, val in enumerate((form, task)):
+            c = r.cells[i]
+            set_cell_margins(c, 50, 50, 70, 70)
+            p = c.paragraphs[0]; tight(p, 0, 0, 1.08)
+            add_plain(p, val, size=8.6, bold=(i == 0), color=BODY)
+
+    add_callout(doc, "内隐 / 自动化：", [
+        "本材料的主目标是文字选择题，内隐不是主轴。",
+        "热身：每天拿模型页 5 张图，30 秒内看图说名称/结构，再看图注；重复到不假思索。",
+        "真正的内隐自动化需要长期重复；单靠这本手册不宣称达标。",
+    ], fill="#FBF4E7", border="#DCC39A", title_color=GOLD)
+
+    add_callout(doc, "原创 / 创验挑战：", [
+        "任选一个模型，改一个条件（结构、平面、方向、血管、神经、压力），写出新题四项：输入、预测输出、规则、答案。",
+        "补一条解释：旧模型为什么能解释，或者为什么需要修正。完成后作为自己的原创练习。",
+        "本课程主线是继承现成模型；原创作为加练，不替代 404 原题记忆。",
+    ], fill="#FBEFEC", border="#D9B4A8", title_color=RED)
+
+    para(doc, "独立验证卷（题面不放在模型页）：https://yinwuliangzi.github.io/anatomy-atlas/validation.html", 9.0, color=RED, after=3)
+    para(doc, "答案页：https://yinwuliangzi.github.io/anatomy-atlas/validation-key.html", 9.0, color=GREEN_2, after=3)
+
+
 def memory_bridge(doc):
     add_heading(doc, "模型之后，才是记忆层", 1, page_break_before=True)
     para(doc, "模型层负责理解和迁移；记忆层负责把 404 道原题、考试原题稳定提取出来。两层不要混。", 9.8, after=5)
@@ -280,11 +364,12 @@ def memory_bridge(doc):
     add_callout(doc, "两个入口：", [
         "组块页：66 个组块；每题恰好归入一个组块；每个组块带块心、来源和原题组。",
         "带背页：新题配额 + 到期复习 + 错题回炉；3 次答对记为已掌握。",
-        "验收：404 道原题闭卷、乱序、混合系统；模型层另用未见情境检验。",
+        "验收：404 道原题闭卷、乱序、混合系统；模型层另做独立验证卷。",
     ])
     para(doc, "在线模型页：https://yinwuliangzi.github.io/anatomy-atlas/models.html", 8.8, color=GREEN_2, after=2)
     para(doc, "在线组块页：https://yinwuliangzi.github.io/anatomy-atlas/chunks.html", 8.8, color=GREEN_2, after=2)
     para(doc, "在线带背页：https://yinwuliangzi.github.io/anatomy-atlas/study.html", 8.8, color=GREEN_2, after=2)
+    para(doc, "独立验证卷：https://yinwuliangzi.github.io/anatomy-atlas/validation.html", 8.8, color=GREEN_2, after=2)
 
 
 def build():
@@ -295,6 +380,7 @@ def build():
     maps(doc)
     for m in MODELS["models"]:
         model_with_images(doc, m, page_break=True)
+    seven_extra(doc)
     memory_bridge(doc)
     out = BASE / "exports" / "系统解剖学1_404题_模型先行图解手册.docx"
     doc.save(out)
