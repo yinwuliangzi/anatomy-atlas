@@ -4,7 +4,8 @@
 
 ## 打开方式
 
-- **在线地址（GitHub Pages）**：https://yinwuliangzi.github.io/anatomy-atlas/
+- **在线题库（GitHub Pages）**：https://yinwuliangzi.github.io/anatomy-atlas/
+- **404 题理解带背页**：https://yinwuliangzi.github.io/anatomy-atlas/study.html
 - **本地预览**：http://127.0.0.1:8765/
 - 或双击 `启动题库.bat`（会启动本地静态服务并打开页面）。
 - 单文件离线版：`系统解剖学题库_单文件.html`，CSS/JS/数据全部内嵌，不需要服务器，直接双击即可打开。
@@ -19,9 +20,14 @@
 - **刷题**：范围可选全部、系统解剖学 1、单个系统、单个小练、错题本、收藏；题量 10 / 20 / 50 / 100 / 全部；顺序或随机；选完即判，答错自动进错题本；进度可续。
 - **背题**：先回想再揭晓；会了标掌握，不会进错题本；进度可续。
 - **错题本 / 收藏**：错题本、收藏夹用于本地保存；可一键刷这一组、背这一组、导出；答对会移出错题本，背题标“会了”会移出错题本并记为已掌握。
+- **404 理解带背（按《学习诊断器 v4.0》设计）**：
+  - 学习诊断：期末考试考 404 道原题 → 记忆任务；理解是编码钩子，遮答案回忆是主线。
+  - 学习地图：四系统骨架、13 套小练分布、易混对比例。
+  - 今日带背：新题配额 + 到期复习；错题本轮末尾再出现一次；按 1、2、4、7、15、30 天间隔排期。
+  - 进度独立保存在 `anatomy-study-v1`；配 `系统解剖学1_404题_理解带背讲义.pdf`。
 - **导出**：
   - 整本 493 题：PDF（含答案解析 / 自测卷）、DOCX、CSV 直接下载。
-  - 系统解剖学 1（404 题）：PDF（含答案解析 / 自测卷）、DOCX、CSV 直接下载。
+  - 系统解剖学 1（404 题）：PDF（含答案解析 / 自测卷）、DOCX、CSV、理解带背讲义 PDF 直接下载。
   - 当前筛选结果：CSV / Word (.doc) / Markdown / JSON，可切换“含答案解析 / 仅题目”；还能打印 / 另存为 PDF。
   - 错题本、收藏：CSV / Word。
 - **本地保存**：错题、收藏、掌握状态、刷题/背题进度保存在浏览器 `localStorage`；换浏览器或清缓存会丢失，可在导出区下载后留档。
@@ -45,12 +51,17 @@
 ## 目录
 
 ```
-index.html                 页面
-styles.css                 纸本图谱风格样式
+index.html                 题库页
+study.html                 404 题理解带背页
+styles.css / study.css     纸本图谱风格与带背页样式
 app.js                     检索、刷题、背题、错题本、导出逻辑
+study.js                   带背页：学习诊断渲染、地图、SRS 队列
 data/anatomy-data.js       493 题数据（含系统/小练归属、解析与注记）
 data/anatomy-data.json     同上的纯 JSON
+data/study-content.js      带背页的骨架、对比例、流程内容
+data/study-content.json    同上内容的 JSON 源
 exports/                   已排版 PDF / DOCX / CSV 直下文件
+tools/build_study_guide.py 带背讲义生成器（python-docx）
 启动题库.bat               本地起静态服务并打开页面
 ```
 

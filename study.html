@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="系统解剖学1 · 404题理解带背：先理解骨架，再遮答案回忆，按间隔复习。">
+  <title>404 带背 · 先理解再背</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231b1915'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-style='italic' fill='%23fbf7ed'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="study.css">
+</head>
+<body class="study-page">
+  <a class="skip-link" href="#srs">跳到今日带背</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="seal" aria-hidden="true">A</span>
+      <span class="brand-text">
+        <strong>ANATOMY ATLAS</strong>
+        <em>系统解剖学1 · 404带背</em>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="学习导航">
+      <a href="index.html">题库</a>
+      <a href="#diagnosis">诊断</a>
+      <a href="#srs">今日带背</a>
+      <a href="#map">理解地图</a>
+      <a href="#contrasts">对比例</a>
+      <a href="#flow">流程</a>
+      <a class="nav-strong" href="exports/系统解剖学1_404题_理解带背讲义.pdf" download>讲义 PDF</a>
+    </nav>
+    <div class="header-meta"><i></i><span>本地保存</span></div>
+  </header>
+
+  <main>
+    <section class="learn-hero" id="top">
+      <div class="learn-hero-copy">
+        <p class="eyebrow" id="heroEyebrow">SYSTEMATIC ANATOMY 1 × 404</p>
+        <h1><span id="heroTitle">先理解，</span><br><em id="heroTitleEm">再把它背出来。</em></h1>
+        <p class="lead" id="heroLead"></p>
+        <div class="learn-stats">
+          <div><strong>404</strong><span>道原题</span></div>
+          <div><strong>4</strong><span>个系统</span></div>
+          <div><strong>13</strong><span>套小练</span></div>
+          <div><strong id="masteredStat">0</strong><span>已掌握</span></div>
+        </div>
+        <div class="learn-cta">
+          <a class="btn primary" href="#srs">开始今日带背</a>
+          <a class="btn" href="#map">先看理解地图</a>
+        </div>
+      </div>
+
+      <aside class="learn-diagnosis">
+        <div class="query-top">
+          <span class="mono">LEARNING DIAGNOSIS</span>
+          <span class="status-pill">记忆任务</span>
+        </div>
+        <h2 id="diagnosisCardTitle">记忆任务</h2>
+        <dl id="diagnosisRows"></dl>
+        <p class="diagnosis-note" id="diagnosisNote"></p>
+      </aside>
+    </section>
+
+    <section class="study-section" id="diagnosis" aria-labelledby="diagnosisTitle">
+      <header class="section-head">
+        <span class="section-index">01</span>
+        <div class="section-copy">
+          <h2 id="diagnosisTitle">先看懂这张学习诊断</h2>
+          <p>按《学习诊断器 v4.0》的思路：先分清“记忆”还是“渐构”，再决定用什么材料、怎么练。</p>
+        </div>
+        <span class="section-aside mono">WHY MEMORIZE</span>
+      </header>
+      <div id="diagnosisBody"></div>
+    </section>
+
+    <section class="study-section section-alt" id="srs" aria-labelledby="srsTitle">
+      <header class="section-head">
+        <span class="section-index">02</span>
+        <div class="section-copy">
+          <h2 id="srsTitle">今日带背</h2>
+          <p>主线：看原题 → 遮住答案先选 → 再看解析。新题按每天配额，到期题按间隔自动排进来。</p>
+        </div>
+        <span class="section-aside mono">RETRIEVAL / 1-2-4-7-15</span>
+      </header>
+
+      <div class="srs-dashboard">
+        <div class="srs-stats" aria-label="带背统计">
+          <div><strong id="statNew">404</strong><span>未见面</span></div>
+          <div><strong id="statDue">0</strong><span>今日到期</span></div>
+          <div><strong id="statLearning">0</strong><span>学习中</span></div>
+          <div><strong id="statMastered">0</strong><span>已掌握</span></div>
+          <div><strong id="statWrong">0</strong><span>错题</span></div>
+        </div>
+        <div class="srs-controls">
+          <label class="inline-field">每天新题
+            <select id="newPerDay">
+              <option value="10">10 道</option>
+              <option value="15">15 道</option>
+              <option value="20" selected>20 道</option>
+              <option value="25">25 道</option>
+              <option value="30">30 道</option>
+              <option value="40">40 道</option>
+              <option value="50">50 道</option>
+            </select>
+          </label>
+          <button class="btn primary" id="srsStart" type="button">开始今日带背</button>
+          <button class="btn tiny danger" id="srsReset" type="button">重置进度</button>
+          <span class="microcopy" id="srsHint">进度保存在本机浏览器。</span>
+        </div>
+      </div>
+
+      <div class="panel srs-panel" id="srsIdle">
+        <p class="eyebrow">READY</p>
+        <h3 class="srs-title">先看题，再对答案</h3>
+        <p class="srs-copy">今天会按“到期复习 + 新题配额”组一组题。每道题先自己选；选完才显示正确项与解析。错题会在本轮末尾再出现一次。</p>
+        <div class="srs-idle-points">
+          <span>遮答案</span><span>先选再看</span><span>错了回炉</span><span>到期再见面</span>
+        </div>
+      </div>
+
+      <div class="panel srs-panel" id="srsPlay" hidden>
+        <div class="quiz-top">
+          <span id="srsProgressText" class="mono"></span>
+          <div class="quiz-top-right">
+            <span class="score-pill" id="srsScore">答对 0 / 0</span>
+            <button class="text-btn" id="srsExit" type="button">退出本轮</button>
+          </div>
+        </div>
+        <div class="progress"><i id="srsProgressBar"></i></div>
+        <div id="srsBody"></div>
+      </div>
+
+      <div class="panel srs-panel srs-result" id="srsDone" hidden></div>
+    </section>
+
+    <section class="study-section" id="map" aria-labelledby="mapTitle">
+      <header class="section-head">
+        <span class="section-index">03</span>
+        <div class="section-copy">
+          <h2 id="mapTitle">理解地图</h2>
+          <p id="mapIntro"></p>
+        </div>
+        <span class="section-aside mono">SYSTEM MAPS</span>
+      </header>
+      <div class="map-grid" id="systemMap"></div>
+    </section>
+
+    <section class="study-section section-alt" id="contrasts" aria-labelledby="contrastsTitle">
+      <header class="section-head">
+        <span class="section-index">04</span>
+        <div class="section-copy">
+          <h2 id="contrastsTitle">易混对比例</h2>
+          <p>“正例 + 负例 + 对比例”。理解不是把定义背长，而是能说出这几个选项差在哪。</p>
+        </div>
+        <span class="section-aside mono">NEGATIVE / CONTRAST</span>
+      </header>
+      <div class="contrast-grid" id="contrasts"></div>
+    </section>
+
+    <section class="study-section" id="flow" aria-labelledby="flowTitle">
+      <header class="section-head">
+        <span class="section-index">05</span>
+        <div class="section-copy">
+          <h2 id="flowTitle">流程与验收</h2>
+          <p>先理解，再背；背完用闭卷原题验收。不要把“看过解析”当“我会了”。</p>
+        </div>
+        <span class="section-aside mono">FLOW / CHECK</span>
+      </header>
+
+      <div id="flowBody"></div>
+
+      <div class="diagnosis-sections" id="planBody"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <span class="seal small" aria-hidden="true">A</span>
+      <span><strong>ANATOMY ATLAS</strong> / 404 带背</span>
+    </div>
+    <p>按《学习诊断器 · 系统提示版 v4.0》设计：记忆为主，理解作钩子。考试范围：系统解剖学1 的 404 道原题。错题与进度只保存在本机浏览器。</p>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/anatomy-data.js"></script>
+  <script src="data/study-content.js"></script>
+  <script src="study.js"></script>
+</body>
+</html>
