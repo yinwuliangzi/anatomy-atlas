@@ -6,6 +6,8 @@
 
 - **在线题库（GitHub Pages）**：https://yinwuliangzi.github.io/anatomy-atlas/
 - **404 题模型先行页（先建模型，后记忆；含思维导图和插图）**：https://yinwuliangzi.github.io/anatomy-atlas/models.html
+- **主观题学习页（48 道：15名解 / 25简答 / 8论述）**：https://yinwuliangzi.github.io/anatomy-atlas/subjective.html
+- **主观题模型先行手册 PDF（15页）**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_主观题模型先行手册.pdf
 - **独立验证卷（模型层 holdout）**：https://yinwuliangzi.github.io/anatomy-atlas/validation.html
 - **独立验证卷答案**：https://yinwuliangzi.github.io/anatomy-atlas/validation-key.html
 - **404 题组块记忆页（66 个组块，记忆层）**：https://yinwuliangzi.github.io/anatomy-atlas/chunks.html
@@ -34,6 +36,11 @@
   - 七维补全：方向（三例前置）、判联（每模型输入/输出/联结三行）、系统（同化/顺应/补零件）、语言（符号↔含义）、复用（六级阶梯）、内隐（识图热身，不宣称长期自动化）、原创（创验挑战）。
   - 模型页：`models.html`；插图来自图解笔记，系统思维导图与杠杆/循环概念图为本次绘制。
   - 独立验证卷：`validation.html`（题面）与 `validation-key.html`（答案）；题面不放进模型页，学习内“新例”不当作独立验证。
+- **主观题模型先行（依据用户提供的《系统解剖学1.pdf》）**：
+  - 48 道主观题：15 名词解释、25 简答题、8 论述题；原文答案已校对，修掉少量 OCR 别字。
+  - 6 个答题模型：定义边界、组成分类、位置—内容—临床、结构—功能、通路过程、神经走行。
+  - 每道题含题型、系统、关键词、标准答案、答题模型与对应解剖模型；网页有题型/系统/答题模型筛选、盲答模式（隐藏关键词并收起答案）、随机抽题、“只看未掌握”。
+  - 掌握状态保存在 `anatomy-subjective-v1`；配 `系统解剖学1_主观题模型先行手册.pdf`（15页）。
 - **404 带背（记忆层）**：
   - 这是记忆层，不再承担“理解”的全部任务；模型层先看 `models.html`。
   - 今日带背：新题配额 + 到期复习；错题本轮末尾再出现一次；按 1、2、4、7、15、30 天间隔排期。
@@ -70,15 +77,17 @@
 ```
 index.html                 题库页
 models.html                模型先行页（模型层）
+subjective.html            主观题学习页（答题模型 + 48题）
 validation.html            独立验证卷（模型层 holdout，题面）
 validation-key.html        独立验证卷答案与解释
 study.html                 404 题带背页（记忆层）
 chunks.html                404 题组块记忆页（记忆层）
-styles.css / study.css / chunks.css / models.css / validation.css
+styles.css / study.css / chunks.css / models.css / validation.css / subjective.css
 app.js                     检索、刷题、背题、错题本、导出逻辑
 study.js                   带背页：学习诊断渲染、地图、SRS 队列
 chunks.js                  组块页：系统筛选、搜索、组块展开、原题自测
 models.js                  模型页：筛选、模型卡片、图片放大
+subjective.js              主观题页：答题模型、筛选、盲答、随机抽题、掌握状态
 data/anatomy-data.js       493 题数据（含系统/小练归属、解析与注记）
 data/anatomy-data.json     同上的纯 JSON
 data/study-content.js      带背页的骨架、对比例、流程内容
@@ -87,12 +96,15 @@ data/chunks-data.js        66 个组块数据（每题归属、块心、来源�
 data/chunks.json           同上内容的 JSON 源
 data/models-data.js        11 个模型数据（图片、规则、正反例、未见检验、组块映射）
 data/models.json           同上内容的 JSON 源
+data/subjective-data.js    48 道主观题与 6 个答题模型
+data/subjective.json       同上内容的 JSON 源
 assets/models/             图解笔记插图、思维导图、杠杆/循环概念图
 exports/                   已排版 PDF / DOCX / CSV 直下文件
 tools/build_study_guide.py 带背讲义生成器
 tools/build_chunk_guide.py 组块化手册生成器
 tools/build_model_assets.py 思维导图/概念图生成器
 tools/build_model_guide.py 模型先行图解手册生成器
+tools/build_subjective_guide.py 主观题模型先行手册生成器
 启动题库.bat               本地起静态服务并打开页面
 ```
 
