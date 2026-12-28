@@ -5,10 +5,12 @@
 ## 打开方式
 
 - **在线题库（GitHub Pages）**：https://yinwuliangzi.github.io/anatomy-atlas/
-- **404 题理解带背页**：https://yinwuliangzi.github.io/anatomy-atlas/study.html
-- **404 题组块化页（按结构收题、结合图解笔记/手写笔记/考点速记）**：https://yinwuliangzi.github.io/anatomy-atlas/chunks.html
-- **404 题理解带背讲义 PDF**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_404题_理解带背讲义.pdf
+- **404 题模型先行页（先建模型，后记忆；含思维导图和插图）**：https://yinwuliangzi.github.io/anatomy-atlas/models.html
+- **404 题组块记忆页（66 个组块，记忆层）**：https://yinwuliangzi.github.io/anatomy-atlas/chunks.html
+- **404 题带背页（记忆层）**：https://yinwuliangzi.github.io/anatomy-atlas/study.html
+- **404 题模型先行图解手册 PDF**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_404题_模型先行图解手册.pdf
 - **404 题组块化手册 PDF**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_404题_组块化手册.pdf
+- **404 题理解带背讲义 PDF**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_404题_理解带背讲义.pdf
 - **本地预览**：http://127.0.0.1:8765/
 - 或双击 `启动题库.bat`（会启动本地静态服务并打开页面）。
 - 单文件离线版：`系统解剖学题库_单文件.html`，CSS/JS/数据全部内嵌，不需要服务器，直接双击即可打开。
@@ -23,9 +25,13 @@
 - **刷题**：范围可选全部、系统解剖学 1、单个系统、单个小练、错题本、收藏；题量 10 / 20 / 50 / 100 / 全部；顺序或随机；选完即判，答错自动进错题本；进度可续。
 - **背题**：先回想再揭晓；会了标掌握，不会进错题本；进度可续。
 - **错题本 / 收藏**：错题本、收藏夹用于本地保存；可一键刷这一组、背这一组、导出；答对会移出错题本，背题标“会了”会移出错题本并记为已掌握。
-- **404 理解带背（按《学习诊断器 v4.0》设计）**：
-  - 学习诊断：期末考试考 404 道原题 → 记忆任务；理解是编码钩子，遮答案回忆是主线。
-  - 学习地图：四系统骨架、13 套小练分布、易混对比例。
+- **404 模型先行（本次重新设计的核心）**：
+  - 重新诊断：模型层（渐构，对未见情境给判断/预测）在前；404 原题记忆层在后。
+  - 4 张系统思维导图；11 个模型，每个模型含插图、输入/输出、模型规则、正例、对比/反例、未见检验。
+  - 模型与 66 个组块、404 道原题的映射；配 `系统解剖学1_404题_模型先行图解手册.pdf`（16页）。
+  - 模型页：`models.html`；插图来自图解笔记，系统思维导图与杠杆/循环概念图为本次绘制。
+- **404 带背（记忆层）**：
+  - 这是记忆层，不再承担“理解”的全部任务；模型层先看 `models.html`。
   - 今日带背：新题配额 + 到期复习；错题本轮末尾再出现一次；按 1、2、4、7、15、30 天间隔排期。
   - 进度独立保存在 `anatomy-study-v1`；配 `系统解剖学1_404题_理解带背讲义.pdf`。
 - **404 组块化（结合用户提供的图解笔记、霍琨手写笔记、第十版考点速记）**：
@@ -59,21 +65,28 @@
 
 ```
 index.html                 题库页
-study.html                 404 题理解带背页
-chunks.html                404 题组块化页
-styles.css / study.css / chunks.css
+models.html                模型先行页（模型层）
+study.html                 404 题带背页（记忆层）
+chunks.html                404 题组块记忆页（记忆层）
+styles.css / study.css / chunks.css / models.css
 app.js                     检索、刷题、背题、错题本、导出逻辑
 study.js                   带背页：学习诊断渲染、地图、SRS 队列
 chunks.js                  组块页：系统筛选、搜索、组块展开、原题自测
+models.js                  模型页：筛选、模型卡片、图片放大
 data/anatomy-data.js       493 题数据（含系统/小练归属、解析与注记）
 data/anatomy-data.json     同上的纯 JSON
 data/study-content.js      带背页的骨架、对比例、流程内容
 data/study-content.json    同上内容的 JSON 源
-data/chunks-data.js       66 个组块数据（每题归属、块心、来源、记忆串）
+data/chunks-data.js        66 个组块数据（每题归属、块心、来源、记忆串）
 data/chunks.json           同上内容的 JSON 源
+data/models-data.js        11 个模型数据（图片、规则、正反例、未见检验、组块映射）
+data/models.json           同上内容的 JSON 源
+assets/models/             图解笔记插图、思维导图、杠杆/循环概念图
 exports/                   已排版 PDF / DOCX / CSV 直下文件
 tools/build_study_guide.py 带背讲义生成器
 tools/build_chunk_guide.py 组块化手册生成器
+tools/build_model_assets.py 思维导图/概念图生成器
+tools/build_model_guide.py 模型先行图解手册生成器
 启动题库.bat               本地起静态服务并打开页面
 ```
 

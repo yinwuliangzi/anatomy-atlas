@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="骨-关节-肌杠杆模型">
+<rect width="1000" height="560" fill="#fbf7ed"/>
+<text x="42" y="46" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="26" font-weight="700" fill="#1f5c3a">骨 - 关节 - 肌：杠杆模型</text>
+<text x="42" y="72" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#756b5d">先看“力”怎样跨过关节点，再记具体肌肉。</text>
+<path d="M145 338 L790 244" stroke="#c9b58e" stroke-width="34" stroke-linecap="round"/>
+<path d="M145 338 L790 244" stroke="#eadcc1" stroke-width="18" stroke-linecap="round"/>
+<polygon points="455,315 520,315 487,392" fill="#b8862f" opacity="0.9"/>
+<text x="488" y="430" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#1f5c3a">关节 = 支点</text>
+<circle cx="190" cy="331" r="9" fill="#fffdf6" stroke="#b04a30" stroke-width="4"/>
+<circle cx="735" cy="252" r="9" fill="#fffdf6" stroke="#b04a30" stroke-width="4"/>
+<text x="180" y="290" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" fill="#2f2b24">起点</text>
+<text x="805" y="228" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" fill="#2f2b24">止点</text>
+<path d="M710 113 C754 130 750 198 738 231" stroke="#b04a30" stroke-width="8" fill="none" stroke-linecap="round"/>
+<polygon points="742,244 722,214 758,213" fill="#b04a30"/>
+<text x="820" y="125" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#b04a30">肌 = 动力</text>
+<path d="M190 350 L190 402" stroke="#1f5c3a" stroke-width="7"/>
+<polygon points="190,414 176,388 204,388" fill="#1f5c3a"/>
+<text x="190" y="449" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="19" font-weight="700" fill="#1f5c3a">负载 / 阻力</text>
+<text x="430" y="290" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#2f2b24">骨 = 杠杆</text>
+<text x="52" y="505" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">骨做杠杆，关节做支点，肌收缩产生拉力；运动方向由肌拉力线跨过关节的哪一侧决定。</text>
+<text x="52" y="535" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">一条肌可以跨一个或多个关节；起止点固定关系改变，动作方向也可能改变。</text>
+</svg>

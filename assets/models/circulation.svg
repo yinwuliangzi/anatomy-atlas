@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="双循环模型">
+<rect width="1000" height="700" fill="#fbf7ed"/>
+<text x="42" y="46" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="27" font-weight="700" fill="#1f5c3a">双循环：右心 → 肺 → 左心 → 全身 → 右心</text>
+<text x="42" y="72" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#756b5d">先看“血流去哪里”，再看“中间经过哪一组瓣膜”。</text>
+<text x="55" y="135" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f8ea0">肺循环</text>
+<text x="55" y="615" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#b04a30">体循环</text>
+<rect x="335" y="86" width="330" height="74" rx="18" fill="#eaf4f5" stroke="#8ab6bd" stroke-width="2"/>
+<text x="500" y="119" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#32666f">肺毛细血管</text>
+<text x="500" y="143" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#32666f">气体交换：O₂ 进入，CO₂ 排出</text>
+<rect x="335" y="585" width="330" height="74" rx="18" fill="#f8ece7" stroke="#cf9a87" stroke-width="2"/>
+<text x="500" y="618" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#8f4c34">全身组织</text>
+<text x="500" y="642" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#8f4c34">给组织供氧，回收 CO₂</text>
+<rect x="300" y="250" width="180" height="88" rx="12" fill="#eef5f1" stroke="#1f5c3a" stroke-width="2"/>
+<text x="390" y="290" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#1f5c3a">右心房</text>
+<text x="390" y="317" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">接受全身静脉血</text>
+<rect x="300" y="410" width="180" height="88" rx="12" fill="#eef5f1" stroke="#1f5c3a" stroke-width="2"/>
+<text x="390" y="450" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#1f5c3a">右心室</text>
+<text x="390" y="477" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">射向肺循环</text>
+<rect x="520" y="250" width="180" height="88" rx="12" fill="#fff2eb" stroke="#b04a30" stroke-width="2"/>
+<text x="610" y="290" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#b04a30">左心房</text>
+<text x="610" y="317" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">接受肺静脉血</text>
+<rect x="520" y="410" width="180" height="88" rx="12" fill="#fff2eb" stroke="#b04a30" stroke-width="2"/>
+<text x="610" y="450" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#b04a30">左心室</text>
+<text x="610" y="477" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">射向体循环</text>
+<path d="M390 338 L390 396" stroke="#1f5c3a" stroke-width="10"/>
+<polygon points="390,410 376,386 404,386" fill="#1f5c3a"/>
+<path d="M610 338 L610 396" stroke="#b04a30" stroke-width="10"/>
+<polygon points="610,410 596,386 624,386" fill="#b04a30"/>
+<text x="410" y="375" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#1f5c3a">三尖瓣</text>
+<text x="622" y="375" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#b04a30">二尖瓣</text>
+<path d="M300 450 C225 450 220 390 220 310 L220 205 C220 180 255 175 300 175 L330 175 L330 160" stroke="#4f8ea0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<polygon points="330,148 316,172 344,172" fill="#4f8ea0"/>
+<path d="M650 160 C710 160 720 185 720 225 L720 250" stroke="#b04a30" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<polygon points="720,250 706,232 734,232" fill="#b04a30"/>
+<path d="M610 498 L610 585" stroke="#b04a30" stroke-width="8"/>
+<polygon points="610,585 596,565 624,565" fill="#b04a30"/>
+<path d="M430 585 C330 585 275 550 250 480 C228 418 235 365 285 322" stroke="#4f8ea0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<polygon points="285,322 282,348 304,336" fill="#4f8ea0"/>
+<text x="225" y="270" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#4f8ea0">肺动脉瓣</text>
+<text x="735" y="220" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#b04a30">肺静脉</text>
+<text x="625" y="545" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#b04a30">主动脉瓣</text>
+<text x="90" y="520" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#4f8ea0">上、下腔静脉</text>
+<text x="42" y="690" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#2f2b24">左心：厚壁、体循环高压 | 右心：薄壁、肺循环低压。房室瓣和动脉瓣共同保证血液单向流动。</text>
+</svg>

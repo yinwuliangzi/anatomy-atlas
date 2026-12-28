@@ -57,7 +57,7 @@
 
   function chunkCard(chunk) {
     const core = (chunk.core || []).map(x => `<li>${esc(x)}</li>`).join("");
-    return `<details class="chunk-card" data-chunk-id="${esc(chunk.id)}" data-system="${esc(chunk.system)}">` +
+    return `<details class="chunk-card" id="chunk-${esc(chunk.id)}" data-chunk-id="${esc(chunk.id)}" data-system="${esc(chunk.system)}">` +
       `<summary><span class="chunk-id">${esc(chunk.id)}</span><span class="chunk-title">${esc(chunk.title)}</span>` +
       `<span class="chunk-count">${chunk.questions.length} 题</span></summary>` +
       `<div class="chunk-body">` +
@@ -76,7 +76,6 @@
     SYSTEMS.forEach(name => {
       const list = CHUNK_LIST.filter(c => c.system === name);
       if (!list.length) return;
-      const topics = [...new Set(list.map(c => c.system))].join(" / ");
       const qn = list.reduce((s, c) => s + c.questions.length, 0);
       html += `<section class="chunk-group" data-system="${esc(name)}">` +
         `<div class="chunk-group-head"><h3>${esc(name)}</h3><span>${list.length} 组块 · ${qn} 题 · 参考图解笔记</span></div>` +
@@ -232,6 +231,17 @@
     renderChunks();
     bind();
     applyFilter();
+    openHashChunk();
+    window.addEventListener("hashchange", openHashChunk);
+  }
+
+  function openHashChunk() {
+    const id = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+    if (!id.startsWith("chunk-")) return;
+    const card = document.getElementById(id);
+    if (!card) return;
+    card.open = true;
+    requestAnimationFrame(() => card.scrollIntoView({ block: "start" }));
   }
 
   init();

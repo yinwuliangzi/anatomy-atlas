@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="脉管系统模型地图">
+<rect width="1000" height="640" fill="#fbf7ed"/>
+<g stroke="#c4b8a5" stroke-width="2.5" fill="none">
+<path d="M350 300 C230 280 250 160 330 150"/>
+<path d="M350 380 C230 400 250 500 330 510"/>
+<path d="M650 300 C770 280 750 160 670 150"/>
+<path d="M650 380 C770 400 750 500 670 510"/>
+</g>
+<g fill="#b04a30">
+<circle cx="330" cy="150" r="4"/><circle cx="330" cy="510" r="4"/>
+<circle cx="670" cy="150" r="4"/><circle cx="670" cy="510" r="4"/>
+</g>
+<rect x="350" y="264" width="300" height="152" rx="40" fill="#1f5c3a"/>
+<text x="500" y="326" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="31" font-weight="700" fill="#fffdf6">脉管系统</text>
+<text x="500" y="363" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" fill="#dce9df">70 题 · 11 组块</text>
+<text x="500" y="392" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#c7dccc">MODEL MAP</text>
+<rect x="40" y="36" width="320" height="152" rx="15" fill="#fffdf6" stroke="#d7cbb9" stroke-width="1.5"/>
+<rect x="40" y="36" width="6" height="152" rx="3" fill="#b04a30"/>
+<text x="64" y="78" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">心</text>
+<text x="64" y="103" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#b04a30">M05</text>
+<text x="64" y="134" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">四腔 · 瓣膜</text>
+<text x="64" y="158" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">传导 · 冠脉 · 心包</text>
+<rect x="40" y="452" width="320" height="152" rx="15" fill="#fffdf6" stroke="#d7cbb9" stroke-width="1.5"/>
+<rect x="40" y="452" width="6" height="152" rx="3" fill="#b04a30"/>
+<text x="64" y="494" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">动脉</text>
+<text x="64" y="519" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#b04a30">M06</text>
+<text x="64" y="550" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">主动脉树</text>
+<text x="64" y="574" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">头颈 · 腹盆下肢</text>
+<rect x="640" y="36" width="320" height="152" rx="15" fill="#fffdf6" stroke="#d7cbb9" stroke-width="1.5"/>
+<rect x="640" y="36" width="6" height="152" rx="3" fill="#b8862f"/>
+<text x="664" y="78" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">静脉</text>
+<text x="664" y="103" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#b04a30">M06</text>
+<text x="664" y="134" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">上/下腔 · 肝静脉</text>
+<text x="664" y="158" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">门静脉 · 门腔吻合</text>
+<rect x="640" y="452" width="320" height="152" rx="15" fill="#fffdf6" stroke="#d7cbb9" stroke-width="1.5"/>
+<rect x="640" y="452" width="6" height="152" rx="3" fill="#b8862f"/>
+<text x="664" y="494" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">淋巴</text>
+<text x="664" y="519" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#b04a30">M06</text>
+<text x="664" y="550" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">胸导管 · 右淋巴导管</text>
+<text x="664" y="574" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" fill="#2f2b24">脾 · 胸腺</text>
+<text x="500" y="625" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#756b5d">先读图 → 说规则 → 找反例 → 做新情境 → 再背 404</text>
+</svg>
