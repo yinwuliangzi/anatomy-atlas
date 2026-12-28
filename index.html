@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="系统解剖学选择题互动题库：检索、刷题、背题、错题本、收藏与一键导出。">
+  <title>解剖题库 · Anatomy Atlas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231b1915'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-style='italic' fill='%23fbf7ed'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#search">跳到题库检索</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="回到顶部">
+      <span class="seal" aria-hidden="true">A</span>
+      <span class="brand-text">
+        <strong>ANATOMY ATLAS</strong>
+        <em>系统解剖学题库</em>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#search">检索</a>
+      <a href="#quiz">刷题</a>
+      <a href="#study">背题</a>
+      <a href="#mine" data-mine-tab="wrong">错题本 <b id="navWrong">0</b></a>
+      <a href="#mine" data-mine-tab="fav">收藏 <b id="navFav">0</b></a>
+      <a class="nav-strong" href="#export">导出</a>
+    </nav>
+    <div class="header-meta" id="headerMeta"><i></i><span>本地保存</span></div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">SYSTEMATIC ANATOMY × QUESTION BANK</p>
+        <h1>把一道题，<br><em>拆到它的结构。</em></h1>
+        <p class="lead">系统解剖学 <strong>493</strong> 道选择题，按 15 套阶段小练、原题号整理。检索、刷题、背题、错题本、收藏与导出，都在这一页。</p>
+        <div class="hero-stats" aria-label="题库统计">
+          <div><strong id="statTotal">493</strong><span>道选择题</span></div>
+          <div><strong id="statVolumes">15</strong><span>套小练</span></div>
+          <div><strong id="statSystems">6</strong><span>个系统</span></div>
+          <div><strong id="statSys1">404</strong><span>系统解剖学1</span></div>
+        </div>
+      </div>
+
+      <aside class="query-card">
+        <div class="query-top">
+          <span class="mono">SCOPE / 01</span>
+          <span class="status-pill">本地题库</span>
+        </div>
+        <label class="field-label" for="heroScope">范围</label>
+        <select id="heroScope">
+          <option value="all">全部 493 题</option>
+          <option value="sys1">系统解剖学1 · 404 题</option>
+        </select>
+        <label class="field-label" for="heroSearch">检索</label>
+        <div class="hero-search">
+          <input id="heroSearch" type="search" placeholder="题干或选项关键词，如：股神经、肾门、内囊" autocomplete="off">
+          <button class="btn primary" id="heroSearchBtn" type="button">检索</button>
+        </div>
+        <div class="suggest" id="heroSuggest" aria-label="示例检索"></div>
+        <div class="hero-actions">
+          <button class="btn primary" id="heroQuiz" type="button">开始刷题</button>
+          <button class="btn" id="heroStudy" type="button">进入背题</button>
+        </div>
+        <p class="microcopy">无需登录。错题、收藏、掌握状态自动保存在本机浏览器。</p>
+      </aside>
+    </section>
+
+    <section class="section" id="search" aria-labelledby="searchTitle">
+      <header class="section-head">
+        <span class="section-index">01</span>
+        <div class="section-copy">
+          <h2 id="searchTitle">题库检索</h2>
+          <p>按课程范围、系统、小练或关键词筛选。自测模式点选项即判，背题模式直接显示答案与解析。</p>
+        </div>
+        <span class="section-aside mono">QUESTION INDEX</span>
+      </header>
+
+      <div class="filter-panel">
+        <div class="filter-row">
+          <div class="segmented" id="courseChips" role="group" aria-label="课程范围"></div>
+          <div class="chips" id="systemChips" role="group" aria-label="系统筛选"></div>
+        </div>
+        <div class="filter-row filter-row-bottom">
+          <select id="volumeSelect" aria-label="按小练筛选"></select>
+          <select id="statusSelect" aria-label="按状态筛选">
+            <option value="all">全部状态</option>
+            <option value="wrong">错题本</option>
+            <option value="fav">收藏</option>
+            <option value="mastered">已掌握</option>
+          </select>
+          <div class="search-input">
+            <input id="searchInput" type="search" placeholder="搜索题干、选项、解析…" autocomplete="off">
+            <button id="searchClear" type="button" aria-label="清空搜索">×</button>
+          </div>
+          <div class="segmented" id="browseMode" role="group" aria-label="浏览模式">
+            <button type="button" data-mode="self" class="active">自测</button>
+            <button type="button" data-mode="study">背题</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="result-bar">
+        <span id="resultCount">正在读取题库…</span>
+        <div class="result-actions">
+          <button class="btn tiny" id="exportCsvBtn" type="button">CSV</button>
+          <button class="btn tiny" id="exportWordBtn" type="button">Word</button>
+          <button class="btn tiny" id="exportPrintBtn" type="button">打印 / PDF</button>
+        </div>
+      </div>
+
+      <div id="questionList" class="question-list"></div>
+      <div id="pager" class="pager"></div>
+    </section>
+
+    <section class="section section-alt" id="quiz" aria-labelledby="quizTitle">
+      <header class="section-head">
+        <span class="section-index">02</span>
+        <div class="section-copy">
+          <h2 id="quizTitle">刷题</h2>
+          <p>一次一题，选定即判。错题自动进错题本，进度可续。</p>
+        </div>
+        <span class="section-aside mono">PRACTICE / QUIZ</span>
+      </header>
+
+      <div class="panel" id="quizSetup">
+        <div class="setup-grid">
+          <div>
+            <label class="field-label" for="quizScope">范围</label>
+            <select id="quizScope"></select>
+          </div>
+          <div>
+            <label class="field-label" for="quizCount">题量</label>
+            <select id="quizCount">
+              <option value="10">10 题</option>
+              <option value="20" selected>20 题</option>
+              <option value="50">50 题</option>
+              <option value="100">100 题</option>
+              <option value="all">全部</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="quizOrder">顺序</label>
+            <select id="quizOrder">
+              <option value="random" selected>随机</option>
+              <option value="seq">按原顺序</option>
+            </select>
+          </div>
+        </div>
+        <div class="setup-actions">
+          <button class="btn primary" id="quizStart" type="button">开始刷题</button>
+          <button class="btn" id="quizResume" type="button" hidden>继续上次</button>
+          <span class="microcopy" id="quizScopeHint"></span>
+        </div>
+      </div>
+
+      <div class="panel quiz-play" id="quizPlay" hidden>
+        <div class="quiz-top">
+          <span id="quizProgressText" class="mono"></span>
+          <div class="quiz-top-right">
+            <span class="score-pill" id="quizScore">0 分</span>
+            <button class="text-btn" id="quizExit" type="button">退出本轮</button>
+          </div>
+        </div>
+        <div class="progress"><i id="quizProgressBar"></i></div>
+        <div id="quizBody"></div>
+      </div>
+
+      <div class="panel quiz-result" id="quizResult" hidden></div>
+    </section>
+
+    <section class="section" id="study" aria-labelledby="studyTitle">
+      <header class="section-head">
+        <span class="section-index">03</span>
+        <div class="section-copy">
+          <h2 id="studyTitle">背题</h2>
+          <p>先自己回想，再揭晓答案。会了标掌握，不会自动进错题本。</p>
+        </div>
+        <span class="section-aside mono">RECALL / FLASHCARDS</span>
+      </header>
+
+      <div class="panel" id="studySetup">
+        <div class="setup-grid setup-grid-2">
+          <div>
+            <label class="field-label" for="studyScope">范围</label>
+            <select id="studyScope"></select>
+          </div>
+          <div>
+            <label class="field-label" for="studyOrder">顺序</label>
+            <select id="studyOrder">
+              <option value="seq" selected>按原顺序</option>
+              <option value="random">随机</option>
+            </select>
+          </div>
+        </div>
+        <div class="setup-actions">
+          <button class="btn primary" id="studyStart" type="button">开始背题</button>
+          <button class="btn" id="studyResume" type="button" hidden>继续上次</button>
+          <span class="microcopy" id="studyScopeHint"></span>
+        </div>
+      </div>
+
+      <div class="panel study-play" id="studyPlay" hidden>
+        <div class="quiz-top">
+          <span id="studyProgressText" class="mono"></span>
+          <span class="score-pill" id="studyProgressPill"></span>
+        </div>
+        <div class="progress"><i id="studyProgressBar"></i></div>
+        <div id="studyBody"></div>
+      </div>
+
+      <div class="panel quiz-result" id="studyResult" hidden></div>
+    </section>
+
+    <section class="section section-alt" id="mine" aria-labelledby="mineTitle">
+      <header class="section-head">
+        <span class="section-index">04</span>
+        <div class="section-copy">
+          <h2 id="mineTitle">我的题库</h2>
+          <p>错题本与收藏仅保存在本机浏览器，不上传服务器。</p>
+        </div>
+        <span class="section-aside mono">LOCAL COLLECTION</span>
+      </header>
+
+      <div class="mine-top">
+        <div class="segmented mine-tabs" id="mineTabs" role="tablist">
+          <button type="button" data-tab="wrong" class="active" role="tab">错题本 <span id="mineWrongCount">0</span></button>
+          <button type="button" data-tab="fav" role="tab">收藏 <span id="mineFavCount">0</span></button>
+        </div>
+        <div class="mine-actions">
+          <button class="btn tiny" id="mineQuiz" type="button">刷这一组</button>
+          <button class="btn tiny" id="mineStudy" type="button">背这一组</button>
+          <button class="btn tiny" id="mineExportCsv" type="button">导出 CSV</button>
+          <button class="btn tiny" id="mineExportWord" type="button">导出 Word</button>
+          <button class="btn tiny danger" id="mineClear" type="button">清空</button>
+        </div>
+      </div>
+      <div id="mineList" class="question-list"></div>
+    </section>
+
+    <section class="section" id="export" aria-labelledby="exportTitle">
+      <header class="section-head">
+        <span class="section-index">05</span>
+        <div class="section-copy">
+          <h2 id="exportTitle">导出</h2>
+          <p>不用复制。整本 PDF 直接下载；筛选结果可导出 CSV / Word / Markdown / JSON，或一键打印为 PDF。</p>
+        </div>
+        <span class="section-aside mono">EXPORT / NO COPY</span>
+      </header>
+
+      <div class="export-panel">
+        <div class="export-top">
+          <div>
+            <p class="eyebrow">ONE CLICK, NO COPY</p>
+            <h3>直接下载</h3>
+          </div>
+          <div class="segmented" id="exportMode" role="group" aria-label="导出内容">
+            <button type="button" data-mode="full" class="active">含答案解析</button>
+            <button type="button" data-mode="blank">仅题目</button>
+          </div>
+        </div>
+
+        <div class="export-grid">
+          <article class="export-card">
+            <span class="mono">PDF / 493</span>
+            <h4>整本题库</h4>
+            <p>15 套小练，493 题。已排版，封面、答题卡、题目、答案速查、逐题解析。</p>
+            <div class="export-buttons">
+              <a class="btn primary" href="exports/系统解剖学_493题_含答案解析.pdf" download>下载 PDF（含答案解析）</a>
+              <a class="btn" href="exports/系统解剖学_493题_自测卷.pdf" download>下载自测卷 PDF</a>
+              <a class="btn" href="exports/系统解剖学_493题_含答案解析.docx" download>下载 Word（.docx）</a>
+              <a class="btn" href="exports/系统解剖学_493题_含答案解析.csv" download>下载 CSV</a>
+            </div>
+          </article>
+
+          <article class="export-card">
+            <span class="mono">PDF / 404</span>
+            <h4>系统解剖学1</h4>
+            <p>运动系统、呼吸系统、脉管系统、神经系统，共 404 题。</p>
+            <div class="export-buttons">
+              <a class="btn primary" href="exports/系统解剖学1_404题_含答案解析.pdf" download>下载 PDF（含答案解析）</a>
+              <a class="btn" href="exports/系统解剖学1_404题_自测卷.pdf" download>下载自测卷 PDF</a>
+              <a class="btn" href="exports/系统解剖学1_404题_含答案解析.docx" download>下载 Word（.docx）</a>
+              <a class="btn" href="exports/系统解剖学1_404题_含答案解析.csv" download>下载 CSV</a>
+            </div>
+          </article>
+
+          <article class="export-card">
+            <span class="mono">CURRENT FILTER</span>
+            <h4>当前筛选结果</h4>
+            <p id="exportScopeText">当前范围：全部 493 题</p>
+            <div class="export-buttons">
+              <button class="btn primary" id="exportCurrentCsv" type="button">下载 CSV</button>
+              <button class="btn" id="exportCurrentWord" type="button">下载 Word (.doc)</button>
+              <button class="btn" id="exportCurrentMd" type="button">下载 Markdown</button>
+              <button class="btn" id="exportCurrentJson" type="button">下载 JSON</button>
+              <button class="btn" id="exportCurrentPrint" type="button">打印 / 另存为 PDF</button>
+            </div>
+          </article>
+
+          <article class="export-card">
+            <span class="mono">WRONG / FAVORITES</span>
+            <h4>错题本与收藏</h4>
+            <p id="exportMineText">错题 0 题 · 收藏 0 题</p>
+            <div class="export-buttons">
+              <button class="btn primary" id="exportWrongCsv" type="button">错题 CSV</button>
+              <button class="btn" id="exportWrongWord" type="button">错题 Word</button>
+              <button class="btn" id="exportFavCsv" type="button">收藏 CSV</button>
+              <button class="btn" id="exportFavWord" type="button">收藏 Word</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="export-note">“当前筛选结果”跟随上方题库检索的系统、小练、状态与搜索词更新。CSV 带 UTF-8 BOM，Excel 可直接打开；整本的 PDF / DOCX 为已排版文件，点一下即下载；筛选结果还可导出 .doc、Markdown、JSON 或直接打印为 PDF。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <span class="seal small" aria-hidden="true">A</span>
+      <span><strong>ANATOMY ATLAS</strong> / 系统解剖学题库</span>
+    </div>
+    <p>答案按所给答案页核对；个别与教材有出入的题见 PDF 附录。错题、收藏与进度仅保存于本机浏览器。</p>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="printArea" class="print-area" aria-hidden="true"></div>
+
+  <script src="data/anatomy-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
