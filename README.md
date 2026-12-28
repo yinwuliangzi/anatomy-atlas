@@ -6,6 +6,7 @@
 
 - **在线题库（GitHub Pages）**：https://yinwuliangzi.github.io/anatomy-atlas/
 - **404 题理解带背页**：https://yinwuliangzi.github.io/anatomy-atlas/study.html
+- **404 题理解带背讲义 PDF**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_404题_理解带背讲义.pdf
 - **本地预览**：http://127.0.0.1:8765/
 - 或双击 `启动题库.bat`（会启动本地静态服务并打开页面）。
 - 单文件离线版：`系统解剖学题库_单文件.html`，CSS/JS/数据全部内嵌，不需要服务器，直接双击即可打开。
