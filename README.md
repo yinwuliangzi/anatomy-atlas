@@ -6,7 +6,9 @@
 
 - **在线题库（GitHub Pages）**：https://yinwuliangzi.github.io/anatomy-atlas/
 - **404 题理解带背页**：https://yinwuliangzi.github.io/anatomy-atlas/study.html
+- **404 题组块化页（按结构收题、结合图解笔记/手写笔记/考点速记）**：https://yinwuliangzi.github.io/anatomy-atlas/chunks.html
 - **404 题理解带背讲义 PDF**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_404题_理解带背讲义.pdf
+- **404 题组块化手册 PDF**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_404题_组块化手册.pdf
 - **本地预览**：http://127.0.0.1:8765/
 - 或双击 `启动题库.bat`（会启动本地静态服务并打开页面）。
 - 单文件离线版：`系统解剖学题库_单文件.html`，CSS/JS/数据全部内嵌，不需要服务器，直接双击即可打开。
@@ -26,6 +28,10 @@
   - 学习地图：四系统骨架、13 套小练分布、易混对比例。
   - 今日带背：新题配额 + 到期复习；错题本轮末尾再出现一次；按 1、2、4、7、15、30 天间隔排期。
   - 进度独立保存在 `anatomy-study-v1`；配 `系统解剖学1_404题_理解带背讲义.pdf`。
+- **404 组块化（结合用户提供的图解笔记、霍琨手写笔记、第十版考点速记）**：
+  - 把 404 道原题按结构/机制/关系重新分成 **66 个知识组块**（运动24、呼吸5、脉管11、神经26），每题恰好归入一个组块。
+  - 每个组块：组块名、图解/手写/速记来源页码、块心（2–4条）、记忆串、对应原题组。
+  - 网页里可展开组块、点选项自测；纸质版是 `系统解剖学1_404题_组块化手册.pdf`（41页，含404题题干与正确项索引）。
 - **导出**：
   - 整本 493 题：PDF（含答案解析 / 自测卷）、DOCX、CSV 直接下载。
   - 系统解剖学 1（404 题）：PDF（含答案解析 / 自测卷）、DOCX、CSV、理解带背讲义 PDF 直接下载。
@@ -54,15 +60,20 @@
 ```
 index.html                 题库页
 study.html                 404 题理解带背页
-styles.css / study.css     纸本图谱风格与带背页样式
+chunks.html                404 题组块化页
+styles.css / study.css / chunks.css
 app.js                     检索、刷题、背题、错题本、导出逻辑
 study.js                   带背页：学习诊断渲染、地图、SRS 队列
+chunks.js                  组块页：系统筛选、搜索、组块展开、原题自测
 data/anatomy-data.js       493 题数据（含系统/小练归属、解析与注记）
 data/anatomy-data.json     同上的纯 JSON
 data/study-content.js      带背页的骨架、对比例、流程内容
 data/study-content.json    同上内容的 JSON 源
+data/chunks-data.js       66 个组块数据（每题归属、块心、来源、记忆串）
+data/chunks.json           同上内容的 JSON 源
 exports/                   已排版 PDF / DOCX / CSV 直下文件
-tools/build_study_guide.py 带背讲义生成器（python-docx）
+tools/build_study_guide.py 带背讲义生成器
+tools/build_chunk_guide.py 组块化手册生成器
 启动题库.bat               本地起静态服务并打开页面
 ```
 
