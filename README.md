@@ -7,7 +7,7 @@
 - **在线题库（GitHub Pages）**：https://yinwuliangzi.github.io/anatomy-atlas/
 - **404 题模型先行页（先建模型，后记忆；含思维导图和插图）**：https://yinwuliangzi.github.io/anatomy-atlas/models.html
 - **主观题学习页（48 道：15名解 / 25简答 / 8论述）**：https://yinwuliangzi.github.io/anatomy-atlas/subjective.html
-- **主观题模型先行手册 PDF（15页）**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_主观题模型先行手册.pdf
+- **主观题模型先行手册 PDF（17页）**：https://yinwuliangzi.github.io/anatomy-atlas/exports/系统解剖学1_主观题模型先行手册.pdf
 - **独立验证卷（模型层 holdout）**：https://yinwuliangzi.github.io/anatomy-atlas/validation.html
 - **独立验证卷答案**：https://yinwuliangzi.github.io/anatomy-atlas/validation-key.html
 - **404 题组块记忆页（66 个组块，记忆层）**：https://yinwuliangzi.github.io/anatomy-atlas/chunks.html
@@ -40,7 +40,8 @@
   - 48 道主观题：15 名词解释、25 简答题、8 论述题；原文答案已校对，修掉少量 OCR 别字。
   - 6 个答题模型：定义边界、组成分类、位置—内容—临床、结构—功能、通路过程、神经走行。
   - 每道题含题型、系统、关键词、标准答案、答题模型与对应解剖模型；网页有题型/系统/答题模型筛选、盲答模式（隐藏关键词并收起答案）、随机抽题、“只看未掌握”。
-  - 掌握状态保存在 `anatomy-subjective-v1`；配 `系统解剖学1_主观题模型先行手册.pdf`（15页）。
+  - L02–L05 加记忆图：体循环、肺循环、抗生素经肾排出、门脉高压侧支；L06–L08 加正中/尺/桡神经横向对比表。
+  - 掌握状态保存在 `anatomy-subjective-v1`；配 `系统解剖学1_主观题模型先行手册.pdf`（17页）。
 - **404 带背（记忆层）**：
   - 这是记忆层，不再承担“理解”的全部任务；模型层先看 `models.html`。
   - 今日带背：新题配额 + 到期复习；错题本轮末尾再出现一次；按 1、2、4、7、15、30 天间隔排期。
@@ -105,6 +106,7 @@ tools/build_chunk_guide.py 组块化手册生成器
 tools/build_model_assets.py 思维导图/概念图生成器
 tools/build_model_guide.py 模型先行图解手册生成器
 tools/build_subjective_guide.py 主观题模型先行手册生成器
+tools/build_subjective_assets.py 主观题记忆图（体循环/肺循环/药物途径）生成器
 启动题库.bat               本地起静态服务并打开页面
 ```
 

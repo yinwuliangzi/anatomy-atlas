@@ -170,12 +170,47 @@ def question_bank(doc):
         tight(p, 0, 1, 1.16)
         add_plain(p, "关键词：", size=7.8, bold=True, color=GOLD)
         add_plain(p, "；".join(q.get("keywords", [])), size=7.8, color=GOLD)
+        for im in q.get("images", []):
+            src = BASE / im["src"].replace("/", "\\")
+            if src.suffix.lower() == ".svg":
+                src = src.with_suffix(".png")
+            if src.exists():
+                w, h = fit_cm(src, 14.0, 7.0)
+                p = doc.add_paragraph()
+                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                p.add_run().add_picture(str(src), width=w, height=h)
+                p.paragraph_format.space_after = Pt(2)
+                para(doc, im.get("caption", ""), 7.3, color=MUTED, after=4)
         p = doc.add_paragraph()
         tight(p, 0, 2, 1.35)
         add_plain(p, q["a"], size=8.7, color=BODY)
         p = doc.add_paragraph()
         tight(p, 0, 6, 1.1)
         add_plain(p, f"答题模型 {q['answerModel']} · 解剖模型 {'、'.join(q.get('anatomyModels', []))}", size=7.2, color=MUTED)
+
+
+def comparison_section(doc):
+    c = DATAJ.get("comparison")
+    if not c:
+        return
+    add_heading(doc, "重点横向对比：正中 / 尺 / 桡神经", 1, page_break_before=True)
+    para(doc, "把 L06–L08 的答案从三段孤立文字变成一张对照表：先看同一维度，再看差异。", 9.2, after=6)
+    table = doc.add_table(rows=0, cols=4)
+    set_table_width(table, [2.2, 5.2, 5.2, 5.2])
+    set_table_borders(table, color=GREEN_BORDER, size=4, inside=True)
+    headers = c["columns"]
+    r = table.add_row(); set_cant_split(r)
+    for i, val in enumerate(headers):
+        cell = r.cells[i]; set_cell_margins(cell, 40, 40, 50, 50)
+        p = cell.paragraphs[0]; tight(p, 0, 0, 1.05)
+        add_plain(p, val, size=8.2, bold=True, color=GREEN)
+    for row in c["rows"]:
+        r = table.add_row(); set_cant_split(r)
+        for i, val in enumerate(row):
+            cell = r.cells[i]; set_cell_margins(cell, 40, 40, 50, 50)
+            p = cell.paragraphs[0]; tight(p, 0, 0, 1.08)
+            add_plain(p, val, size=7.6, bold=(i == 0), color=BODY)
+    add_callout(doc, "记忆钩子：", [c.get("memory", "")], fill="#FBF4E7", border="#DCC39A", title_color=GOLD)
 
 
 def final(doc):
@@ -201,6 +236,7 @@ def build():
     for a in DATAJ["answerModels"]:
         answer_model(doc, a)
     question_bank(doc)
+    comparison_section(doc)
     final(doc)
     out = BASE / "exports" / "系统解剖学1_主观题模型先行手册.docx"
     doc.save(out)

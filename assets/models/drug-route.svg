@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" role="img" aria-label="头静脉注射抗生素经肾排出途径">
+<rect width="1000" height="650" fill="#fbf7ed"/>
+<text x="40" y="42" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="25" font-weight="700" fill="#1f5c3a">头静脉注射抗生素 → 肾排出</text>
+<text x="40" y="68" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#756b5d">先按四段记：静脉回流 → 右心—肺—左心 → 动脉供血 → 尿路排出</text>
+<text x="15" y="158" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#b8862f" font-weight="700">静脉回流</text>
+<rect x="110" y="125" width="125" height="62" rx="9" fill="#1f5c3a" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="172.5" y="161" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">头静脉</text>
+<path d="M237 156.0 L249 156.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="252,156.0 242,151.0 242,161.0" fill="#b04a30"/>
+<rect x="250" y="125" width="125" height="62" rx="9" fill="#1f5c3a" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="312.5" y="161" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">腋静脉</text>
+<path d="M377 156.0 L389 156.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="392,156.0 382,151.0 382,161.0" fill="#b04a30"/>
+<rect x="390" y="125" width="125" height="62" rx="9" fill="#1f5c3a" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="452.5" y="161" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">锁骨下静脉</text>
+<path d="M517 156.0 L529 156.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="532,156.0 522,151.0 522,161.0" fill="#b04a30"/>
+<rect x="530" y="125" width="125" height="62" rx="9" fill="#1f5c3a" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="592.5" y="161" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">头臂静脉</text>
+<path d="M657 156.0 L669 156.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="672,156.0 662,151.0 662,161.0" fill="#b04a30"/>
+<rect x="670" y="125" width="125" height="62" rx="9" fill="#1f5c3a" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="732.5" y="161" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">上腔静脉</text>
+<path d="M797 156.0 L809 156.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="812,156.0 802,151.0 802,161.0" fill="#b04a30"/>
+<rect x="810" y="125" width="125" height="62" rx="9" fill="#eef5f1" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="872.5" y="161" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">右心房</text>
+<text x="15" y="270" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#b8862f" font-weight="700">右心—肺—左心</text>
+<rect x="110" y="237" width="125" height="62" rx="9" fill="#eef5f1" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="172.5" y="273" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">右心室</text>
+<path d="M237 268.0 L249 268.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="252,268.0 242,263.0 242,273.0" fill="#b04a30"/>
+<rect x="250" y="237" width="125" height="62" rx="9" fill="#4f8ea0" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="312.5" y="273" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">肺动脉</text>
+<path d="M377 268.0 L389 268.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="392,268.0 382,263.0 382,273.0" fill="#b04a30"/>
+<rect x="390" y="237" width="125" height="62" rx="9" fill="#4f8ea0" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="452.5" y="273" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">肺毛细血管</text>
+<path d="M517 268.0 L529 268.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="532,268.0 522,263.0 522,273.0" fill="#b04a30"/>
+<rect x="530" y="237" width="125" height="62" rx="9" fill="#b04a30" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="592.5" y="273" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">肺静脉</text>
+<path d="M657 268.0 L669 268.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="672,268.0 662,263.0 662,273.0" fill="#b04a30"/>
+<rect x="670" y="237" width="125" height="62" rx="9" fill="#fff2eb" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="732.5" y="273" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">左心房</text>
+<path d="M797 268.0 L809 268.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="812,268.0 802,263.0 802,273.0" fill="#b04a30"/>
+<rect x="810" y="237" width="125" height="62" rx="9" fill="#fff2eb" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="872.5" y="273" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">左心室</text>
+<text x="15" y="382" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#b8862f" font-weight="700">动脉供血</text>
+<rect x="110" y="349" width="125" height="62" rx="9" fill="#fff2eb" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="172.5" y="385" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">升主动脉</text>
+<path d="M237 380.0 L249 380.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="252,380.0 242,375.0 242,385.0" fill="#b04a30"/>
+<rect x="250" y="349" width="125" height="62" rx="9" fill="#b04a30" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="312.5" y="385" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">主动脉弓</text>
+<path d="M377 380.0 L389 380.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="392,380.0 382,375.0 382,385.0" fill="#b04a30"/>
+<rect x="390" y="349" width="125" height="62" rx="9" fill="#b04a30" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="452.5" y="385" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">胸主动脉</text>
+<path d="M517 380.0 L529 380.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="532,380.0 522,375.0 522,385.0" fill="#b04a30"/>
+<rect x="530" y="349" width="125" height="62" rx="9" fill="#b04a30" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="592.5" y="385" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">腹主动脉</text>
+<path d="M657 380.0 L669 380.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="672,380.0 662,375.0 662,385.0" fill="#b04a30"/>
+<rect x="670" y="349" width="125" height="62" rx="9" fill="#b04a30" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="732.5" y="385" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">肾动脉</text>
+<path d="M797 380.0 L809 380.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="812,380.0 802,375.0 802,385.0" fill="#b04a30"/>
+<rect x="810" y="349" width="125" height="62" rx="9" fill="#fbf3e6" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="872.5" y="385" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">肾</text>
+<text x="15" y="494" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#b8862f" font-weight="700">尿路排出</text>
+<rect x="110" y="461" width="125" height="62" rx="9" fill="#fbf3e6" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="172.5" y="497" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">输尿管</text>
+<path d="M237 492.0 L249 492.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="252,492.0 242,487.0 242,497.0" fill="#b04a30"/>
+<rect x="250" y="461" width="125" height="62" rx="9" fill="#fbf3e6" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="312.5" y="497" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">膀胱</text>
+<path d="M377 492.0 L389 492.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="392,492.0 382,487.0 382,497.0" fill="#b04a30"/>
+<rect x="390" y="461" width="125" height="62" rx="9" fill="#fbf3e6" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="452.5" y="497" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">尿道</text>
+<path d="M517 492.0 L529 492.0" stroke="#b04a30" stroke-width="3"/>
+<polygon points="532,492.0 522,487.0 522,497.0" fill="#b04a30"/>
+<rect x="530" y="461" width="125" height="62" rx="9" fill="#e9e1d2" stroke="#d7cbb9" stroke-width="1.2"/>
+<text x="592.5" y="497" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">体外</text>
+<text x="40" y="610" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#2f2b24">头静脉→腋/锁骨下→头臂→上腔→右心；右心→肺→左心；左室→主动脉→肾动脉→肾；尿路排出体外。</text>
+</svg>

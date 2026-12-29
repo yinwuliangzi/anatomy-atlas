@@ -63,6 +63,15 @@
     }).join("");
   }
 
+  function questionImages(q) {
+    return (q.images || []).map(im =>
+      `<div class="subj-memory-image"><button type="button" data-subj-lightbox-src="${esc(im.src)}" data-subj-lightbox-caption="${esc(im.caption || "")}">` +
+        `<img src="${esc(im.src)}" alt="${esc(im.caption || q.q)}" loading="eager">` +
+        `<span class="subj-image-caption">${esc(im.caption || "")}</span>` +
+      `</button></div>`
+    ).join("");
+  }
+
   function questionCard(q) {
     const status = statusOf(q.id);
     const kw = q.keywords.map(x => `<span>${esc(x)}</span>`).join("");
@@ -70,9 +79,12 @@
     const models = (q.anatomyModels || []).map(id =>
       `<a href="models.html#model-${esc(id)}">${esc(id)}</a>`
     ).join("、");
+    const compare = ["L06", "L07", "L08"].includes(q.id)
+      ? `<a class="subj-compare-link" href="#nerve-compare">看神经横向对比</a>` : "";
     return `<article class="subj-card${status === "mastered" ? " is-mastered" : ""}" id="subj-${esc(q.id)}" data-id="${esc(q.id)}" data-type="${esc(q.type)}" data-system="${esc(q.system)}" data-model="${esc(q.answerModel)}" data-status="${esc(status)}">` +
       `<div class="subj-card-head"><span class="subj-id">${esc(q.id)}</span><span class="tag">${esc(typeLabel(q.type))}</span><span class="tag">${esc(q.system)}</span><span class="subj-status">${status === "mastered" ? "已掌握" : status === "learning" ? "再练" : "未练"}</span></div>` +
       `<p class="subj-q">${esc(q.q)}</p>` +
+      questionImages(q) +
       `<div class="subj-keywords"><b>关键词</b>${kw}</div>` +
       `<details class="subj-answer"><summary>展开标准答案</summary><div class="subj-answer-body">${esc(q.a)}</div></details>` +
       `<div class="subj-actions">` +
@@ -80,11 +92,24 @@
         `<button type="button" data-mark="mastered" data-id="${esc(q.id)}">会了</button>` +
         `<span class="subj-related">答题模型 ${esc(am ? am.title : q.answerModel)}${models ? ` · 解剖模型 ${models}` : ""}</span>` +
       `</div>` +
+      (compare ? `<div class="subj-compare-row">${compare}</div>` : "") +
     `</article>`;
   }
 
   function renderQuestionList() {
     $("#subjList").innerHTML = QS.map(questionCard).join("");
+  }
+
+  function renderComparison() {
+    const c = DATA.comparison;
+    if (!c) return;
+    const head = c.columns.map(x => `<th>${esc(x)}</th>`).join("");
+    const rows = c.rows.map(r => `<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map(x => `<td>${esc(x)}</td>`).join("")}</tr>`).join("");
+    $("#nerveCompare").innerHTML =
+      `<div class="table-scroll"><table class="nerve-compare">` +
+        `<thead><tr>${head}</tr></thead><tbody>${rows}</tbody>` +
+      `</table></div>` +
+      `<p class="compare-memory"><b>记忆钩子</b>${esc(c.memory || "")}</p>`;
   }
 
   function renderChips() {
@@ -205,13 +230,15 @@
     const lightboxImg = $("#subjLightboxImg");
     const lightboxCaption = $("#subjLightboxCaption");
     const close = () => { lightbox.hidden = true; lightboxImg.src = "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="; };
-    $("#answerModels").addEventListener("click", e => {
+    const handleLightbox = e => {
       const btn = e.target.closest("[data-subj-lightbox-src]");
       if (!btn) return;
       lightboxImg.src = btn.dataset.subjLightboxSrc;
       lightboxCaption.textContent = btn.dataset.subjLightboxCaption || "";
       lightbox.hidden = false;
-    });
+    };
+    $("#answerModels").addEventListener("click", handleLightbox);
+    $("#subjList").addEventListener("click", handleLightbox);
     $("#subjLightboxClose").addEventListener("click", close);
     lightbox.addEventListener("click", e => { if (e.target === lightbox) close(); });
     document.addEventListener("keydown", e => { if (e.key === "Escape" && !lightbox.hidden) close(); });
@@ -221,6 +248,7 @@
     renderAnswerModels();
     renderChips();
     renderQuestionList();
+    renderComparison();
     bind();
     applyFilter();
   }

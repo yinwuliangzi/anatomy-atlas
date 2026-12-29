@@ -80,7 +80,25 @@
 .subj-related a { color: var(--green); text-decoration: none; }
 .subj-related a:hover { color: var(--accent); }
 
+.subj-memory-image { margin: 8px 0 10px; border: 1px solid rgba(215, 203, 185, 0.75); background: #fffdf6; }
+.subj-memory-image button { display: block; width: 100%; padding: 0; border: 0; background: #fffdf6; cursor: zoom-in; }
+.subj-memory-image img { display: block; width: auto; max-width: 100%; height: auto; max-height: 360px; margin: 0 auto; background: #fffdf6; }
+.subj-image-caption { display: block; padding: 6px 9px; border-top: 1px solid rgba(215, 203, 185, 0.65); color: var(--muted); font-size: 10px; line-height: 1.5; text-align: left; }
+.subj-compare-row { margin-top: 6px; }
+.subj-compare-link { display: inline-block; padding: 3px 8px; border: 1px solid rgba(182, 68, 45, 0.35); color: var(--accent); text-decoration: none; font-size: 10px; }
+.subj-compare-link:hover { background: rgba(182, 68, 45, 0.06); }
+
+.table-scroll { overflow-x: auto; border: 1px solid var(--line); background: rgba(255, 253, 246, 0.6); }
+.nerve-compare { width: 100%; min-width: 760px; border-collapse: collapse; table-layout: fixed; }
+.nerve-compare th, .nerve-compare td { padding: 9px 10px; border-bottom: 1px solid rgba(215, 203, 185, 0.7); border-right: 1px solid rgba(215, 203, 185, 0.7); vertical-align: top; text-align: left; font-size: 11px; line-height: 1.55; color: #3d362c; }
+.nerve-compare th:last-child, .nerve-compare td:last-child { border-right: 0; }
+.nerve-compare thead th { background: rgba(49, 91, 76, 0.09); color: var(--green); font-family: var(--serif); font-size: 15px; font-weight: 500; }
+.nerve-compare tbody th { width: 78px; background: rgba(164, 119, 46, 0.06); color: var(--gold); font-size: 10px; font-weight: 600; }
+.compare-memory { margin: 12px 0 0; padding: 10px 13px; border-left: 3px solid var(--green); background: rgba(49, 91, 76, 0.045); color: #3d362c; font-size: 11.5px; line-height: 1.6; }
+.compare-memory b { color: var(--green); font-family: var(--mono); font-size: 9px; margin-right: 8px; }
+
 body.subj-blind .subj-keywords { display: none; }
+body.subj-blind .subj-memory-image { display: none; }
 body.subj-blind .subj-card { background: rgba(251, 247, 237, 0.58); }
 .subj-empty { margin: 18px 0; padding: 16px; border: 1px dashed var(--line); color: var(--muted); text-align: center; }
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-label="肺循环：右心室 → 左心房">
+<rect width="1000" height="380" fill="#fbf7ed"/>
+<text x="40" y="42" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="25" font-weight="700" fill="#1f5c3a">肺循环：右心室 → 左心房</text>
+<text x="40" y="67" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#756b5d">把“右心泵—肺—左心”压成四段</text>
+<rect x="38" y="122" width="160" height="88" rx="12" fill="#eef5f1" stroke="#d7cbb9" stroke-width="1.3"/>
+<text x="118.0" y="154" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">右心室</text>
+<text x="118.0" y="177" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#756b5d">起点</text>
+<path d="M201 166.0 L214 166.0" stroke="#b04a30" stroke-width="4"/>
+<polygon points="218,166.0 208,160.0 208,172.0" fill="#b04a30"/>
+<rect x="218" y="122" width="160" height="88" rx="12" fill="#cfe1ee" stroke="#d7cbb9" stroke-width="1.3"/>
+<text x="298.0" y="154" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">肺动脉干</text>
+<text x="298.0" y="177" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#756b5d">静脉血</text>
+<path d="M381 166.0 L394 166.0" stroke="#b04a30" stroke-width="4"/>
+<polygon points="398,166.0 388,160.0 388,172.0" fill="#b04a30"/>
+<rect x="398" y="122" width="160" height="88" rx="12" fill="#d9edf0" stroke="#d7cbb9" stroke-width="1.3"/>
+<text x="478.0" y="154" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">肺泡毛细血管</text>
+<text x="478.0" y="177" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#756b5d">气体交换</text>
+<path d="M561 166.0 L574 166.0" stroke="#b04a30" stroke-width="4"/>
+<polygon points="578,166.0 568,160.0 568,172.0" fill="#b04a30"/>
+<rect x="578" y="122" width="160" height="88" rx="12" fill="#f8d6c8" stroke="#d7cbb9" stroke-width="1.3"/>
+<text x="658.0" y="154" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">肺静脉</text>
+<text x="658.0" y="177" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#756b5d">动脉血</text>
+<path d="M741 166.0 L754 166.0" stroke="#b04a30" stroke-width="4"/>
+<polygon points="758,166.0 748,160.0 748,172.0" fill="#b04a30"/>
+<rect x="758" y="122" width="160" height="88" rx="12" fill="#fff2eb" stroke="#d7cbb9" stroke-width="1.3"/>
+<text x="838.0" y="154" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">左心房</text>
+<text x="838.0" y="177" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#756b5d">终点</text>
+<text x="40" y="300" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" fill="#2f2b24">肺循环：静脉血在肺泡毛细血管完成气体交换，变成动脉血回左心房。</text>
+</svg>
