@@ -1,0 +1,103 @@
+{
+  "meta": {"total": 6, "title": "Task 1 答题模型"},
+  "models": [
+    {
+      "id": "M01",
+      "title": "审题定位模型",
+      "formula": "题型 → 时间 → 对象/单位 → 两个 overview 候选",
+      "use": "动笔前的 3 分钟；所有 Task 1 题都先过这一关。",
+      "examples": ["L1U1", "L1U2", "L2U2"],
+      "image": "assets/tasks/ms1_u2.png",
+      "imageCaption": "先判地图、时间、对象；地图题的答案结构从审题就定了。",
+      "contrast": "易错：只看图不读题；漏掉年份/单位；把“可能的原因”当成图上的信息。",
+      "judge": [
+        "题型判别：数据图 / 地图 / 流程图；数据图再分动态（有时间变化）和静态（同一时间比较）。",
+        "时间判别：一般过去时 / 一般现在时 / 现在完成时；地图和流程图的时态最容易错。",
+        "输出判别：Intro 改写题目；Overview 写 2 个总体特征；Body 只写图上证据。"
+      ],
+      "systemAsk": "你先看了哪一项：图的标题、单位、时间，还是数据本身？有没有先写出两个 overview 候选？"
+    },
+    {
+      "id": "M02",
+      "title": "Overview 模型",
+      "formula": "总体趋势 / 最高最低 / 最显著差异——两句话，不写原因，不写观点",
+      "use": "所有 Task 1；没有 overview 的作文很难到 6.5+。",
+      "examples": ["L1U3", "L1U4", "L2U2"],
+      "image": "assets/tasks/ms1_u4.png",
+      "imageCaption": "折线图的 overview 抓“最高、增长最快、下降、稳定”，不要逐条报年份。",
+      "contrast": "易错：把 body 的细节搬进 overview；写成“I think”；漏掉例外（如 Canada 不变、Japan 最低）。",
+      "judge": [
+        "总趋势判别：上升/下降/稳定/波动；有没有例外。",
+        "极值判别：最高、最低、最大差距、最显著变化。",
+        "边界判别：overview 不写具体原因，不写个人评价；具体数字留给 body。"
+      ],
+      "systemAsk": "你能不能用两句话概括这张图？第一句写总体，第二句写最显著的差异或例外。"
+    },
+    {
+      "id": "M03",
+      "title": "数据图分组模型",
+      "formula": "动态看趋势，静态看比较；按时间 / 对象 / 高低分组，写两段",
+      "use": "柱状图、折线图、双图、多图；本范围 4 道数据图。",
+      "examples": ["L1U3", "L1U4", "L2U1"],
+      "image": "assets/tasks/ms1_u3.png",
+      "imageCaption": "静态柱状图：先分组，再写极值、相似点和倍数关系。",
+      "contrast": "易错：逐根柱子报数；没有比较；时态错；忽略 Canada 这类“例外”。",
+      "judge": [
+        "动态/静态判别：有时间变化就写 start→end、交叉、转折；没有时间就写 rank、gap、similarity。",
+        "分组判别：按国家、年龄、性别、年份或高低排序分组；不要按图的左右顺序流水账。",
+        "数据判别：比较倍数、差值、占比；数字要准确，不确定就用 approximately / around / just over。"
+      ],
+      "systemAsk": "如果两段 body 只有两个主题，你会按什么分组？每组里有没有比较，而不只是报一个数？"
+    },
+    {
+      "id": "M04",
+      "title": "地图模型",
+      "formula": "方位 + 地标 + 变化/不变；今昔地图用被动语态与现在完成时",
+      "use": "选址地图、今昔变化地图；本范围 2 道地图题。",
+      "examples": ["L1U2", "L2U4"],
+      "extraExample": "补充例：某购物中心 2010 vs now——停车场变广场，书店变咖啡店，地铁站保留；用 has been converted / has been removed / remains。",
+      "image": "assets/tasks/ms2_u4.png",
+      "imageCaption": "今昔地图：先写“哪些变了”，再写“哪些保留”；湖还在，是 overview 的关键稳定项。",
+      "contrast": "易错：只写 left/right，不写地标；漏掉不变项；把“现在”写成过去。",
+      "judge": [
+        "方位判别：north/south/east/west、left/right、opposite、between、next to、south of。",
+        "变化判别：built / removed / replaced / extended / converted / added；被动语态。",
+        "不变判别：remained / is still / has not changed；今昔地图至少留一句。"
+      ],
+      "systemAsk": "这张地图是“选址比较”还是“今昔变化”？两种地图的 overview 和 body 顺序一样吗？"
+    },
+    {
+      "id": "M05",
+      "title": "流程模型",
+      "formula": "起点 → 阶段（5–8 步）→ 终点；一般现在时被动语态 + 顺序词",
+      "use": "过程图、制作/种植/搭建流程；本范围 2 道流程图。",
+      "examples": ["L1U1", "L2U3"],
+      "extraExample": "补充例：纸张回收——collected → sorted → shredded → pulped → filtered → dried → made into new rolls。",
+      "image": "assets/tasks/ms1_u1.png",
+      "imageCaption": "流程图：先写阶段总数，再按起点到终点写；不要写“常识”，只写图上阶段。",
+      "contrast": "易错：漏阶段；把被动写成主动；用“you should”写成操作指南；没有终点。",
+      "judge": [
+        "阶段判别：数清图上有几个编号/几个动作；overview 写“几个阶段 + 起点/终点”。",
+        "顺序判别：First / After that / Next / Then / Finally；每个阶段一句，不要合并过多。",
+        "语态判别：一般现在时被动语态为主：is/are + V-pp；少数主动动作（如 customers buy）可以保留。"
+      ],
+      "systemAsk": "这张流程图有几个阶段？起点的动作是什么，终点的结果是什么？你能不能先用一句话把这两个说清？"
+    },
+    {
+      "id": "M06",
+      "title": "语言与检查模型",
+      "formula": "改写题目 → 数据/比较语言 → 时态一致 → 150+ 词 → 检查",
+      "use": "所有 Task 1；写完后的 3 分钟检查。",
+      "examples": ["L2U1", "L1U4", "L2U4"],
+      "image": "assets/tasks/ms2_u1.png",
+      "imageCaption": "双年份图：每个趋势都要有比较词和时间标记；不要只写“increase”。",
+      "contrast": "易错：照抄题干；百分比写成 number；overview 用数字堆砌；结尾写“In conclusion, I think…”。",
+      "judge": [
+        "改写判别：The chart shows / compares / gives information on ...；同义词替换但保持原意。",
+        "数据判别：percentage / proportion / rate；number / amount；approximately / around / just over / just under。",
+        "检查判别：时态、单复数、介词、单位、overview、词数、是否出现个人观点。"
+      ],
+      "systemAsk": "你的开头是不是只是抄题？你的 overview 有没有“总体+最显著”？你的 body 有没有比较而不是报数？"
+    }
+  ]
+}

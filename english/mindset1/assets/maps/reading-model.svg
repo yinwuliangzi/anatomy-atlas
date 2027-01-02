@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360">
+<rect width="1000" height="360" fill="#fbf7ed"/>
+<text x="34" y="40" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">阅读：题干 → 同义替换 → 原文证据</text>
+<text x="34" y="64" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">不要凭印象选；每个答案都要能回到原文一句。</text>
+<rect x="40" y="110" width="260" height="90" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="170.0" y="160.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#2f2b24">题干关键词</text>
+<text x="170.0" y="178.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">人名/数字/名词/限定词</text>
+<rect x="370" y="110" width="260" height="90" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="500.0" y="160.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#2f2b24">同义替换</text>
+<text x="500.0" y="178.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">词性/上下义/解释</text>
+<rect x="700" y="110" width="260" height="90" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="830.0" y="160.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#2f2b24">原文证据</text>
+<text x="830.0" y="178.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">定位到段落/句</text>
+<path d="M300 155 L365 155" stroke="#b04a30" stroke-width="3"/>
+<polygon points="365,155 357,150 357,160" fill="#b04a30"/>
+<path d="M630 155 L695 155" stroke="#b04a30" stroke-width="3"/>
+<polygon points="695,155 687,150 687,160" fill="#b04a30"/>
+<rect x="40" y="245" width="920" height="70" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="500.0" y="285.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">例：题干 benefits → 原文 advantages；题干 abroad → 原文 overseas；题干 make better → improve</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520">
+<rect width="1000" height="520" fill="#fbf7ed"/>
+<text x="34" y="40" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">8 个单元：Reading / Listening 一张图</text>
+<text x="34" y="64" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">先按话题定位，再按题型选模型。</text>
+<rect x="35" y="95" width="215" height="150" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="142.5" y="175.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">01  Relationships</text>
+<text x="142.5" y="193.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">家庭 / 友谊</text>
+<rect x="277" y="95" width="215" height="150" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="384.5" y="175.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">02  Places &amp; Buildings</text>
+<text x="384.5" y="193.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">住所 / 城镇</text>
+<rect x="519" y="95" width="215" height="150" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="626.5" y="175.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">03  Education &amp; Employment</text>
+<text x="626.5" y="193.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">教育 / 工作</text>
+<rect x="761" y="95" width="215" height="150" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="868.5" y="175.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">04  Food &amp; Drink</text>
+<text x="868.5" y="193.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">食物 / 文化</text>
+<rect x="35" y="280" width="215" height="150" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="142.5" y="360.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">05  Consumerism</text>
+<text x="142.5" y="378.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">购物 / 市场</text>
+<rect x="277" y="280" width="215" height="150" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="384.5" y="360.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">06  Leisure Time</text>
+<text x="384.5" y="378.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">运动 / 路线</text>
+<rect x="519" y="280" width="215" height="150" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="626.5" y="360.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">07  Fame &amp; Media</text>
+<text x="626.5" y="378.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">网络 / 名气</text>
+<rect x="761" y="280" width="215" height="150" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="868.5" y="360.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">08  Natural World</text>
+<text x="868.5" y="378.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">动物 / 保护</text>
+<text x="34" y="485" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#756b5d">阅读：先看题型（short answer / T F NG / matching / completion）；听力：先看 Section 与场景。</text>
+</svg>

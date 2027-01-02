@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "title": "大学雅思写作 Task 1 · Mindset 1/2 Units 1–4",
+    "source": "Mindset for IELTS Skills Modules, Level 1/2, Writing Exercise 10",
+    "total": 8,
+    "types": {
+      "数据图": 4,
+      "地图": 2,
+      "流程图": 2
+    },
+    "levels": {
+      "Level 1": 4,
+      "Level 2": 4
+    }
+  },
+  "tasks": [
+    {
+      "id": "L1U1",
+      "level": "Level 1",
+      "unit": 1,
+      "type": "流程图",
+      "taskForm": "过程图",
+      "title": "香蕉从种植到出售",
+      "prompt": "The diagram shows the process of growing bananas for selling in supermarkets.",
+      "image": "assets/tasks/ms1_u1.png",
+      "model": "M05",
+      "tenses": "一般现在时被动语态（are grown / are picked / are shipped）",
+      "units": "7 个阶段；时间 9–12 个月；温度 25–30°C；冷藏 13.3°C",
+      "overview": "There are seven main stages, from growing the bananas to customers buying them; the bananas are grown, picked green, checked, shipped in fridges, ripened in special rooms, delivered and finally bought.",
+      "keyFeatures": [
+        "种植 9–12 个月，25–30°C，需要大量雨水",
+        "青色采摘；检查时好果保留、坏果丢弃",
+        "冷藏运输 13.3°C；在特殊房间变黄；卡车送到超市；顾客购买"
+      ],
+      "plan": [
+        "Introduction：改写题目——流程图展示香蕉从种植到超市售卖的过程。",
+        "Overview：7 个阶段；起点是种植，终点是顾客购买；绿色→黄色。",
+        "Body 1：Growing → Picking → Checking → Shipping。",
+        "Body 2：Resting → Delivery → Buying。"
+      ],
+      "answer": "The diagram explains how bananas are produced before they are bought in shops. It shows several stages of production from the growing and picking stages to when lorries deliver the bananas to supermarkets and customers buy them when they are going food shopping. There are seven main stages between the bananas being planted and being bought.\n\nFirst of all, the bananas are grown for between nine months and a year. The temperature should be around 27°C and they need plenty of rain. After that, the bananas are picked when they are still green. During the checking stage, the good bananas are kept and the bad ones are thrown away. Next the bananas are shipped in fridges at 13.3°C.\n\nAfter this comes the resting stage when the bananas become yellow in special rooms. The ripe fruit is then packed into lorries and delivered to the supermarkets. Finally, customers buy the bananas when they are shopping.",
+      "wordCount": 154,
+      "language": [
+        "are grown for between nine months and a year",
+        "picked when they are still green",
+        "good bananas are kept / bad ones are thrown away",
+        "shipped in fridges at 13.3°C",
+        "in special rooms"
+      ],
+      "pitfall": "不要把流程图写成“砍树、装箱”的常识故事；只写图上出现的阶段。注意每个阶段的被动语态和顺序连接词。",
+      "source": "Mindset for IELTS Level 1 Skills Modules, Unit 1, Writing Exercise 10"
+    },
+    {
+      "id": "L1U2",
+      "level": "Level 1",
+      "unit": 2,
+      "type": "地图",
+      "taskForm": "地点比较地图",
+      "title": "巴黎市中心两家餐厅选址",
+      "prompt": "The map shows the centre of Paris. A company wants to open a new restaurant in the area. The map shows two possible locations for the restaurant.",
+      "image": "assets/tasks/ms1_u2.png",
+      "model": "M04",
+      "tenses": "一般现在时（位置）；比较/评估用 may / would / could",
+      "units": "两个选址；游客数：8,000 / 2,000 / 16,000 / 750 / 500",
+      "overview": "Both locations are on the River Seine near tourist attractions and parks; Location 2 is close to the Eiffel Tower and has more nearby visitors, while Location 1 is near the Maritime Museum and the Aquarium.",
+      "keyFeatures": [
+        "Location 1：Right Bank，Maritime Museum 西侧、公园旁；Bir-Hakeim Bridge 东侧，对面是 sports centre；附近 10,000 游客/天",
+        "Location 2：Left Bank，Eiffel Tower 与 Art Gallery 之间；靠近 Lena Bridge 和公园；附近 17,250 游客/天",
+        "Location 2 更靠近 Eiffel Tower；Location 1 靠近海事博物馆和水族馆"
+      ],
+      "plan": [
+        "Introduction：改写题目——地图展示巴黎市中心两个餐厅候选位置。",
+        "Overview：两个位置都在塞纳河畔、旅游景点附近；Location 2 游客更多。",
+        "Body 1：Location 1 的位置、周边地标、游客量。",
+        "Body 2：Location 2 的位置、周边地标、游客量；做对比。"
+      ],
+      "answer": "The map shows two possible positions for a new restaurant in central Paris. Location 1 is on the Right Bank of the River Seine, west of the Maritime Museum and a park. This location is east of Bir-Hakeim Bridge and opposite a sports centre, which is on the Left Bank. Location 1 would be good for the 10,000 tourists who visit the Maritime Museum and the Aquarium every day. It would also offer views of the river and nearby park, which may prove popular with visitors.\n\nLocation 2 is on the Left Bank between the Eiffel Tower and an art gallery. This location is near Lena Bridge and is also near a park. One benefit of opening the restaurant here is that the attractions on the Left Bank receive more than 17,000 visitors each day. These visitors could eat lunch at the restaurant and then climb the Eiffel Tower to see the view of Paris. Alternatively, they could visit the sports centre or art gallery and then eat dinner there. Furthermore, visitors to a restaurant here would have great views of the Eiffel Tower while they eat.",
+      "wordCount": 187,
+      "language": [
+        "on the Right Bank / on the Left Bank",
+        "west of the Maritime Museum",
+        "east of Bir-Hakeim Bridge",
+        "opposite a sports centre",
+        "between the Eiffel Tower and an art gallery",
+        "near Lena Bridge"
+      ],
+      "pitfall": "地图题不要只写“Location 1 is good / Location 2 is good”；要用方位词和地标做对比。官方答案包含“would be good for / views”等评估，考试作答仍要围绕图中信息。",
+      "source": "Mindset for IELTS Level 1 Skills Modules, Unit 2, Writing Exercise 10"
+    },
+    {
+      "id": "L1U3",
+      "level": "Level 1",
+      "unit": 3,
+      "type": "数据图",
+      "taskForm": "分组柱状图",
+      "title": "四国游客在希腊的休闲活动时间",
+      "prompt": "The chart shows the average number of hours each day that Chinese, American, Turkish and Brazilian tourists spent doing leisure activities while on holiday in Greece in August 2015.",
+      "image": "assets/tasks/ms1_u3.png",
+      "model": "M03",
+      "tenses": "一般过去时（spent）",
+      "units": "小时/天；四国游客；三项活动",
+      "overview": "Reading books was the most time-consuming activity overall, while visiting places was the least; Chinese tourists read the most, and Brazilian tourists spent the most time at the beach.",
+      "keyFeatures": [
+        "Chinese：reading 8 小时；visiting places 1 小时",
+        "Brazilian：beach 6 小时；reading 4 小时",
+        "American 和 Turkish：visiting places 均为 3 小时；Turkish 与 Brazilian reading 均为 4 小时",
+        "Chinese 的 reading 是 Turkish/Brazilian 的两倍；American/Turkish 的 visiting 是 Chinese 的三倍"
+      ],
+      "plan": [
+        "Introduction：改写题目——柱状图比较四国游客在希腊度假时三项休闲活动的日均时长。",
+        "Overview：reading 总体最多，visiting places 最少；Chinese 阅读最多，Brazilian 海滩最多。",
+        "Body 1：Chinese 与 Brazilian 的显著特征（极值）。",
+        "Body 2：American 与 Turkish 的相似点，以及倍数比较。"
+      ],
+      "answer": "The bar chart compares the amount of time each day that people from four different countries spent doing activities while on holiday in Greece in August 2015. The activities were going to the beach, visiting different attractions, and reading.\n\nOverall, the tourists spent the most time reading books while they spent the least time visiting places. The Chinese tourists spent the longest reading books with a total of eight hours per day. By contrast, the Brazilians spent the longest at the beach with a total of six hours.\n\nBoth the American and the Turkish tourists spent the same number of hours every day visiting places with a total of three hours each. Similarly, the Turkish and Brazilian groups spent a total of four hours each reading books. The Chinese tourists spent twice the amount of time reading books as the Turkish and Brazilian tourists, whereas the American and Turkish groups spent three times the amount of time visiting places as the Chinese group.",
+      "wordCount": 163,
+      "language": [
+        "spent the most time reading books",
+        "spent the least time visiting places",
+        "By contrast",
+        "spent the same number of hours",
+        "twice the amount of time",
+        "three times the amount of time"
+      ],
+      "pitfall": "静态柱状图不要逐根柱子报数；先分组（Chinese / Brazilian / American & Turkish），再写极值、相似点和倍数。",
+      "source": "Mindset for IELTS Level 1 Skills Modules, Unit 3, Writing Exercise 10"
+    },
+    {
+      "id": "L1U4",
+      "level": "Level 1",
+      "unit": 4,
+      "type": "数据图",
+      "taskForm": "折线图",
+      "title": "四家国际博物馆 1980–2015 年游客量",
+      "prompt": "The graph shows the number of visitors to four international museums between 1980 and 2015.",
+      "image": "assets/tasks/ms1_u4.png",
+      "model": "M03",
+      "tenses": "一般过去时（increased / fell / remained）",
+      "units": "百万人次；1980–2015；四家博物馆",
+      "overview": "The Egyptian Museum was the most popular throughout, while the Tokyo National Museum rose fastest; the National Museum of Anthropology declined, and the Hermitage remained broadly stable.",
+      "keyFeatures": [
+        "Egyptian：约 8 → 9 百万，始终最高",
+        "Tokyo：约 4.8 → 9 百万，增长最快",
+        "National Museum of Anthropology：约 4.2 → 2.2 百万，持续下降",
+        "Hermitage：约 3.8 → 3.0 → 3.8 百万，总体稳定"
+      ],
+      "plan": [
+        "Introduction：改写题目——折线图展示 1980–2015 四家国际博物馆游客量。",
+        "Overview：Egyptian 最高；Tokyo 增长最快；Anthropology 下降；Hermitage 稳定。",
+        "Body 1：Egyptian 与 Tokyo 两条上升线。",
+        "Body 2：National Museum of Anthropology 与 Hermitage。"
+      ],
+      "answer": "The line graph shows how many people visited four museums in different countries in the world between 1980 and 2015.\n\nAll in all, the Egyptian Museum was the most popular, with between approximately 8 and 9 million visitors each year. The least popular were the Hermitage and the National Museum of Anthropology, with no more than 4 million visitors each year.\n\nThe number of visitors to the National Museum of Anthropology decreased slowly from just over 4 million in 1980 to around 2 million in 2015. By contrast, the visitors to the Tokyo National Museum increased from just under 5 million in 1980 to around 9 million in 2015.\n\nIn addition, the number of visitors to the Hermitage stayed about the same over the thirty-five year period. They fell from just under 4 million in 1980 to just over 3 million in 2000 and then rose to just under 4 million again in 2015.",
+      "wordCount": 154,
+      "language": [
+        "the most popular",
+        "the least popular",
+        "decreased slowly from ... to ...",
+        "By contrast",
+        "increased from ... to ...",
+        "stayed about the same",
+        "over the thirty-five year period"
+      ],
+      "pitfall": "折线图要写趋势（上升/下降/稳定/波动），不要只写单个年份的点；overview 要选最显著的两条趋势，不要四条线平均用力。",
+      "source": "Mindset for IELTS Level 1 Skills Modules, Unit 4, Writing Exercise 10"
+    },
+    {
+      "id": "L2U1",
+      "level": "Level 2",
+      "unit": 1,
+      "type": "数据图",
+      "taskForm": "双年份柱状图",
+      "title": "五国女性接受高等教育比例",
+      "prompt": "The chart gives information on the percentage of women going into higher education in five countries for the years 1970 and 2005.",
+      "image": "assets/tasks/ms2_u1.png",
+      "model": "M03",
+      "tenses": "一般过去时（was / rose / remained）",
+      "units": "百分比；1970 / 2005；五国",
+      "overview": "The proportion of women entering higher education rose in all countries except Canada; Canada remained highest at 60%, while Japan started lowest and doubled to 40% but was still the lowest in 2005.",
+      "keyFeatures": [
+        "Canada：1970 和 2005 都是 60%，唯一没有上升",
+        "Japan：20% → 40%，翻倍，但仍是 2005 最低",
+        "UK：35% → 61%，Germany：50% → 55%，USA：40% → 58%",
+        "2005 年除 Japan 外都超过 50%"
+      ],
+      "plan": [
+        "Introduction：改写题目——柱状图比较五国女性 1970/2005 接受高等教育比例。",
+        "Overview：总体上升；Canada 最高且不变；Japan 最低但翻倍。",
+        "Body 1：Canada、Japan。",
+        "Body 2：UK、USA、Germany；做比较。"
+      ],
+      "answer": "The bar chart shows the percentage of females entering higher education in the years 1970 and 2005. The chart shows the percentages in five countries, the UK, the USA, Canada, Japan and Germany. Overall, the proportion of women in higher education increased in the five countries.\n\nIn general, there were more female students in 2005 than in 1970, with more than half of women in higher education in all of the countries apart from Japan. In four of the countries, the percentage of women going into higher education rose.\n\nThe most dramatic change was in Japan, where the percentage doubled from 20% to 40%. The smallest change was seen in Germany, where the number increased only from 50% to 55%. The only country in which there was not an increase was Canada. Although the percentage of Canadian women going into higher education remained the same at 60%, this was the highest in 1970 and equal highest with the UK in 2005.",
+      "wordCount": 161,
+      "language": [
+        "the percentage of females entering higher education",
+        "the proportion of women",
+        "increased in five countries",
+        "the most dramatic change",
+        "doubled from 20% to 40%",
+        "remained the same at 60%"
+      ],
+      "pitfall": "注意“总体上升”与“Canada 不变”的冲突；overview 里要保留例外。不要把 Canada 写成上升；Japan 翻倍但仍是低位。",
+      "source": "Mindset for IELTS Level 2 Skills Modules, Unit 1, Writing Exercise 10"
+    },
+    {
+      "id": "L2U2",
+      "level": "Level 2",
+      "unit": 2,
+      "type": "数据图",
+      "taskForm": "双年份双柱状图",
+      "title": "三国男女就业比例 2005/2015",
+      "prompt": "The bar charts below show the percentages of men and women in employment in three countries in 2005 and 2015.",
+      "image": "assets/tasks/ms2_u2.png",
+      "model": "M03",
+      "tenses": "一般过去时（was / rose / increased）",
+      "units": "百分比；2005/2015；三国 × 男女",
+      "overview": "Male employment was higher than female employment in every country in both years; all groups rose, with women’s rates increasing faster, though Japan still had the widest gender gap.",
+      "keyFeatures": [
+        "男性始终高于女性（所有国家、两年）",
+        "Japan male：约 75% → 78%；female：约 30% → 35%，差距最大",
+        "Australia male：约 62% → 70%；female：约 37% → 54%",
+        "Ireland male：约 67% → 70%；female：约 44% → 50%"
+      ],
+      "plan": [
+        "Introduction：改写题目——两幅柱状图比较三国 2005/2015 男女就业比例。",
+        "Overview：男性始终高于女性；所有组别均上升；女性升幅更明显；Japan 差距最大。",
+        "Body 1：Japan 与 Australia 的男性/女性数据。",
+        "Body 2：Ireland 与 Japan 的性别差距；比较。"
+      ],
+      "answer": "The two charts show the percentages of men and women in employment in three countries in the years 2005 and 2015. In general, we can see that the percentages of working people increased, with the proportion of women showing the most significant rise.\n\nIn all of the countries covered, and in both years, the number of men in employment was greater than the number of women. Japan has the highest rate of male employment – approximately 75% in 2005, rising slightly to about 78% in 2015 – and Australia has the lowest – just over 60% in 2005 and 70% in 2015.\n\nThe proportion of women in employment was lower than men in all of the countries covered over the two years. It was below 50% everywhere in 2005, but the figures had risen by 2015. In Australia, over half of the women were working, and in Ireland the figure was exactly 50%. In contrast, the number of Japanese women who were working was only about 35% compared with a percentage which was more than double for men at over 70%.",
+      "wordCount": 178,
+      "language": [
+        "in all of the countries covered",
+        "was greater than",
+        "the highest rate of male employment",
+        "rising slightly to",
+        "below 50% everywhere",
+        "the proportion of women",
+        "more than double for men"
+      ],
+      "pitfall": "两幅图不要分开写成“2005 图 + 2015 图”两段；按主题分组（男性/女性、国家、性别差距）更有比较。注意：官方范文用 number of men/women 指比例；正式写作更准确用 proportion/percentage of men/women。",
+      "source": "Mindset for IELTS Level 2 Skills Modules, Unit 2, Writing Exercise 10"
+    },
+    {
+      "id": "L2U3",
+      "level": "Level 2",
+      "unit": 3,
+      "type": "流程图",
+      "taskForm": "搭建过程图",
+      "title": "搭建 tepee 帐篷",
+      "prompt": "The diagram shows how a type of tent called a tepee is built.",
+      "image": "assets/tasks/ms2_u3.png",
+      "model": "M05",
+      "tenses": "一般现在时被动语态（are tied / is pulled / is wrapped / are pinned）",
+      "units": "8 个步骤；三根长棍、绳子、帆布、金属钉",
+      "overview": "The process has eight stages, starting with tying three sticks into a tripod, adding more sticks and a rope frame, then covering the frame with canvas and fixing it to the ground.",
+      "keyFeatures": [
+        "3 根长棍用绳子绑成 tripod",
+        "增加更多棍子；绳子缠绕加固",
+        "帆布卷在棍子上，抬起后展开",
+        "用 metal pins 固定接缝；底部固定到地面"
+      ],
+      "plan": [
+        "Introduction：改写题目——流程图展示 tepee 帐篷的搭建过程。",
+        "Overview：8 个阶段；先搭木架，再覆盖帆布并固定。",
+        "Body 1：Sticks → tripod → more sticks → rope wrapping。",
+        "Body 2：Canvas → unroll → metal pins → fix bottom。"
+      ],
+      "answer": "The diagram shows the eight stages needed to build a tepee. The process begins by tying together three long sticks and ends by attaching the canvas to the ground to form the tepee.\n\nFirstly, you need three long sticks of the same length which are tied together by rope. The rope is then pulled to form a frame with three legs, which is called a tripod. Next, more sticks are added to the tripod to make the frame strong and the rope is wrapped around the whole structure to keep it all together.\n\nAfter this has been done, a canvas is wrapped around a separate stick. This is lifted against the structure and the canvas is unrolled around the tepee. To keep the canvas in place, the ends are then pinned together using metal pins. Finally, the bottom of the canvas is fixed to the ground. The tepee is complete.",
+      "wordCount": 150,
+      "language": [
+        "is tied together by rope",
+        "is called a tripod",
+        "more sticks are added",
+        "the rope is wrapped around",
+        "a canvas is wrapped around",
+        "pinned together using metal pins",
+        "fixed to the ground"
+      ],
+      "pitfall": "流程图不要用“you should”写成操作指南；官方答案使用了 you need，但更稳的是被动语态。注意 8 个步骤完整，不遗漏 metal pins 和 fixed to ground。",
+      "source": "Mindset for IELTS Level 2 Skills Modules, Unit 3, Writing Exercise 10"
+    },
+    {
+      "id": "L2U4",
+      "level": "Level 2",
+      "unit": 4,
+      "type": "地图",
+      "taskForm": "同一地点今昔变化图",
+      "title": "大学校园 2006 年至今的改造",
+      "prompt": "The maps show improvements that have been made to a university campus between 2006 and the present day.",
+      "image": "assets/tasks/ms2_u4.png",
+      "model": "M04",
+      "tenses": "现在完成时被动语态（has been replaced / has been extended）/ 一般过去时",
+      "units": "2006 vs present；学生宿舍、教学楼、湖、草坪、商店",
+      "overview": "The campus has been expanded and upgraded: student accommodation has increased, the teaching facilities have been reorganized into separate arts and science buildings, and the lake remains central while the lawn and seating area have been removed.",
+      "keyFeatures": [
+        "Student accommodation 数量/规模增加",
+        "湖以南旧宿舍被拆，改为 shops/offices 等学生设施",
+        "原教学 block 分成 Arts building；北侧新建 Science building（取代旧 University offices）",
+        "Lake 保留；Lawn & seating area 被移除"
+      ],
+      "plan": [
+        "Introduction：改写题目——两幅地图展示校园从 2006 到现在的改造。",
+        "Overview：校园扩大升级；住宿增加；教学设施重组；湖保留；草坪/座椅移除。",
+        "Body 1：Accommodation 与 student facilities 的变化。",
+        "Body 2：Teaching facilities、science building、lake 与 lawn 的变化。"
+      ],
+      "answer": "The two maps show the development of a university campus from 2006 to the present day. It can be seen from the maps that the campus has been improved and extended, with much more student accommodation and facilities than previously.\n\nFirstly, the number of student accommodation buildings has been increased in number and size. A previous accommodation block south of the lake has been destroyed and replaced by a new building for students, which includes shops and offices. In addition, the teaching facilities have been extended. The previous single teaching block has been changed into a block only for arts subjects and there is a new building for the sciences to the north of the campus. This has replaced the old university offices. The lawn and outside seating area which were next to the lake have been removed. The lake, however, has remained and is still the central point of the campus.",
+      "wordCount": 152,
+      "language": [
+        "has been improved and extended",
+        "has been increased in number and size",
+        "has been destroyed and replaced by",
+        "has been changed into",
+        "there is a new building for",
+        "have been removed",
+        "has remained",
+        "is still the central point"
+      ],
+      "pitfall": "今昔地图要写“变化”和“不变”；时态用现在完成时被动语态。不要把“湖还在”漏掉；不要编造地图上没有的建筑用途。",
+      "source": "Mindset for IELTS Level 2 Skills Modules, Unit 4, Writing Exercise 10"
+    }
+  ]
+}

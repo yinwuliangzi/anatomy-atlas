@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+<rect width="1000" height="600" fill="#fbf7ed"/>
+<text x="34" y="40" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">前庭蜗器：外耳—中耳—内耳</text>
+<text x="34" y="64" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">鼓室六壁与内耳迷路是两块高频考点</text>
+<rect x="42" y="110" width="250" height="90" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="167.0" y="160.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#2f2b24">外耳</text>
+<text x="167.0" y="178.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">外耳道；鼓膜</text>
+<rect x="335" y="110" width="330" height="90" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="500.0" y="160.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#2f2b24">中耳</text>
+<text x="500.0" y="178.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">鼓室 / 咽鼓管 / 乳突窦 / 乳突小房</text>
+<rect x="710" y="110" width="245" height="90" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="832.5" y="160.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#2f2b24">内耳</text>
+<text x="832.5" y="178.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">骨迷路 / 膜迷路</text>
+<path d="M292 155 L330 155" stroke="#b04a30" stroke-width="3"/>
+<polygon points="330,155 322,150 322,160" fill="#b04a30"/>
+<path d="M665 155 L705 155" stroke="#b04a30" stroke-width="3"/>
+<polygon points="705,155 697,150 697,160" fill="#b04a30"/>
+<rect x="42" y="245" width="440" height="125" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="262.0" y="312.5" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">鼓室六壁</text>
+<text x="262.0" y="330.5" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">上：盖壁（颅中窝）；下：颈静脉壁；前：颈动脉壁</text>
+<rect x="510" y="245" width="447" height="125" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="733.5" y="312.5" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">后：乳突壁；外：鼓膜壁；内：迷路壁</text>
+<text x="733.5" y="330.5" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">岬、前庭窗、蜗窗、面神经管凸</text>
+<rect x="42" y="405" width="440" height="100" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="262.0" y="460.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">骨迷路</text>
+<text x="262.0" y="478.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">骨半规管 / 前庭 / 耳蜗</text>
+<rect x="510" y="405" width="447" height="100" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="733.5" y="460.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">膜迷路</text>
+<text x="733.5" y="478.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">膜半规管 / 椭圆囊 / 球囊 / 蜗管</text>
+<text x="34" y="555" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#756b5d">听觉感受器：螺旋器（Corti器，位于蜗管鼓壁）；位觉感受器：壶腹嵴、球囊斑、椭圆囊斑。</text>
+</svg>

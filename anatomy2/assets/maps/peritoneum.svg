@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360">
+<rect width="1000" height="360" fill="#fbf7ed"/>
+<text x="34" y="40" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">腹膜：壁层—腔隙—脏层</text>
+<text x="34" y="64" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">腹膜腔是一个潜在间隙；女性可经输卵管与外界相通</text>
+<rect x="45" y="115" width="210" height="100" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="150.0" y="170.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#2f2b24">壁腹膜</text>
+<text x="150.0" y="188.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">衬于腹盆腔内面</text>
+<rect x="390" y="115" width="220" height="100" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="500.0" y="170.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#2f2b24">腹膜腔</text>
+<text x="500.0" y="188.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">潜在间隙</text>
+<rect x="690" y="115" width="210" height="100" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="795.0" y="170.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" fill="#2f2b24">脏腹膜</text>
+<text x="795.0" y="188.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">覆盖脏器表面</text>
+<path d="M260 165 L385 165" stroke="#b04a30" stroke-width="3"/>
+<polygon points="385,165 377,160 377,170" fill="#b04a30"/>
+<path d="M615 165 L685 165" stroke="#b04a30" stroke-width="3"/>
+<polygon points="685,165 677,160 677,170" fill="#b04a30"/>
+<rect x="45" y="255" width="300" height="70" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="195.0" y="295.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">男性：封闭腔隙</text>
+<rect x="390" y="255" width="510" height="70" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="645.0" y="295.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">女性：经输卵管腹腔口→输卵管→子宫→阴道通外界</text>
+</svg>

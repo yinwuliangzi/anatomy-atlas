@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="中国近现代史纲要 1–10 章复习：7 个模型、10 章卡片、262 张原题图片（234选择 + 28大题）。">
+  <title>中国近现代史纲要 · 1–10章模型先行复习</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231b1915'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='serif' font-size='29' fill='%23fbf7ed'%3E史%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="review.css">
+</head>
+<body>
+  <a class="skip-link" href="#chapters">跳到十章卡片</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="index.html"><span class="seal">史</span><span class="brand-text"><strong>中国近现代史纲要</strong><em>1–10章 · 模型先行</em></span></a>
+    <nav class="main-nav" aria-label="页内导航">
+      <a href="#models">答题模型</a>
+      <a href="#chapters">十章</a>
+      <a href="#gallery">262 张习题</a>
+      <a href="#seven">七维</a>
+      <a href="#selftest">自测</a>
+    </nav>
+    <div class="header-meta"><i></i><span>复习材料</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">中国近现代史纲要 · 今天 1–10 章习题</p>
+        <h1>先把历史<br><em>放回时间轴，<br>再挂到模型上。</em></h1>
+        <p class="lead">10 章、262 张原题图（234 道选择 + 28 道大题）。先看 7 个答题模型，再用十章卡片抓主线，最后回到原题图片做闭卷识别。</p>
+        <div class="stats">
+          <div><strong>10</strong><span>章节</span></div>
+          <div><strong>7</strong><span>答题模型</span></div>
+          <div><strong>262</strong><span>原题图片</span></div>
+          <div><strong>28</strong><span>大题图</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#models">看 7 个模型</a>
+          <a class="btn" href="#chapters">看十章主线</a>
+          <a class="btn" href="exports/中国近现代史纲要_1-10章_模型先行复习手册.pdf" download>下载 PDF 复习手册</a>
+        </div>
+      </div>
+      <aside class="hero-aside">
+        <div class="aside-top"><span class="mono">HISTORY LOGIC</span><span class="pill">先模型</span></div>
+        <h2>两个层次</h2>
+        <div class="aside-row"><b>模型层</b><span>时间轴、社会矛盾、阶级探索、中国革命道路、建设改革、会议链、大题答题。</span></div>
+        <div class="aside-row"><b>记忆层</b><span>10 章主线、关键时间、易错点、262 张原题图。</span></div>
+        <div class="aside-row"><b>顺序</b><span>时间轴 → 章节主线 → 模型 → 原题 → 闭卷复述。</span></div>
+        <div class="aside-row"><b>边界</b><span>先判断“哪一段、哪一阶级、哪一任务”，再背细节。</span></div>
+        <p class="aside-note">这 10 章不是零散知识点：近代史的两大任务、中共革命道路、社会主义建设与改革开放，是同一条主线。</p>
+      </aside>
+    </section>
+
+    <section class="section" id="models">
+      <header class="section-head"><span class="section-index">01</span><div><h2>7 个答题模型</h2><p>每个模型先给章节例子，再给公式、判联和易错对照。做题时先选模型。</p></div><span class="section-aside mono">MODELS</span></header>
+      <div id="modelList" class="model-grid"></div>
+    </section>
+
+    <section class="section section-alt" id="chapters">
+      <header class="section-head"><span class="section-index">02</span><div><h2>十章主线</h2><p>每章只抓：时间段、核心判断、必背关键词、易错点、本章大题。</p></div><span class="section-aside mono">10 CHAPTERS</span></header>
+      <div id="chapterList" class="chapter-grid"></div>
+    </section>
+
+    <section class="section" id="gallery">
+      <header class="section-head"><span class="section-index">03</span><div><h2>262 张原题</h2><p>按章节和题型筛选；点击图片放大。选择/大题答案都保留在原图中。</p></div><span class="section-aside mono">QUESTION BANK</span></header>
+      <div class="gallery-filter">
+        <div class="chips" id="chapterChips"></div>
+        <div class="chips" id="sectionChips"></div>
+        <div class="right"><button class="chip" id="randomBig" type="button">随机看一道大题</button></div>
+      </div>
+      <div class="progress-line"><span id="qCount">262 / 262 张</span><span class="mono">234 CHOICE · 28 BIG</span></div>
+      <div id="qGrid" class="q-grid"></div>
+    </section>
+
+    <section class="section section-alt" id="seven">
+      <header class="section-head"><span class="section-index">04</span><div><h2>七维复习</h2><p>同一套标准，换到历史复习的动作：定位、判联、挂系统、说人话、换题、闭卷、出题。</p></div><span class="section-aside mono">7 DIMENSIONS</span></header>
+      <div class="seven-grid">
+        <article class="seven-card"><span class="mono">方向</span><h3>先例子，后公式</h3><p>每个模型先看章节/事件，再总结答题公式。</p></article>
+        <article class="seven-card"><span class="mono">判联</span><h3>判阶段</h3><p>先问“哪一段”，再问“哪一阶级/哪一会议/哪一矛盾”。</p></article>
+        <article class="seven-card"><span class="mono">系统</span><h3>挂到时间轴</h3><p>每个细节都要能放回 1840–1949–1956–1978–2012。</p></article>
+        <article class="seven-card"><span class="mono">语言</span><h3>关键词 ↔ 史实</h3><p>先看关键词说事件，再看事件说时间/意义。</p></article>
+        <article class="seven-card"><span class="mono">复用</span><h3>同一模型换章</h3><p>阶级探索模型可以套第 2、3 章；会议链套第 4–10 章。</p></article>
+        <article class="seven-card"><span class="mono">内隐</span><h3>10 分钟口述</h3><p>随机抽一章，10 分钟说出时间段、主线、3 个关键词。</p></article>
+        <article class="seven-card"><span class="mono">原创</span><h3>自己出题</h3><p>改一个年份或会议，自己写一道选择/辨析题。</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="selftest">
+      <header class="section-head"><span class="section-index">05</span><div><h2>闭卷自测</h2><p>遮住章节卡，随机抽一章，先口述再对照；大题先自己列要点。</p></div><span class="section-aside mono">SELF TEST</span></header>
+      <div class="selftest-panel">
+        <div class="timer" id="timer">10:00</div>
+        <div class="selftest-copy"><p id="selfTestText">点击“抽一章”，随机抽一章，10 分钟内说出时间段、主线、3 个关键词。</p><div class="self-test-actions"><button class="btn primary" id="pickChapter" type="button">抽一章</button><button class="btn" id="startTimer" type="button">开始计时</button><button class="btn" id="resetTimer" type="button">重置</button></div></div>
+      </div>
+      <div class="checklist"><span class="mono">口述检查</span><span>□ 时间段</span><span>□ 核心判断</span><span>□ 2 个事件</span><span>□ 1 个会议/文件</span><span>□ 1 个大题</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div><span class="seal small">史</span><strong>中国近现代史纲要</strong> / 1–10章</div><p>复习材料 · 先结构，再细节；先闭卷，再对题。</p><a href="#top">回到顶部 ↑</a></footer>
+
+  <div class="lightbox" id="lightbox" hidden><div class="lightbox-panel" role="dialog" aria-modal="true" aria-label="图片放大"><button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭">×</button><img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt=""><p id="lightboxCaption"></p></div></div>
+  <script src="data/models-data.js"></script>
+  <script src="data/chapters-data.js"></script>
+  <script src="data/questions-data.js"></script>
+  <script src="review.js"></script>
+</body>
+</html>

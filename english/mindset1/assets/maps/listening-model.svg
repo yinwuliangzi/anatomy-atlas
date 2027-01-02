@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430">
+<rect width="1000" height="430" fill="#fbf7ed"/>
+<text x="34" y="40" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">听力：先预测，再听细节，最后拼写检查</text>
+<text x="34" y="64" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">Section 1 日常；Section 2 场所/地图；Section 3 学术讨论；Section 4 讲座</text>
+<rect x="40" y="110" width="200" height="80" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="140.0" y="155.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">预判</text>
+<text x="140.0" y="173.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">场景 + 问什么</text>
+<rect x="280" y="110" width="200" height="80" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="380.0" y="155.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">听信号词</text>
+<text x="380.0" y="173.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">but / actually / so</text>
+<rect x="520" y="110" width="200" height="80" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="620.0" y="155.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">写答案</text>
+<text x="620.0" y="173.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">数字/名字/拼写</text>
+<rect x="760" y="110" width="200" height="80" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="860.0" y="155.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f2b24">检查</text>
+<text x="860.0" y="173.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">字数 + 语法</text>
+<path d="M240 150 L275 150" stroke="#b04a30" stroke-width="3"/>
+<polygon points="275,150 267,145 267,155" fill="#b04a30"/>
+<path d="M480 150 L515 150" stroke="#b04a30" stroke-width="3"/>
+<polygon points="515,150 507,145 507,155" fill="#b04a30"/>
+<path d="M720 150 L755 150" stroke="#b04a30" stroke-width="3"/>
+<polygon points="755,150 747,145 747,155" fill="#b04a30"/>
+<rect x="40" y="235" width="920" height="80" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="500.0" y="280.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#2f2b24">高频陷阱：先给一个数再改口；先说 A 后说 B；拼写被逐字母确认；地图题先用方位词定位。</text>
+<rect x="40" y="340" width="920" height="55" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="500.0" y="372.5" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#2f2b24">音频后：用原文核对答案；错题回 unit 的 listening 场景与词汇。</text>
+</svg>

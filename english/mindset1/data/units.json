@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "title": "Mindset for IELTS Level 1 · 听力与阅读",
+    "units": 8,
+    "source": "Mindset for IELTS Level 1.pdf"
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Relationships",
+      "zh": "关系",
+      "readingTopic": "Extended family & friendship",
+      "readingSummary": "主文章《Blood is thicker than water》讨论大家庭对儿童和年轻人的好处：长辈有时间、耐心和经验，孩子能获得关注、了解过去；同时用数据对比亚洲/非洲与欧美大家庭比例。Exam skills 文章讨论现代友谊：社交媒体、搬迁和年龄如何改变朋友圈。",
+      "readingSkills": [
+        "短答（NO MORE THAN THREE WORDS）",
+        "题干关键词",
+        "scanning",
+        "同义替换"
+      ],
+      "readingVocab": [
+        "extended family",
+        "nuclear family",
+        "relatives",
+        "cousin",
+        "niece/nephew",
+        "in-laws",
+        "upbringing",
+        "support",
+        "independence",
+        "proverb"
+      ],
+      "listeningSummary": "Section 1 日常对话：酒店餐厅订位（12人、丈夫30岁生日）、为姐姐挑18岁生日礼物、家庭/baby party 习俗。重点练数字、名字拼写、说话人身份和短选项。",
+      "listeningSkills": [
+        "Section 1 场景",
+        "numbers",
+        "spelling",
+        "identify speakers",
+        "multiple choice"
+      ],
+      "listeningVocab": [
+        "reservation",
+        "celebration",
+        "jewellery",
+        "bracelet",
+        "reception",
+        "venue",
+        "guest",
+        "assignment",
+        "tradition",
+        "gift"
+      ],
+      "bookReadingPage": "5",
+      "bookListeningPage": "16"
+    },
+    {
+      "unit": 2,
+      "title": "Places and Buildings",
+      "zh": "地点与建筑",
+      "readingTopic": "Unusual homes & belonging",
+      "readingSummary": "主文章《Amazing Homes》介绍 houseboat、treehouse、igloo、shipping container homes 等非常规住所，比较价格、舒适度和生活方式。Exam skills 文章以第一人称写寄宿家庭和“家”的感觉，练 sentence completion 与定位细节。",
+      "readingSkills": [
+        "sentence completion",
+        "skim & scan",
+        "paraphrase",
+        "present/past simple"
+      ],
+      "readingVocab": [
+        "houseboat",
+        "treehouse",
+        "igloo",
+        "shipping container",
+        "accommodation",
+        "spacious",
+        "cosy",
+        "permanent",
+        "privacy",
+        "surroundings"
+      ],
+      "listeningSummary": "城镇地点与设施：sports centre、library、museum、harbour 等；听短对话判断场所、设施、数字与方位。",
+      "listeningSkills": [
+        "places in a town",
+        "map/location",
+        "short conversations",
+        "detail"
+      ],
+      "listeningVocab": [
+        "facility",
+        "sports centre",
+        "harbour",
+        "museum",
+        "library",
+        "post office",
+        "car park",
+        "entrance",
+        "opposite",
+        "next to"
+      ],
+      "bookReadingPage": "24",
+      "bookListeningPage": "35"
+    },
+    {
+      "unit": 3,
+      "title": "Education and Employment",
+      "zh": "教育与就业",
+      "readingTopic": "Globalised education & work-based learning",
+      "readingSummary": "主文章讨论教育全球化的利与弊：学生流动、学费、大学商业化、混合学习（blended learning）和“西方化”风险。Exam skills 文章讲 work-based learning、apprenticeships 和英国技术学校的历史。",
+      "readingSkills": [
+        "main ideas",
+        "multiple choice",
+        "find information quickly",
+        "contrast"
+      ],
+      "readingVocab": [
+        "globalisation",
+        "blended learning",
+        "higher education",
+        "tuition fees",
+        "degree",
+        "apprenticeship",
+        "work-based learning",
+        "employer",
+        "qualification",
+        "westernisation"
+      ],
+      "listeningSummary": "工作与课程场景：新入职 store assistant、员工培训、Food Photography 课程信息；听日期、时间、地点、费用和课程要求。",
+      "listeningSkills": [
+        "job/course details",
+        "note completion",
+        "dates & times",
+        "paraphrase"
+      ],
+      "listeningVocab": [
+        "store assistant",
+        "training",
+        "course",
+        "receptionist",
+        "leaflet",
+        "session",
+        "fee",
+        "venue",
+        "requirement",
+        "certificate"
+      ],
+      "bookReadingPage": "44",
+      "bookListeningPage": "54"
+    },
+    {
+      "unit": 4,
+      "title": "Food and Drink",
+      "zh": "食物与饮品",
+      "readingTopic": "Food culture & Food TV",
+      "readingSummary": "主文章讲不同文化的餐桌礼仪与食物习惯：用手吃饭、拒绝食物的方式、主人续餐、食物在身份和待客中的角色。Exam skills 文章《Food TV》讨论烹饪节目为何流行、节目对烹饪习惯的影响和电视名厨。",
+      "readingSkills": [
+        "locate & match information",
+        "sentence completion",
+        "countable/uncountable nouns"
+      ],
+      "readingVocab": [
+        "cuisine",
+        "ingredient",
+        "recipe",
+        "dish",
+        "polite",
+        "refuse",
+        "host",
+        "manners",
+        "portion",
+        "flavour"
+      ],
+      "listeningSummary": "聚会餐食与食物访谈：讨论做 Mexican meal、准备 party food、不同国家饮食习惯；听选项、原因和节目/活动细节。",
+      "listeningSkills": [
+        "food vocabulary",
+        "multiple choice",
+        "reasons",
+        "note completion"
+      ],
+      "listeningVocab": [
+        "barbecue",
+        "dish",
+        "ingredient",
+        "vegetarian",
+        "spicy",
+        "dessert",
+        "buffet",
+        "prepare",
+        "taste",
+        "channel"
+      ],
+      "bookReadingPage": "64",
+      "bookListeningPage": "75"
+    },
+    {
+      "unit": 5,
+      "title": "Consumerism",
+      "zh": "消费主义",
+      "readingTopic": "The future of malls & markets",
+      "readingSummary": "主文章《The Future of Malls》讨论购物中心从“买东西”转向体验、餐饮、娱乐和社区空间；用 topic sentence 匹配 headings。Exam skills 文章《Markets around the world》介绍不同类型市场：street market、flea market、antique market 等。",
+      "readingSkills": [
+        "topic sentences",
+        "main/supporting ideas",
+        "matching headings",
+        "will/going to"
+      ],
+      "readingVocab": [
+        "mall",
+        "retail",
+        "consumer",
+        "brand",
+        "discount",
+        "bargain",
+        "online shopping",
+        "experience",
+        "market stall",
+        "second-hand"
+      ],
+      "listeningSummary": "购物中心与促销：Summer Sale 广播、店铺楼层、价格和设施；听 places、numbers、directions 和购物中心导览。",
+      "listeningSkills": [
+        "Section 2",
+        "places in a mall",
+        "numbers & prices",
+        "map/directions"
+      ],
+      "listeningVocab": [
+        "sale",
+        "discount",
+        "department",
+        "floor",
+        "checkout",
+        "lift",
+        "cafe",
+        "customer",
+        "receipt",
+        "bargain"
+      ],
+      "bookReadingPage": "86",
+      "bookListeningPage": "98"
+    },
+    {
+      "unit": 6,
+      "title": "Leisure Time",
+      "zh": "休闲时间",
+      "readingTopic": "Unusual sports & parkour",
+      "readingSummary": "主文章介绍不寻常的运动：chess boxing、buzkashi 等，比较规则、风险和流行地区。Exam skills 文章讲 parkour 的起源、动作、哲学和 Yamakasi；练 T/F/NG 与 summary completion。",
+      "readingSkills": [
+        "scanning",
+        "True/False/Not Given",
+        "summary completion",
+        "paraphrase"
+      ],
+      "readingVocab": [
+        "leisure",
+        "hobby",
+        "participant",
+        "spectator",
+        "team sport",
+        "rule",
+        "competition",
+        "obstacle",
+        "philosophy",
+        "take up"
+      ],
+      "listeningSummary": "休闲活动与路线：开车去 concert 的方向、动物公园的规划；听 turn left/right、landmarks 和未来安排。",
+      "listeningSkills": [
+        "directions",
+        "map",
+        "future plans",
+        "detail"
+      ],
+      "listeningVocab": [
+        "turn left",
+        "turn right",
+        "go straight",
+        "opposite",
+        "junction",
+        "route",
+        "concert",
+        "venue",
+        "volunteer",
+        "enclosure"
+      ],
+      "bookReadingPage": "106",
+      "bookListeningPage": "117"
+    },
+    {
+      "unit": 7,
+      "title": "Fame and the Media",
+      "zh": "名声与媒体",
+      "readingTopic": "Internet fame & famous animals",
+      "readingSummary": "主文章《Becoming rich and famous through the internet》比较 YouTube、Facebook、Twitter、Instagram 和个人博客；讨论专门领域、持续更新和运气。Exam skills 文章讲 Hachiko、Knut 等动物如何成名，练 writer's views（YES/NO/NOT GIVEN）。",
+      "readingSkills": [
+        "matching features",
+        "writer's views",
+        "first conditional",
+        "reference"
+      ],
+      "readingVocab": [
+        "fame",
+        "celebrity",
+        "follower",
+        "blog",
+        "viral",
+        "publicity",
+        "privacy",
+        "audience",
+        "influencer",
+        "media"
+      ],
+      "listeningSummary": "成名与媒体：Justin Bieber 的成名过程、短电影制作课程与角色分工（camera, sound, costumes, make-up）。",
+      "listeningSkills": [
+        "flow-chart completion",
+        "role/people matching",
+        "note completion",
+        "sequence"
+      ],
+      "listeningVocab": [
+        "rise to fame",
+        "audition",
+        "talent",
+        "record",
+        "publish",
+        "camera operator",
+        "sound",
+        "costume",
+        "props",
+        "session"
+      ],
+      "bookReadingPage": "126",
+      "bookListeningPage": "137"
+    },
+    {
+      "unit": 8,
+      "title": "Natural World",
+      "zh": "自然世界",
+      "readingTopic": "Dolphins & zoos",
+      "readingSummary": "主文章讲海豚的智力、与人类的关系、保护行为及相关故事。Exam skills 文章讲动物园的历史、从娱乐到 conservation/education 的转变、breeding programmes 和现代动物园。",
+      "readingSkills": [
+        "notes completion",
+        "matching sentence endings",
+        "modals of possibility",
+        "summary"
+      ],
+      "readingVocab": [
+        "wildlife",
+        "species",
+        "habitat",
+        "predator",
+        "prey",
+        "endangered",
+        "conservation",
+        "captivity",
+        "breed",
+        "ecosystem"
+      ],
+      "listeningSummary": "动物识别与自然讲座：gorilla、Pere David's deer、blue-ring octopus 等；海豚/水母相关讲座；听物种、特征、数字和警告。",
+      "listeningSkills": [
+        "Section 4 lecture",
+        "notes completion",
+        "species/feature matching",
+        "numbers"
+      ],
+      "listeningVocab": [
+        "wild",
+        "captive",
+        "endangered",
+        "reserve",
+        "jellyfish",
+        "sting",
+        "tentacle",
+        "vinegar",
+        "seawater",
+        "medical"
+      ],
+      "bookReadingPage": "146",
+      "bookListeningPage": "156"
+    }
+  ]
+}

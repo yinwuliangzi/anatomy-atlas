@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650">
+<rect width="1000" height="650" fill="#fbf7ed"/>
+<text x="34" y="40" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">泌尿与生殖：三条要背的路线</text>
+<text x="34" y="64" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">肾—输尿管—膀胱—尿道；睾丸—附睾—输精管—射精管—尿道；卵巢—输卵管—子宫—阴道</text>
+<text x="34" y="148" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a" font-weight="700">泌尿</text>
+<rect x="105" y="110" width="130" height="60" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="170.0" y="145.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">肾</text>
+<path d="M239 140 L271 140" stroke="#b04a30" stroke-width="3"/>
+<polygon points="271,140 263,135 263,145" fill="#b04a30"/>
+<rect x="275" y="110" width="130" height="60" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="340.0" y="145.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">输尿管</text>
+<path d="M409 140 L441 140" stroke="#b04a30" stroke-width="3"/>
+<polygon points="441,140 433,135 433,145" fill="#b04a30"/>
+<rect x="445" y="110" width="130" height="60" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="510.0" y="145.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">膀胱</text>
+<path d="M579 140 L611 140" stroke="#b04a30" stroke-width="3"/>
+<polygon points="611,140 603,135 603,145" fill="#b04a30"/>
+<rect x="615" y="110" width="130" height="60" rx="10" fill="#eef5f1" stroke="#d7cbb9"/>
+<text x="680.0" y="145.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">尿道</text>
+<text x="34" y="278" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a" font-weight="700">男性</text>
+<rect x="105" y="240" width="130" height="60" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="170.0" y="275.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">睾丸</text>
+<path d="M239 270 L271 270" stroke="#b04a30" stroke-width="3"/>
+<polygon points="271,270 263,265 263,275" fill="#b04a30"/>
+<rect x="275" y="240" width="130" height="60" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="340.0" y="275.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">附睾</text>
+<path d="M409 270 L441 270" stroke="#b04a30" stroke-width="3"/>
+<polygon points="441,270 433,265 433,275" fill="#b04a30"/>
+<rect x="445" y="240" width="130" height="60" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="510.0" y="275.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">输精管</text>
+<path d="M579 270 L611 270" stroke="#b04a30" stroke-width="3"/>
+<polygon points="611,270 603,265 603,275" fill="#b04a30"/>
+<rect x="615" y="240" width="130" height="60" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="680.0" y="275.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">射精管</text>
+<path d="M749 270 L781 270" stroke="#b04a30" stroke-width="3"/>
+<polygon points="781,270 773,265 773,275" fill="#b04a30"/>
+<rect x="785" y="240" width="130" height="60" rx="10" fill="#fff2eb" stroke="#d7cbb9"/>
+<text x="850.0" y="275.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">尿道</text>
+<text x="34" y="408" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a" font-weight="700">女性</text>
+<rect x="105" y="370" width="130" height="60" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="170.0" y="405.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">卵巢</text>
+<path d="M239 400 L271 400" stroke="#b04a30" stroke-width="3"/>
+<polygon points="271,400 263,395 263,405" fill="#b04a30"/>
+<rect x="275" y="370" width="130" height="60" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="340.0" y="405.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">输卵管</text>
+<path d="M409 400 L441 400" stroke="#b04a30" stroke-width="3"/>
+<polygon points="441,400 433,395 433,405" fill="#b04a30"/>
+<rect x="445" y="370" width="130" height="60" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="510.0" y="405.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">子宫</text>
+<path d="M579 400 L611 400" stroke="#b04a30" stroke-width="3"/>
+<polygon points="611,400 603,395 603,405" fill="#b04a30"/>
+<rect x="615" y="370" width="130" height="60" rx="10" fill="#fbf4e7" stroke="#d7cbb9"/>
+<text x="680.0" y="405.0" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#2f2b24">阴道</text>
+<text x="34" y="545" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#b04a30">输尿管三狭窄：起始处、跨髂血管处、壁内部；男性尿道三狭窄：内口、膜部、外口；三扩大、两弯曲。</text>
+</svg>

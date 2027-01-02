@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="一条时间轴：十章的历史坐标">
+<rect width="1000" height="300" fill="#fbf7ed"/>
+<text x="34" y="40" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#1f5c3a">一条时间轴：十章的历史坐标</text>
+<text x="34" y="64" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#756b5d">1840–1949 近代；1949–1956 过渡；1956–1978 社会主义建设；1978–2012 改革开放；2012– 新时代</text>
+<path d="M50 145 L950 145" stroke="#d7cbb9" stroke-width="4"/>
+<circle cx="70" cy="145" r="12" fill="#b04a30"/>
+<text x="70" y="120" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#2f2b24">1840</text>
+<text x="70" y="183" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a">鸦片战争</text>
+<text x="70" y="205" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">近代史起点</text>
+<circle cx="220" cy="145" r="12" fill="#b04a30"/>
+<text x="220" y="120" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#2f2b24">1919</text>
+<text x="220" y="183" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a">五四运动</text>
+<text x="220" y="205" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">新民主主义开端</text>
+<circle cx="370" cy="145" r="12" fill="#b04a30"/>
+<text x="370" y="120" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#2f2b24">1949</text>
+<text x="370" y="183" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a">新中国成立</text>
+<text x="370" y="205" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">新民主主义革命胜利</text>
+<circle cx="520" cy="145" r="12" fill="#b04a30"/>
+<text x="520" y="120" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#2f2b24">1956</text>
+<text x="520" y="183" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a">三大改造完成</text>
+<text x="520" y="205" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">社会主义制度确立</text>
+<circle cx="670" cy="145" r="12" fill="#b04a30"/>
+<text x="670" y="120" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#2f2b24">1978</text>
+<text x="670" y="183" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a">十一届三中全会</text>
+<text x="670" y="205" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">改革开放</text>
+<circle cx="820" cy="145" r="12" fill="#b04a30"/>
+<text x="820" y="120" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#2f2b24">2012</text>
+<text x="820" y="183" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="15" fill="#1f5c3a">十八大</text>
+<text x="820" y="205" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="11" fill="#756b5d">进入新时代</text>
+<text x="34" y="255" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#a4772e">先记“起点—开端—胜利—制度—改革—新时代”六个节点，再往节点之间填事件。</text>
+</svg>
