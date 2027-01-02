@@ -15,6 +15,9 @@
 - `units.html`：8 个单元详细复盘
 - `transcripts.html`：8 个单元听力原文（可搜索、可折叠）
 - `listening-original.html`：**听力原题背诵版**——8 个单元 26 张原题页 + 9 张官方答案页
+- `process-listening.html`：**雅思听力流程**（预读→定位→同义替换→写→检查）
+- `process-reading.html`：**雅思阅读流程**（60分钟三篇；11种题型；T/F/NG）
+- `process-writing.html`：**雅思写作流程**（T1/T2；七步；四段；自检）
 - `listening-full.html`：**全量 429 题**——26 页 Listening 全部练习逐题拆分；选择题/填空/匹配/地图/笔记/flow-chart；一题一答案 + 原文摘录
 - `reading-full.html`：**全量 374 题**——8 单元 Reading 全部练习逐题拆分；选择题/填空/匹配/判断/词汇语法；一题一答案 + 原文摘录
 - `listening-cards.html`：**Exam skills 51题**——每单元 Exam skills 精刷
