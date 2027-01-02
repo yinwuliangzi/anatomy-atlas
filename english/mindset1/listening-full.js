@@ -9,7 +9,7 @@
   const norm = s => String(s).toLowerCase().replace(/[’']/g,"").replace(/:/g,".").replace(/[^a-z0-9\u4e00-\u9fff.]+/g," ").replace(/\s+/g," ").trim();
   const id = () => `u${D.units[ui].unit}-${ii}`;
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...mastered])); } catch (_) {} };
-  const isMulti = (q) => /\b(TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT)\b/i.test(q.q) || (q.q.includes("/") && /[,;]/.test(q.answer));
+  const isMulti = (q) => /\b(TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT)\b/i.test(q.q) || /which are mentioned/i.test(q.q) || /^All\b/i.test(q.answer) || /\ball (these|of the) activities\b/i.test(q.answer) || /^Sentences?\s/i.test(q.answer) || (q.q.includes("/") && /[,;]/.test(q.answer));
   function opts(q) {
     return (q.options || []).map((raw,i) => {
       const m = String(raw).match(/^([A-J])[.)]?\s+(.*)$/);
@@ -17,16 +17,20 @@
     });
   }
   function correctLetters(q, os) {
+    const rawAns = String(q.answer);
+    if (/^All\b/i.test(rawAns) || /\ball (these|of the) activities\b/i.test(rawAns)) return new Set(os.map(o => o.letter));
     const set = new Set();
-    const parts = String(q.answer).split(/[\/,;]/).map(s => s.trim()).filter(Boolean);
-    for (const raw of parts) {
-      if (/^[A-J]$/i.test(raw)) set.add(raw.toUpperCase());
-      else if (/^[A-J]\s+/.test(raw)) set.add(raw[0].toUpperCase());
-      else {
-        const n = norm(raw);
-        const hit = os.find(o => norm(o.text) === n) || os.find(o => norm(o.text).includes(n) || n.includes(norm(o.text)));
-        if (hit) set.add(hit.letter);
-      }
+    const parts = rawAns.split(/[\/,;]|\band\b/i).map(s => s.trim()).filter(Boolean);
+    const addNum = (num) => { if (Number.isInteger(num) && num >= 1 && num <= os.length) set.add(os[num-1].letter); };
+    for (let raw of parts) {
+      raw = raw.replace(/^Sentences?\s+/i, '');
+      if (/^[A-J]$/i.test(raw)) { set.add(raw.toUpperCase()); continue; }
+      if (/^[A-J]\s+/.test(raw)) { set.add(raw[0].toUpperCase()); continue; }
+      const m = raw.match(/^(\d+)\b/);
+      if (m) { const num = Number(m[1]); if (num <= os.length) { addNum(num); continue; } }
+      const n = norm(raw);
+      const hit = os.find(o => norm(o.text) === n) || os.find(o => norm(o.text).includes(n) || n.includes(norm(o.text)));
+      if (hit) set.add(hit.letter);
     }
     return set;
   }
