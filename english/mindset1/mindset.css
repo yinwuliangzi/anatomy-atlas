@@ -292,3 +292,13 @@ h1 em { color: var(--red); font-style: italic; }
 .card-progress{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:10px;margin-bottom:8px}
 .card-progress b{color:var(--green);font-family:var(--mono)}
 @media(max-width:900px){.card-stage{grid-template-columns:1fr}}
+
+.card-question .option{width:100%;text-align:left;font:inherit;color:var(--body);cursor:pointer;border:1px solid var(--line);background:var(--paper)}
+.card-question .option:hover{border-color:var(--red)}
+.card-question .option.correct{border-color:var(--green);background:rgba(31,92,58,.10)}
+.card-question .option.wrong{border-color:var(--red);background:rgba(176,74,48,.10)}
+.card-question .option[disabled]{cursor:default}
+.fill-wrap{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.fill-wrap input{flex:1;min-width:220px;padding:9px 10px;border:1px solid var(--line);background:var(--paper);font-size:12px;color:var(--body)}
+.fill-wrap button{border:1px solid var(--green);background:var(--green);color:#fff;padding:8px 14px;font-size:10.5px;cursor:pointer}
+.result-line{font-size:12px;font-weight:600;color:var(--green);margin:0 0 8px}
