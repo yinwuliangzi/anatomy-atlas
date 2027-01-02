@@ -15,13 +15,15 @@
 - `units.html`：8 个单元详细复盘
 - `transcripts.html`：8 个单元听力原文（可搜索、可折叠）
 - `listening-original.html`：**听力原题背诵版**——8 个单元 26 张原题页 + 9 张官方答案页
-- `listening-quiz.html`：**逐页刷题模式**——单元切换、看答案、自评会了/再练、随机、键盘操作
+- `listening-quiz.html`：**逐页刷题模式（文字版）**——单元切换、看答案、自评会了/再练、随机、键盘操作
+- `listening-original.html`：听力原题**文字版**，不用看图
 - `mindset.css` / 各 JS
 
 ## PDF
 
 - `exports/Mindset1_听力与阅读复习手册.pdf`：36 页，含 5 个模型、8 个单元、8 个单元听力原文
-- `exports/Mindset1_听力原题背诵版.pdf`：37 页，8 个单元听力原题页 + 官方答案页
+- `exports/Mindset1_听力原题背诵版.pdf`：37 页，图片版
+- `exports/Mindset1_听力原题文字版.pdf`：66 页，全部为文字
 
 ## 本地预览
 

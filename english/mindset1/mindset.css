@@ -257,3 +257,13 @@ h1 em { color: var(--red); font-style: italic; }
 .quiz-progress b{color:var(--green);font-family:var(--mono)}
 .mastered{border-color:var(--green)!important;box-shadow:0 0 0 2px rgba(31,92,58,.10)}
 @media(max-width:900px){.quiz-stage{grid-template-columns:1fr}}
+
+.text-page{white-space:pre-wrap;font-size:10.6px;line-height:1.55;color:var(--body);max-height:560px;overflow:auto;padding:2px 4px 2px 0}
+.text-page strong{color:var(--green)}
+.text-answer{white-space:pre-wrap;font-size:9.8px;line-height:1.5;color:var(--body);max-height:440px;overflow:auto;padding:2px 4px 2px 0}
+.text-page-block{border:1px solid var(--line);background:#fffdf6;padding:10px 12px;margin-bottom:8px}
+.text-page-block .tcaption{font-size:8.8px;color:var(--muted);margin-bottom:4px}
+.text-original{padding:15px 17px}
+.text-original h3{font-family:var(--serif);font-weight:500;font-size:22px;margin:0 0 5px}
+.text-original .meta{font-size:9.4px;color:var(--muted);margin-bottom:8px}
+.text-answer-block{border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
