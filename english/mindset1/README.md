@@ -15,6 +15,7 @@
 - `units.html`：8 个单元详细复盘
 - `transcripts.html`：8 个单元听力原文（可搜索、可折叠）
 - `listening-original.html`：**听力原题背诵版**——8 个单元 26 张原题页 + 9 张官方答案页
+- `listening-cards.html`：**逐题刷（Exam skills 51题）**——一题一答案 + 本题原文摘录；单元、随机、会了/再练
 - `listening-quiz.html`：**逐页刷题模式（文字版）**——单元切换、看答案、自评会了/再练、随机、键盘操作
 - `listening-original.html`：听力原题**文字版**，不用看图
 - `mindset.css` / 各 JS

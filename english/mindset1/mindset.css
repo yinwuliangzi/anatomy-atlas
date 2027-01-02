@@ -267,3 +267,28 @@ h1 em { color: var(--red); font-style: italic; }
 .text-original h3{font-family:var(--serif);font-weight:500;font-size:22px;margin:0 0 5px}
 .text-original .meta{font-size:9.4px;color:var(--muted);margin-bottom:8px}
 .text-answer-block{border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+
+.card-stage{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:14px;align-items:start}
+.card-question{border:1px solid var(--line);background:#fffdf6;padding:18px 20px}
+.card-question .unitline{font-family:var(--mono);font-size:9px;color:var(--red);letter-spacing:.05em}
+.card-question h2{font-family:var(--serif);font-weight:500;font-size:27px;margin:4px 0 12px}
+.card-question .qtext{font-size:14px;line-height:1.6;font-weight:600;margin:0 0 10px}
+.card-question .options{display:grid;gap:7px;margin:8px 0 0}
+.card-question .option{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border:1px solid var(--line);background:var(--paper);font-size:11.2px;line-height:1.45}
+.card-question .option b{color:var(--green);font-family:var(--mono);font-size:10px}
+.card-side{border:1px solid var(--line);background:rgba(251,247,237,.75);padding:17px 19px}
+.card-side h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 5px}
+.card-side .sub{font-size:10px;color:var(--muted);margin:0 0 10px}
+.card-side .btns{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.card-side button{border:1px solid var(--line);background:transparent;color:var(--body);padding:7px 13px;border-radius:2px;font-size:10.8px;cursor:pointer}
+.card-side button.primary{background:var(--green);color:#fff;border-color:var(--green)}
+.card-side button:disabled{opacity:.4;cursor:default}
+.answer-box{display:none;margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+.answer-box.open{display:block}
+.answer-line{font-size:17px;font-family:var(--serif);color:var(--green);margin:0 0 8px}
+.answer-line b{font-family:var(--sans);font-size:10px;color:var(--red);display:block;margin-bottom:2px;letter-spacing:.05em}
+.quote{font-size:10.6px;line-height:1.55;color:var(--body);background:rgba(31,92,58,.045);border-left:3px solid var(--green);padding:8px 10px;white-space:pre-wrap}
+.quote .qlabel{display:block;font-family:var(--mono);font-size:8px;color:var(--muted);margin-bottom:4px}
+.card-progress{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:10px;margin-bottom:8px}
+.card-progress b{color:var(--green);font-family:var(--mono)}
+@media(max-width:900px){.card-stage{grid-template-columns:1fr}}
