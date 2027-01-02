@@ -220,3 +220,17 @@ h1 em { color: var(--red); font-style: italic; }
 .transcript-card.hide{display:none}
 .transcript-filter .search{flex:1;min-width:220px}
 
+
+.original-card{margin:0 0 14px;border:1px solid var(--line);background:rgba(251,247,237,.74);padding:16px 18px}
+.original-card h2{margin:0 0 5px;font-family:var(--serif);font-weight:500;font-size:27px}
+.original-card .meta{color:var(--muted);font-size:9.7px;margin-bottom:10px}
+.original-pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.original-pages button{border:1px solid var(--line);padding:0;background:#fff;cursor:zoom-in}
+.original-pages img{display:block;width:100%;height:auto}
+.original-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:10px}
+.original-links a{color:var(--green);text-decoration:none}
+.answer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.answer-grid button{border:1px solid var(--line);padding:0;background:#fff;cursor:zoom-in}
+.answer-grid img{display:block;width:100%;height:auto}
+.answer-note{font-size:10px;color:var(--muted);margin:6px 0 10px}
+@media(max-width:900px){.answer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
