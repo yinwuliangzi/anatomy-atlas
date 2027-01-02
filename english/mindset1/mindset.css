@@ -302,3 +302,7 @@ h1 em { color: var(--red); font-style: italic; }
 .fill-wrap input{flex:1;min-width:220px;padding:9px 10px;border:1px solid var(--line);background:var(--paper);font-size:12px;color:var(--body)}
 .fill-wrap button{border:1px solid var(--green);background:var(--green);color:#fff;padding:8px 14px;font-size:10.5px;cursor:pointer}
 .result-line{font-size:12px;font-weight:600;color:var(--green);margin:0 0 8px}
+
+.card-question .option.selected{border-color:var(--gold);background:rgba(180,122,36,.12)}
+.card-question .option.correct.selected{border-color:var(--green)}
+.full-meta{font-size:9.5px;color:var(--muted);margin:0 0 8px}

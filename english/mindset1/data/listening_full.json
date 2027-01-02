@@ -1,0 +1,6106 @@
+{
+  "meta": {
+    "title": "Mindset 1 全量听力",
+    "units": 8,
+    "items": 429
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "RELATIONSHIPS",
+      "items": [
+        {
+          "id": "u1-e1-1",
+          "unit": 1,
+          "exercise": 1,
+          "q": "Tick TWO situations that could be in Section 1 of the Listening test.",
+          "options": [
+            "A Discussing a course assignment",
+            "B Describing changes in family life over time",
+            "C Choosing a gift",
+            "D Arranging a birthday celebration"
+          ],
+          "answer": "C, D",
+          "quote": "Customer: I need a table for 12 - it's my husband's 30th birthday, so we're having a celebration dinner. ... Customer: Yes, I'm looking for a gift for my sister. ... I was thinking of a pair of earrings, possibly.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e2-1",
+          "unit": 1,
+          "exercise": 2,
+          "q": "Conversation 1",
+          "options": [
+            "A Discussing a course assignment",
+            "B Describing changes in family life over time",
+            "C Choosing a gift",
+            "D Arranging a birthday celebration"
+          ],
+          "answer": "D",
+          "quote": "Customer: Hello, I'd like to make a reservation in your restaurant for next Saturday evening. ... Customer: I need a table for 12 - it's my husband's 30th birthday, so we're having a celebration dinner.",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e2-2",
+          "unit": 1,
+          "exercise": 2,
+          "q": "Conversation 2",
+          "options": [
+            "A Discussing a course assignment",
+            "B Describing changes in family life over time",
+            "C Choosing a gift",
+            "D Arranging a birthday celebration"
+          ],
+          "answer": "C",
+          "quote": "Customer: Yes, I'm looking for a gift for my sister. ... I was thinking of a pair of earrings, possibly.",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e3-1",
+          "unit": 1,
+          "exercise": 3,
+          "q": "Conversation 1: manager 1 ______",
+          "options": [
+            "M",
+            "F"
+          ],
+          "answer": "M",
+          "quote": "Manager: Good evening, Willowtree Hotel. How can I help?",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e3-2",
+          "unit": 1,
+          "exercise": 3,
+          "q": "Conversation 1: customer 2 ______",
+          "options": [
+            "M",
+            "F"
+          ],
+          "answer": "F",
+          "quote": "Customer: I need a table for 12 - it's my husband's 30th birthday, so we're having a celebration dinner.",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e3-3",
+          "unit": 1,
+          "exercise": 3,
+          "q": "Conversation 2: shop assistant 3 ______",
+          "options": [
+            "M",
+            "F"
+          ],
+          "answer": "F",
+          "quote": "Sales assistant: Good afternoon, can I help you?",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e3-4",
+          "unit": 1,
+          "exercise": 3,
+          "q": "Conversation 2: customer 4 ______",
+          "options": [
+            "M",
+            "F"
+          ],
+          "answer": "M",
+          "quote": "Customer: Yes, I'm looking for a gift for my sister. She's going to be 18 next week.",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e4-5",
+          "unit": 1,
+          "exercise": 4,
+          "q": "The customer would like to ...",
+          "options": [
+            "A book a table.",
+            "B order a meal."
+          ],
+          "answer": "A",
+          "quote": "Customer: Hello, I'd like to make a reservation in your restaurant for next Saturday evening.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e4-6",
+          "unit": 1,
+          "exercise": 4,
+          "q": "The customer wants to buy ...",
+          "options": [
+            "A a necklace.",
+            "B earrings."
+          ],
+          "answer": "B",
+          "quote": "Customer: Mm, she has so many necklaces. I was thinking of a pair of earrings, possibly.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e5-a",
+          "unit": 1,
+          "exercise": 5,
+          "q": "a",
+          "options": [
+            "1st",
+            "3rd"
+          ],
+          "answer": "3rd",
+          "quote": "a the 3rd",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e5-b",
+          "unit": 1,
+          "exercise": 5,
+          "q": "b",
+          "options": [
+            "$10.50",
+            "$10.15"
+          ],
+          "answer": "$10.50",
+          "quote": "b $10.50",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e5-c",
+          "unit": 1,
+          "exercise": 5,
+          "q": "c",
+          "options": [
+            "6th",
+            "5th"
+          ],
+          "answer": "6th",
+          "quote": "c the 6th",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e5-d",
+          "unit": 1,
+          "exercise": 5,
+          "q": "d",
+          "options": [
+            "17",
+            "70"
+          ],
+          "answer": "70",
+          "quote": "d 70",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e5-e",
+          "unit": 1,
+          "exercise": 5,
+          "q": "e",
+          "options": [
+            "19",
+            "90"
+          ],
+          "answer": "19",
+          "quote": "e 19",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e5-f",
+          "unit": 1,
+          "exercise": 5,
+          "q": "f",
+          "options": [
+            "52",
+            "62"
+          ],
+          "answer": "62",
+          "quote": "f 62",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e5-g",
+          "unit": 1,
+          "exercise": 5,
+          "q": "g",
+          "options": [
+            "£110",
+            "£810"
+          ],
+          "answer": "£110",
+          "quote": "g £110",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e5-h",
+          "unit": 1,
+          "exercise": 5,
+          "q": "h",
+          "options": [
+            "22nd",
+            "27th"
+          ],
+          "answer": "27th",
+          "quote": "h the 27th",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e6-1",
+          "unit": 1,
+          "exercise": 6,
+          "q": "How many people does the woman want to make the booking for?",
+          "options": [
+            "A 8",
+            "B 12",
+            "C 16"
+          ],
+          "answer": "B",
+          "quote": "Customer: I need a table for 12 - it's my husband's 30th birthday, so we're having a celebration dinner.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e6-2",
+          "unit": 1,
+          "exercise": 6,
+          "q": "What is the date of the booking?",
+          "options": [
+            "A 12th",
+            "B 16th",
+            "C 17th"
+          ],
+          "answer": "C",
+          "quote": "Manager: So that's 12 people for the 16th. Customer: No, no, it's the day after - the 17th - Saturday the 17th, at eight o'clock.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e7-1",
+          "unit": 1,
+          "exercise": 7,
+          "q": "No, no, it's the day after – the ______.",
+          "options": [
+            "16th",
+            "17th"
+          ],
+          "answer": "17th",
+          "quote": "Manager: So that's 12 people for the 16th. Customer: No, no, it's the day after - the 17th - Saturday the 17th, at eight o'clock.",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e7-2",
+          "unit": 1,
+          "exercise": 7,
+          "q": "The private room can seat up to ______ people.",
+          "options": [
+            "12",
+            "20"
+          ],
+          "answer": "20",
+          "quote": "Manager: ... we do have a small room available for private hire. It can seat up to 20 people, so there would be plenty of space for 12 of you.",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e8-1",
+          "unit": 1,
+          "exercise": 8,
+          "q": "How much is the total cost of the booking?",
+          "options": [
+            "A £218",
+            "B £318",
+            "C £380"
+          ],
+          "answer": "B",
+          "quote": "Manager: Let me see - for the food and the room, that will come to £318.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e9-1",
+          "unit": 1,
+          "exercise": 9,
+          "q": "The price of the earrings now is ...",
+          "options": [
+            "A £10",
+            "B £20",
+            "C £30"
+          ],
+          "answer": "B",
+          "quote": "Sales assistant: Well they were £30, but actually we've got a sale on at the moment, so they're a little cheaper - only £20.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e9-2",
+          "unit": 1,
+          "exercise": 9,
+          "q": "How much does the customer pay for the gift wrapping?",
+          "options": [
+            "A £4",
+            "B £5",
+            "C £7"
+          ],
+          "answer": "B",
+          "quote": "Sales assistant: Or for £5 you can have our luxury wrapping service, which includes a silver box and silver ribbon. ... Customer: Well, it's a special birthday so I'll take the luxury option.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e10-1",
+          "unit": 1,
+          "exercise": 10,
+          "q": "Well, they were 1 ______ pounds",
+          "options": [],
+          "answer": "30 / thirty",
+          "quote": "Sales assistant: Well, they were £30, but actually we've got a sale on at the moment, so they're a little cheaper - only £20. So you can save £10!",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e10-2",
+          "unit": 1,
+          "exercise": 10,
+          "q": "only 2 ______ pounds",
+          "options": [],
+          "answer": "20 / twenty",
+          "quote": "Sales assistant: Well, they were £30, but actually we've got a sale on at the moment, so they're a little cheaper - only £20. So you can save £10!",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e10-3",
+          "unit": 1,
+          "exercise": 10,
+          "q": "save 3 ______ pounds",
+          "options": [],
+          "answer": "10 / ten",
+          "quote": "Sales assistant: Well, they were £30, but actually we've got a sale on at the moment, so they're a little cheaper - only £20. So you can save £10!",
+          "type": "fill"
+        },
+        {
+          "id": "u1-e11-1",
+          "unit": 1,
+          "exercise": 11,
+          "q": "1 a goodbye party",
+          "options": [
+            "a members of the same family",
+            "b colleagues",
+            "c a leaving party",
+            "d a birthday party",
+            "e a football match"
+          ],
+          "answer": "c",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e11-2",
+          "unit": 1,
+          "exercise": 11,
+          "q": "2 a soccer game",
+          "options": [
+            "a members of the same family",
+            "b colleagues",
+            "c a leaving party",
+            "d a birthday party",
+            "e a football match"
+          ],
+          "answer": "e",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e11-3",
+          "unit": 1,
+          "exercise": 11,
+          "q": "3 a celebration",
+          "options": [
+            "a members of the same family",
+            "b colleagues",
+            "c a leaving party",
+            "d a birthday party",
+            "e a football match"
+          ],
+          "answer": "d",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e11-4",
+          "unit": 1,
+          "exercise": 11,
+          "q": "4 brother and sister",
+          "options": [
+            "a members of the same family",
+            "b colleagues",
+            "c a leaving party",
+            "d a birthday party",
+            "e a football match"
+          ],
+          "answer": "a",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e11-5",
+          "unit": 1,
+          "exercise": 11,
+          "q": "5 work in the same office",
+          "options": [
+            "a members of the same family",
+            "b colleagues",
+            "c a leaving party",
+            "d a birthday party",
+            "e a football match"
+          ],
+          "answer": "b",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e12-1",
+          "unit": 1,
+          "exercise": 12,
+          "q": "1 Who are the two speakers?",
+          "options": [
+            "Colour",
+            "Food",
+            "Presents",
+            "The meaning of something",
+            "The relationship between the people",
+            "The type of event"
+          ],
+          "answer": "The relationship between the people",
+          "quote": "Mark: Hi there, Nam! You aren't still working on your history assignment, are you?",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e12-2",
+          "unit": 1,
+          "exercise": 12,
+          "q": "2 What celebration are they talking about?",
+          "options": [
+            "Colour",
+            "Food",
+            "Presents",
+            "The meaning of something",
+            "The relationship between the people",
+            "The type of event"
+          ],
+          "answer": "The type of event",
+          "quote": "Nam: She's one year old in this picture. It's a very important birthday in Korea - we call it 'Dol' or Doljanchi.",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e12-3",
+          "unit": 1,
+          "exercise": 12,
+          "q": "3 What colour hat do baby girls wear at the event in Korea?",
+          "options": [
+            "Colour",
+            "Food",
+            "Presents",
+            "The meaning of something",
+            "The relationship between the people",
+            "The type of event"
+          ],
+          "answer": "Colour",
+          "quote": "Mark: Ah yes, I like your hat! And I like the red and silver hat Tae-Hee's wearing too. It's really pretty. Nam: Yes, it's a traditional hat for a girl. Baby boys wear a different one - all black.",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e12-4",
+          "unit": 1,
+          "exercise": 12,
+          "q": "4 The purse represents",
+          "options": [
+            "Colour",
+            "Food",
+            "Presents",
+            "The meaning of something",
+            "The relationship between the people",
+            "The type of event"
+          ],
+          "answer": "The meaning of something",
+          "quote": "Nam: That's a little purse. Boy babies wear this too. It's made of silk and it means good luck in our culture.",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e12-5",
+          "unit": 1,
+          "exercise": 12,
+          "q": "5 What food do guests have at the event?",
+          "options": [
+            "Colour",
+            "Food",
+            "Presents",
+            "The meaning of something",
+            "The relationship between the people",
+            "The type of event"
+          ],
+          "answer": "Food",
+          "quote": "Nam: We always eat rice cakes at a baby's party.",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e12-6",
+          "unit": 1,
+          "exercise": 12,
+          "q": "6 What does the baby receive from the guests?",
+          "options": [
+            "Colour",
+            "Food",
+            "Presents",
+            "The meaning of something",
+            "The relationship between the people",
+            "The type of event"
+          ],
+          "answer": "Presents",
+          "quote": "Nam: Well, the baby receives money from the guests, so in a way you're right!",
+          "type": "matching"
+        },
+        {
+          "id": "u1-e13-1",
+          "unit": 1,
+          "exercise": 13,
+          "q": "Who are the two speakers?",
+          "options": [
+            "A good friends",
+            "B work colleagues",
+            "C family members"
+          ],
+          "answer": "A",
+          "quote": "Mark: Hi there, Nam! You aren't still working on your history assignment, are you?",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e13-2",
+          "unit": 1,
+          "exercise": 13,
+          "q": "What celebration are they talking about?",
+          "options": [
+            "A a birthday party",
+            "B a graduation",
+            "C a wedding"
+          ],
+          "answer": "A",
+          "quote": "Nam: She's one year old in this picture. It's a very important birthday in Korea - we call it 'Dol' or Doljanchi. It's a very special celebration - in fact, I think it's probably more important than a wedding or a graduation!",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e13-3",
+          "unit": 1,
+          "exercise": 13,
+          "q": "What colour hat do baby girls wear at the event in Korea?",
+          "options": [
+            "A black and silver",
+            "B black",
+            "C red and silver"
+          ],
+          "answer": "C",
+          "quote": "Mark: Ah yes, I like your hat! And I like the red and silver hat Tae-Hee's wearing too. It's really pretty. Nam: Yes, it's a traditional hat for a girl. Baby boys wear a different one - all black.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e13-4",
+          "unit": 1,
+          "exercise": 13,
+          "q": "The purse represents",
+          "options": [
+            "A good health.",
+            "B good fortune.",
+            "C wealth."
+          ],
+          "answer": "B",
+          "quote": "Nam: That's a little purse. Boy babies wear this too. It's made of silk and it means good luck in our culture.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e13-5",
+          "unit": 1,
+          "exercise": 13,
+          "q": "What food do guests have at the event?",
+          "options": [
+            "A oranges",
+            "B vegetables",
+            "C rice cakes"
+          ],
+          "answer": "C",
+          "quote": "Nam: We always eat rice cakes at a baby's party.",
+          "type": "mcq"
+        },
+        {
+          "id": "u1-e13-6",
+          "unit": 1,
+          "exercise": 13,
+          "q": "What does the baby receive from the guests?",
+          "options": [
+            "A a candle",
+            "B some money",
+            "C some tea"
+          ],
+          "answer": "B",
+          "quote": "Nam: Well, the baby receives money from the guests, so in a way you're right!",
+          "type": "mcq"
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "PLACES AND BUILDINGS",
+      "items": [
+        {
+          "id": "u2-e1-a",
+          "unit": 2,
+          "exercise": 1,
+          "q": "A",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "sports centre",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e1-b",
+          "unit": 2,
+          "exercise": 1,
+          "q": "B",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "museum",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e1-c",
+          "unit": 2,
+          "exercise": 1,
+          "q": "C",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "bank",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e1-d",
+          "unit": 2,
+          "exercise": 1,
+          "q": "D",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "railway station",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e1-e",
+          "unit": 2,
+          "exercise": 1,
+          "q": "E",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "bus stop",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e1-f",
+          "unit": 2,
+          "exercise": 1,
+          "q": "F",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "restaurant",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e1-g",
+          "unit": 2,
+          "exercise": 1,
+          "q": "G",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "harbour",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e2-01",
+          "unit": 2,
+          "exercise": 2,
+          "q": "Travel and transport: harbour, ______, ______",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "bus stop",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e2-02",
+          "unit": 2,
+          "exercise": 2,
+          "q": "Travel and transport: harbour, ______, ______",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "railway station",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e2-03",
+          "unit": 2,
+          "exercise": 2,
+          "q": "Sports and leisure: ______, ______",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "sports centre",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e2-04",
+          "unit": 2,
+          "exercise": 2,
+          "q": "Sports and leisure: ______, ______",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "restaurant",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e2-05",
+          "unit": 2,
+          "exercise": 2,
+          "q": "Arts and culture: ______",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "museum",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e2-06",
+          "unit": 2,
+          "exercise": 2,
+          "q": "Money: ______",
+          "options": [
+            "railway station",
+            "museum",
+            "bank",
+            "harbour",
+            "sports centre",
+            "restaurant",
+            "bus stop"
+          ],
+          "answer": "bank",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e3-01",
+          "unit": 2,
+          "exercise": 3,
+          "q": "Where are the speakers? Conversation 1 ______",
+          "options": [],
+          "answer": "sports centre",
+          "quote": "Man: OK, well we have a swimming pool, squash courts, a gym and we have a couple of outdoor tennis courts too.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e3-02",
+          "unit": 2,
+          "exercise": 3,
+          "q": "Where are the speakers? Conversation 2 ______",
+          "options": [],
+          "answer": "bank",
+          "quote": "Bank clerk: Good afternoon, can I help you? Customer: I'd like to open a new account please.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e4-01",
+          "unit": 2,
+          "exercise": 4,
+          "q": "What is the address of the sports website?",
+          "options": [
+            "A www.getactive.com",
+            "B www.getaktive.com"
+          ],
+          "answer": "A",
+          "quote": "Man: OK, it's WWW dot getactive dot com.",
+          "type": "mcq"
+        },
+        {
+          "id": "u2-e4-02",
+          "unit": 2,
+          "exercise": 4,
+          "q": "What is the man's name? James ______",
+          "options": [],
+          "answer": "Clarke",
+          "quote": "Customer: James Clarke. Bank clerk: Is that Clark with an 'e' or without? Customer: It's got an 'e' at the end.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e4-03",
+          "unit": 2,
+          "exercise": 4,
+          "q": "What is his address? ______ Road",
+          "options": [],
+          "answer": "2 Waddington",
+          "quote": "Customer: 2 Waddington Road.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e5-01",
+          "unit": 2,
+          "exercise": 5,
+          "q": "'Get active' - Is that a______ o______ w______?",
+          "options": [],
+          "answer": "all one word",
+          "quote": "Woman: 'Get active' - is that all one word? Man: Yes, that's right.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e5-02",
+          "unit": 2,
+          "exercise": 5,
+          "q": "Is that [...] w______ an 'e' or without?",
+          "options": [],
+          "answer": "with",
+          "quote": "Bank clerk: Is that Clark with an 'e' or without?",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e5-03",
+          "unit": 2,
+          "exercise": 5,
+          "q": "It's got an 'e' at the e______.",
+          "options": [],
+          "answer": "end",
+          "quote": "Customer: It's got an 'e' at the end. C-L-A-R-K-E.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e5-04",
+          "unit": 2,
+          "exercise": 5,
+          "q": "Is that [...] with a d______ 'd', did you say?",
+          "options": [],
+          "answer": "double",
+          "quote": "Bank clerk: Is that Waddington with a double D, did you say? Customer: That's right.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e7-01",
+          "unit": 2,
+          "exercise": 7,
+          "q": "Which questions need ... a date",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "7",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e7-02",
+          "unit": 2,
+          "exercise": 7,
+          "q": "Which questions need ... a price",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "2",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e7-03",
+          "unit": 2,
+          "exercise": 7,
+          "q": "Which questions need ... a period of time",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "5",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e7-04",
+          "unit": 2,
+          "exercise": 7,
+          "q": "Which questions need ... a time",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "3",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e7-05",
+          "unit": 2,
+          "exercise": 7,
+          "q": "Which questions need ... a meal or a kind of food",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "1",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e7-06",
+          "unit": 2,
+          "exercise": 7,
+          "q": "Which questions need ... a name of a person",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "8",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e7-07",
+          "unit": 2,
+          "exercise": 7,
+          "q": "Which questions need ... the names of activities or skills",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "6",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e7-08",
+          "unit": 2,
+          "exercise": 7,
+          "q": "Which questions need ... a place?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "4",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u2-e8-01",
+          "unit": 2,
+          "exercise": 8,
+          "q": "Look at the table you completed in exercise 7. For which questions do you need to write a number?",
+          "options": [],
+          "answer": "Questions 2, 3, 5, 7",
+          "quote": "",
+          "type": "other"
+        },
+        {
+          "id": "u2-e9-01",
+          "unit": 2,
+          "exercise": 9,
+          "q": "What did both speakers order?",
+          "options": [],
+          "answer": "steak",
+          "quote": "A: Oh, come on Jo! We really enjoyed the steak we had, and you said that the beef the people on the other table were eating looked delicious too.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e9-02",
+          "unit": 2,
+          "exercise": 9,
+          "q": "How much did each person pay for the meal? £______",
+          "options": [],
+          "answer": "20",
+          "quote": "A: Well, I thought it was pretty reasonable. In fact I couldn't believe it when the bill arrived. £40, including a tip. That's only £20 per person.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e10-01",
+          "unit": 2,
+          "exercise": 10,
+          "q": "What did the boy buy in the shopping mall?",
+          "options": [
+            "shoes",
+            "he bought shoes"
+          ],
+          "answer": "shoes",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u2-e11-01",
+          "unit": 2,
+          "exercise": 11,
+          "q": "What time is the bus due? ______ pm",
+          "options": [
+            "seven fifteen",
+            "seven fiftty",
+            "7.15",
+            "7.50"
+          ],
+          "answer": "7.50",
+          "quote": "Leila: I was going to get a taxi back but I've just checked my phone and there's a bus due in about 15 minutes - 7.50 pm to be exact.",
+          "type": "mcq"
+        },
+        {
+          "id": "u2-e11-02",
+          "unit": 2,
+          "exercise": 11,
+          "q": "Where is the bus stop?",
+          "options": [
+            "Blithe Road",
+            "Blith Road",
+            "Blythe Road",
+            "Blyth Road"
+          ],
+          "answer": "Blythe Road",
+          "quote": "Leila: It's the one on Blythe Road.",
+          "type": "mcq"
+        },
+        {
+          "id": "u2-e12-01",
+          "unit": 2,
+          "exercise": 12,
+          "q": "How long did the sailing course last?",
+          "options": [],
+          "answer": "two / 2 days",
+          "quote": "Alicia: That's right - I really enjoyed breathing in all that fresh sea air. It was only two days but the time flew by!",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e12-02",
+          "unit": 2,
+          "exercise": 12,
+          "q": "What was the first thing that Alicia learnt?",
+          "options": [],
+          "answer": "safety rules",
+          "quote": "Alicia: The instructor began by teaching us safety rules, which was necessary, but not very exciting.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e12-03",
+          "unit": 2,
+          "exercise": 12,
+          "q": "What is the date of the next course?",
+          "options": [],
+          "answer": "1st (of) September / 1 September",
+          "quote": "Darren: So, the next one starts on 1st of September? I think I could do that.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e12-04",
+          "unit": 2,
+          "exercise": 12,
+          "q": "Who will lead the next course?",
+          "options": [],
+          "answer": "Jon Galloway",
+          "quote": "Alicia: Well, let me give you the name of the course leader so that you can give him a call. He's a really experienced sailor ... OK, it's Jon Galloway.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e13-01",
+          "unit": 2,
+          "exercise": 13,
+          "q": "Read questions 1-8 below. For which questions do you need to write a number ONLY?",
+          "options": [],
+          "answer": "questions 3 and 5",
+          "quote": "",
+          "type": "other"
+        },
+        {
+          "id": "u2-e15-01",
+          "unit": 2,
+          "exercise": 15,
+          "q": "What kind of tour did the woman do?",
+          "options": [],
+          "answer": "bike/cycle/cycling (tour)",
+          "quote": "Rita: Well, I did a bike tour - I was sent an email about it and I decided to sign up.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e15-02",
+          "unit": 2,
+          "exercise": 15,
+          "q": "How did she find out about the tour?",
+          "options": [],
+          "answer": "(by) email",
+          "quote": "Rita: I was sent an email about it and I decided to sign up.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e15-03",
+          "unit": 2,
+          "exercise": 15,
+          "q": "How many people were on the tour?",
+          "options": [],
+          "answer": "8/eight",
+          "quote": "Rita: There were only eight places and there were seven other names on the list already, so I got the very last place.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e15-04",
+          "unit": 2,
+          "exercise": 15,
+          "q": "What is the address of the hire shop?",
+          "options": [],
+          "answer": "22 Barkway Street",
+          "quote": "Rita: No, it's Barkway Street - B-A-R-K-W-A-Y. Number 22 Bark way Street, to be exact.",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e15-05",
+          "unit": 2,
+          "exercise": 15,
+          "q": "How much did each student in the group pay? $ ______",
+          "options": [],
+          "answer": "15/fifteen (dollars)",
+          "quote": "Rita: So the cost was only $15 per person and that was for three whole hours!",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e15-06",
+          "unit": 2,
+          "exercise": 15,
+          "q": "Which TWO items were included in the cost of the hire?",
+          "options": [],
+          "answer": "helmet/lock",
+          "quote": "Rita: And I didn't have to bring along a helmet to wear either. That was included - and we also got a lock, so it was easy to park our bikes safely when we wanted to stop and take a break!",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e15-07",
+          "unit": 2,
+          "exercise": 15,
+          "q": "Which TWO items were included in the cost of the hire?",
+          "options": [],
+          "answer": "lock/helmet",
+          "quote": "Rita: And I didn't have to bring along a helmet to wear either. That was included - and we also got a lock, so it was easy to park our bikes safely when we wanted to stop and take a break!",
+          "type": "fill"
+        },
+        {
+          "id": "u2-e15-08",
+          "unit": 2,
+          "exercise": 15,
+          "q": "What is the website address of the hire shop?",
+          "options": [],
+          "answer": "tradelectric.com",
+          "quote": "Rita: Yes - it's a really easy one to remember. It's tradelectric.com",
+          "type": "fill"
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "EDUCATION AND EMPLOYMENT",
+      "items": [
+        {
+          "id": "u3-e1-a",
+          "unit": 3,
+          "exercise": 1,
+          "q": "A",
+          "options": [
+            "hotel and catering",
+            "construction",
+            "health",
+            "sports and leisure",
+            "information technology",
+            "art and design",
+            "retail"
+          ],
+          "answer": "construction",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e1-b",
+          "unit": 3,
+          "exercise": 1,
+          "q": "B",
+          "options": [
+            "hotel and catering",
+            "construction",
+            "health",
+            "sports and leisure",
+            "information technology",
+            "art and design",
+            "retail"
+          ],
+          "answer": "sports and leisure",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e1-c",
+          "unit": 3,
+          "exercise": 1,
+          "q": "C",
+          "options": [
+            "hotel and catering",
+            "construction",
+            "health",
+            "sports and leisure",
+            "information technology",
+            "art and design",
+            "retail"
+          ],
+          "answer": "retail",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e1-d",
+          "unit": 3,
+          "exercise": 1,
+          "q": "D",
+          "options": [
+            "hotel and catering",
+            "construction",
+            "health",
+            "sports and leisure",
+            "information technology",
+            "art and design",
+            "retail"
+          ],
+          "answer": "hotel and catering",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e1-e",
+          "unit": 3,
+          "exercise": 1,
+          "q": "E",
+          "options": [
+            "hotel and catering",
+            "construction",
+            "health",
+            "sports and leisure",
+            "information technology",
+            "art and design",
+            "retail"
+          ],
+          "answer": "health",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e1-f",
+          "unit": 3,
+          "exercise": 1,
+          "q": "F",
+          "options": [
+            "hotel and catering",
+            "construction",
+            "health",
+            "sports and leisure",
+            "information technology",
+            "art and design",
+            "retail"
+          ],
+          "answer": "art and design",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e1-g",
+          "unit": 3,
+          "exercise": 1,
+          "q": "G",
+          "options": [
+            "hotel and catering",
+            "construction",
+            "health",
+            "sports and leisure",
+            "information technology",
+            "art and design",
+            "retail"
+          ],
+          "answer": "information technology",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-01",
+          "unit": 3,
+          "exercise": 2,
+          "q": "architect",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "J",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-02",
+          "unit": 3,
+          "exercise": 2,
+          "q": "computing",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-03",
+          "unit": 3,
+          "exercise": 2,
+          "q": "graphic designer",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "J",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-04",
+          "unit": 3,
+          "exercise": 2,
+          "q": "web designer",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "J",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-05",
+          "unit": 3,
+          "exercise": 2,
+          "q": "chef",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "J",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-06",
+          "unit": 3,
+          "exercise": 2,
+          "q": "doctor",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "J",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-07",
+          "unit": 3,
+          "exercise": 2,
+          "q": "medicine",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-08",
+          "unit": 3,
+          "exercise": 2,
+          "q": "textiles",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-09",
+          "unit": 3,
+          "exercise": 2,
+          "q": "building engineering",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-10",
+          "unit": 3,
+          "exercise": 2,
+          "q": "fitness training",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-11",
+          "unit": 3,
+          "exercise": 2,
+          "q": "shop management",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-12",
+          "unit": 3,
+          "exercise": 2,
+          "q": "badminton coach",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "J",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-13",
+          "unit": 3,
+          "exercise": 2,
+          "q": "food technology",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e2-14",
+          "unit": 3,
+          "exercise": 2,
+          "q": "store assistant",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "J",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e3-1",
+          "unit": 3,
+          "exercise": 3,
+          "q": "1 Job: graphic designer; Area of work or study: art and design; Course: ______",
+          "options": [],
+          "answer": "textiles",
+          "quote": "",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e3-2",
+          "unit": 3,
+          "exercise": 3,
+          "q": "2 Job: ______; Area of work or study: construction; Course: building engineering",
+          "options": [],
+          "answer": "architect",
+          "quote": "",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e3-3",
+          "unit": 3,
+          "exercise": 3,
+          "q": "3 Job: ______; Area of work or study: health; Course: ______",
+          "options": [],
+          "answer": "doctor; medicine",
+          "quote": "",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e3-4",
+          "unit": 3,
+          "exercise": 3,
+          "q": "4 Job: ______; Area of work or study: hotel and catering; Course: ______",
+          "options": [],
+          "answer": "chef; food technology",
+          "quote": "",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e3-5",
+          "unit": 3,
+          "exercise": 3,
+          "q": "5 Job: ______; Area of work or study: information technology; Course: ______",
+          "options": [],
+          "answer": "web designer; computing",
+          "quote": "",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e3-6",
+          "unit": 3,
+          "exercise": 3,
+          "q": "6 Job: ______; Area of work or study: retail; Course: ______",
+          "options": [],
+          "answer": "store assistant; shop management",
+          "quote": "",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e3-7",
+          "unit": 3,
+          "exercise": 3,
+          "q": "7 Job: ______; Area of work or study: sports and leisure; Course: ______",
+          "options": [],
+          "answer": "badminton coach; fitness training",
+          "quote": "",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e4-1",
+          "unit": 3,
+          "exercise": 4,
+          "q": "I've done a course in computing / badminton coach / food technology.",
+          "options": [
+            "computing",
+            "badminton coach",
+            "food technology"
+          ],
+          "answer": "computing, food technology",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u3-e4-2",
+          "unit": 3,
+          "exercise": 4,
+          "q": "My sister has worked on a cruise ship as a chef / medicine / doctor.",
+          "options": [
+            "chef",
+            "medicine",
+            "doctor"
+          ],
+          "answer": "chef, doctor",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u3-e4-3",
+          "unit": 3,
+          "exercise": 4,
+          "q": "Our son had a job as a(n) architect / store assistant / building engineering.",
+          "options": [
+            "architect",
+            "store assistant",
+            "building engineering"
+          ],
+          "answer": "architect, store assistant",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u3-e4-4",
+          "unit": 3,
+          "exercise": 4,
+          "q": "He's very keen on web designer / fitness training / textiles.",
+          "options": [
+            "web designer",
+            "fitness training",
+            "textiles"
+          ],
+          "answer": "fitness training, textiles",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u3-e5-1",
+          "unit": 3,
+          "exercise": 5,
+          "q": "Conversation 1",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "J",
+          "quote": "you'll be joining us as a store assistant at the beginning of next week.",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e5-2",
+          "unit": 3,
+          "exercise": 5,
+          "q": "Conversation 2",
+          "options": [
+            "J",
+            "C"
+          ],
+          "answer": "C",
+          "quote": "I'd like to book a place on the Food Photography course.",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e6-1",
+          "unit": 3,
+          "exercise": 6,
+          "q": "Anna has got a job as a ______.",
+          "options": [],
+          "answer": "store assistant",
+          "quote": "you'll be joining us as a store assistant at the beginning of next week.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e6-2",
+          "unit": 3,
+          "exercise": 6,
+          "q": "She has recently completed a course in ______.",
+          "options": [],
+          "answer": "information technology",
+          "quote": "we know you've just finished a course in Information Technology",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e6-3",
+          "unit": 3,
+          "exercise": 6,
+          "q": "The new name of the department which sells computers and phones is ______.",
+          "options": [],
+          "answer": "Moving Images",
+          "quote": "From next week it's going to be known as 'Moving Images'.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e6-4",
+          "unit": 3,
+          "exercise": 6,
+          "q": "The Food Photography course takes place on the ______ September.",
+          "options": [],
+          "answer": "19 / 19th [of] / nineteenth [of]",
+          "quote": "Saturday the 19th of September.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e6-5",
+          "unit": 3,
+          "exercise": 6,
+          "q": "There is a total of ______ places available on the course.",
+          "options": [],
+          "answer": "12 / twelve",
+          "quote": "the course is limited to 12 participants.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e7-1",
+          "unit": 3,
+          "exercise": 7,
+          "q": "Anna has got a job as a ______.",
+          "options": [
+            "an area of study",
+            "a type of job",
+            "a number only",
+            "a name of a place",
+            "a date"
+          ],
+          "answer": "a type of job",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e7-2",
+          "unit": 3,
+          "exercise": 7,
+          "q": "She has recently completed a course in ______.",
+          "options": [
+            "an area of study",
+            "a type of job",
+            "a number only",
+            "a name of a place",
+            "a date"
+          ],
+          "answer": "an area of study",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e7-3",
+          "unit": 3,
+          "exercise": 7,
+          "q": "The new name of the department which sells computers and phones is ______.",
+          "options": [
+            "an area of study",
+            "a type of job",
+            "a number only",
+            "a name of a place",
+            "a date"
+          ],
+          "answer": "a name of a place",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e7-4",
+          "unit": 3,
+          "exercise": 7,
+          "q": "The Food Photography course takes place on the ______ September.",
+          "options": [
+            "an area of study",
+            "a type of job",
+            "a number only",
+            "a name of a place",
+            "a date"
+          ],
+          "answer": "a date",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e7-5",
+          "unit": 3,
+          "exercise": 7,
+          "q": "There is a total of ______ places available on the course.",
+          "options": [
+            "an area of study",
+            "a type of job",
+            "a number only",
+            "a name of a place",
+            "a date"
+          ],
+          "answer": "a number only",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e8-1",
+          "unit": 3,
+          "exercise": 8,
+          "q": "Anna has got a job as a ______.",
+          "options": [],
+          "answer": "store assistant",
+          "quote": "you'll be joining us as a store assistant at the beginning of next week.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e8-2",
+          "unit": 3,
+          "exercise": 8,
+          "q": "She has recently completed a course in ______.",
+          "options": [],
+          "answer": "information technology",
+          "quote": "we know you've just finished a course in Information Technology",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e8-3",
+          "unit": 3,
+          "exercise": 8,
+          "q": "The new name of the department which sells computers and phones is ______.",
+          "options": [],
+          "answer": "Moving Images",
+          "quote": "From next week it's going to be known as 'Moving Images'.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e9-1",
+          "unit": 3,
+          "exercise": 9,
+          "q": "Anna has got a job as a assistant / store assistant.",
+          "options": [
+            "assistant",
+            "store assistant"
+          ],
+          "answer": "store assistant",
+          "quote": "you'll be joining us as a store assistant at the beginning of next week.",
+          "type": "mcq"
+        },
+        {
+          "id": "u3-e9-2",
+          "unit": 3,
+          "exercise": 9,
+          "q": "She has recently completed a course in informations technology / information technology.",
+          "options": [
+            "informations technology",
+            "information technology"
+          ],
+          "answer": "information technology",
+          "quote": "we know you've just finished a course in Information Technology",
+          "type": "mcq"
+        },
+        {
+          "id": "u3-e9-3",
+          "unit": 3,
+          "exercise": 9,
+          "q": "The new name of the department which sells computers and phones is Moving Image / Moving Images / The Moving Images.",
+          "options": [
+            "Moving Image",
+            "Moving Images",
+            "The Moving Images"
+          ],
+          "answer": "Moving Images",
+          "quote": "From next week it's going to be known as 'Moving Images'.",
+          "type": "mcq"
+        },
+        {
+          "id": "u3-e10-1",
+          "unit": 3,
+          "exercise": 10,
+          "q": "The course takes place on the ______ September.",
+          "options": [],
+          "answer": "19 / 19th [of] / nineteenth [of]",
+          "quote": "Saturday the 19th of September.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e10-2",
+          "unit": 3,
+          "exercise": 10,
+          "q": "There are a total of ______ places available on the course.",
+          "options": [],
+          "answer": "12 / twelve",
+          "quote": "the course is limited to 12 participants.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e11-1",
+          "unit": 3,
+          "exercise": 11,
+          "q": "The course takes place on the ______ September. Which answers are correct?",
+          "options": [
+            "19",
+            "19th",
+            "the 19",
+            "nineteenth of",
+            "19th of September",
+            "19 Sept"
+          ],
+          "answer": "19, 19th, nineteenth of",
+          "quote": "Saturday the 19th of September.",
+          "type": "mcq"
+        },
+        {
+          "id": "u3-e12-1",
+          "unit": 3,
+          "exercise": 12,
+          "q": "The title of the course the speaker wants to do is ______.",
+          "options": [],
+          "answer": "Food Photography",
+          "quote": "Right, so it's called Food Photography",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e12-2",
+          "unit": 3,
+          "exercise": 12,
+          "q": "The course starts at ______.",
+          "options": [],
+          "answer": "9.30 / nine thirty [am]",
+          "quote": "it begins at nine thirty",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e12-3",
+          "unit": 3,
+          "exercise": 12,
+          "q": "It lasts for a period of ______ hours in total.",
+          "options": [],
+          "answer": "7 / seven",
+          "quote": "it's seven hours long",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e12-4",
+          "unit": 3,
+          "exercise": 12,
+          "q": "The course aims to teach people how to use different ______.",
+          "options": [],
+          "answer": "camera angles",
+          "quote": "So it'll train you in the basics of using a range of camera angles.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e12-5",
+          "unit": 3,
+          "exercise": 12,
+          "q": "Part of the course is held at a nearby ______.",
+          "options": [],
+          "answer": "hotel",
+          "quote": "you'll spend some of the day on location in a local hotel.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e12-6",
+          "unit": 3,
+          "exercise": 12,
+          "q": "The total cost of the course is ______.",
+          "options": [],
+          "answer": "$55 / fifty-five dollars",
+          "quote": "The full fee for the course is $55",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e12-a",
+          "unit": 3,
+          "exercise": 12,
+          "q": "a the price of the course",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "6",
+          "quote": "The full fee for the course is $55",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e12-b",
+          "unit": 3,
+          "exercise": 12,
+          "q": "b the location of the course",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "5",
+          "quote": "you'll spend some of the day on location in a local hotel.",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e12-c",
+          "unit": 3,
+          "exercise": 12,
+          "q": "c the name of the course",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "1",
+          "quote": "Right, so it's called Food Photography",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e12-d",
+          "unit": 3,
+          "exercise": 12,
+          "q": "d the starting time of the course",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "2",
+          "quote": "it begins at nine thirty",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e12-e",
+          "unit": 3,
+          "exercise": 12,
+          "q": "e the purpose of the course",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "4",
+          "quote": "The purpose of the workshop is to teach you how to take good photos",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e12-f",
+          "unit": 3,
+          "exercise": 12,
+          "q": "f the duration of the course",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "3",
+          "quote": "it's seven hours long",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-1",
+          "unit": 3,
+          "exercise": 13,
+          "q": "price",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "h cost",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-2",
+          "unit": 3,
+          "exercise": 13,
+          "q": "name",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "i title",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-3",
+          "unit": 3,
+          "exercise": 13,
+          "q": "duration",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "f length",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-4",
+          "unit": 3,
+          "exercise": 13,
+          "q": "starts",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "e begins",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-5",
+          "unit": 3,
+          "exercise": 13,
+          "q": "takes place",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "d is held",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-6",
+          "unit": 3,
+          "exercise": 13,
+          "q": "purpose",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "c reason for",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-7",
+          "unit": 3,
+          "exercise": 13,
+          "q": "ends",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "b finishes",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-8",
+          "unit": 3,
+          "exercise": 13,
+          "q": "location",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "a place",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e13-9",
+          "unit": 3,
+          "exercise": 13,
+          "q": "practical",
+          "options": [
+            "a place",
+            "b finishes",
+            "c reason for",
+            "d is held",
+            "e begins",
+            "f length",
+            "g hands-on",
+            "h cost",
+            "i title"
+          ],
+          "answer": "g hands-on",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e14-1",
+          "unit": 3,
+          "exercise": 14,
+          "q": "title",
+          "options": [
+            "begins",
+            "full fee",
+            "goes on",
+            "it's called",
+            "local",
+            "some",
+            "train",
+            "a range of"
+          ],
+          "answer": "it's called",
+          "quote": "Right, so it's called Food Photography",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e14-2",
+          "unit": 3,
+          "exercise": 14,
+          "q": "starts",
+          "options": [
+            "begins",
+            "full fee",
+            "goes on",
+            "it's called",
+            "local",
+            "some",
+            "train",
+            "a range of"
+          ],
+          "answer": "begins",
+          "quote": "it begins at nine thirty",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e14-3",
+          "unit": 3,
+          "exercise": 14,
+          "q": "lasts",
+          "options": [
+            "begins",
+            "full fee",
+            "goes on",
+            "it's called",
+            "local",
+            "some",
+            "train",
+            "a range of"
+          ],
+          "answer": "goes on",
+          "quote": "it goes on until four thirty",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e14-4",
+          "unit": 3,
+          "exercise": 14,
+          "q": "teach",
+          "options": [
+            "begins",
+            "full fee",
+            "goes on",
+            "it's called",
+            "local",
+            "some",
+            "train",
+            "a range of"
+          ],
+          "answer": "train",
+          "quote": "So it'll train you in the basics of using a range of camera angles.",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e14-5",
+          "unit": 3,
+          "exercise": 14,
+          "q": "Part; nearby",
+          "options": [
+            "begins",
+            "full fee",
+            "goes on",
+            "it's called",
+            "local",
+            "some",
+            "train",
+            "a range of"
+          ],
+          "answer": "some; local",
+          "quote": "you'll spend some of the day on location in a local hotel.",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e14-6",
+          "unit": 3,
+          "exercise": 14,
+          "q": "total cost",
+          "options": [
+            "begins",
+            "full fee",
+            "goes on",
+            "it's called",
+            "local",
+            "some",
+            "train",
+            "a range of"
+          ],
+          "answer": "full fee",
+          "quote": "The full fee for the course is $55",
+          "type": "matching"
+        },
+        {
+          "id": "u3-e15-1",
+          "unit": 3,
+          "exercise": 15,
+          "q": "The title of the course the student wants to do is ______.",
+          "options": [],
+          "answer": "Food Photography",
+          "quote": "Right, so it's called Food Photography",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e15-2",
+          "unit": 3,
+          "exercise": 15,
+          "q": "The course starts at ______ a.m.",
+          "options": [],
+          "answer": "9.30 / nine thirty [am]",
+          "quote": "it begins at nine thirty",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e15-3",
+          "unit": 3,
+          "exercise": 15,
+          "q": "It lasts for a period of ______ hours in total.",
+          "options": [],
+          "answer": "7 / seven",
+          "quote": "it's seven hours long",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e15-4",
+          "unit": 3,
+          "exercise": 15,
+          "q": "The course aims to teach people how to use different ______.",
+          "options": [],
+          "answer": "camera angles",
+          "quote": "So it'll train you in the basics of using a range of camera angles.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e15-5",
+          "unit": 3,
+          "exercise": 15,
+          "q": "Part of the course is held at a nearby ______.",
+          "options": [],
+          "answer": "hotel",
+          "quote": "you'll spend some of the day on location in a local hotel.",
+          "type": "fill"
+        },
+        {
+          "id": "u3-e15-6",
+          "unit": 3,
+          "exercise": 15,
+          "q": "The total cost of the course is ______.",
+          "options": [],
+          "answer": "$55 / fifty-five dollars",
+          "quote": "The full fee for the course is $55",
+          "type": "fill"
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "FOOD AND DRINK",
+      "items": [
+        {
+          "id": "u4-e1-a",
+          "unit": 4,
+          "exercise": 1,
+          "q": "A",
+          "options": [
+            "bake",
+            "boil",
+            "fry",
+            "grill"
+          ],
+          "answer": "boil",
+          "quote": "",
+          "type": "other"
+        },
+        {
+          "id": "u4-e1-b",
+          "unit": 4,
+          "exercise": 1,
+          "q": "B",
+          "options": [
+            "bake",
+            "boil",
+            "fry",
+            "grill"
+          ],
+          "answer": "fry",
+          "quote": "",
+          "type": "other"
+        },
+        {
+          "id": "u4-e1-c",
+          "unit": 4,
+          "exercise": 1,
+          "q": "C",
+          "options": [
+            "bake",
+            "boil",
+            "fry",
+            "grill"
+          ],
+          "answer": "bake",
+          "quote": "",
+          "type": "other"
+        },
+        {
+          "id": "u4-e1-d",
+          "unit": 4,
+          "exercise": 1,
+          "q": "D",
+          "options": [
+            "bake",
+            "boil",
+            "fry",
+            "grill"
+          ],
+          "answer": "grill",
+          "quote": "",
+          "type": "other"
+        },
+        {
+          "id": "u4-e2-01-apples",
+          "unit": 4,
+          "exercise": 2,
+          "q": "apples",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Fruits",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-02-bananas",
+          "unit": 4,
+          "exercise": 2,
+          "q": "bananas",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Fruits",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-03-beef",
+          "unit": 4,
+          "exercise": 2,
+          "q": "beef",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Meat dishes",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-04-biscuits",
+          "unit": 4,
+          "exercise": 2,
+          "q": "biscuits",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Sweets",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-05-burger",
+          "unit": 4,
+          "exercise": 2,
+          "q": "burger",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Meat dishes",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-06-cake",
+          "unit": 4,
+          "exercise": 2,
+          "q": "cake",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Sweets",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-07-steak",
+          "unit": 4,
+          "exercise": 2,
+          "q": "steak",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Meat dishes",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-08-potatoes",
+          "unit": 4,
+          "exercise": 2,
+          "q": "potatoes",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Vegetables",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-09-carrots",
+          "unit": 4,
+          "exercise": 2,
+          "q": "carrots",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Vegetables",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-10-chocolate",
+          "unit": 4,
+          "exercise": 2,
+          "q": "chocolate",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Sweets",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-11-lamb",
+          "unit": 4,
+          "exercise": 2,
+          "q": "lamb",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Meat dishes",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-12-cucumbers",
+          "unit": 4,
+          "exercise": 2,
+          "q": "cucumbers",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Vegetables",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-13-pastries",
+          "unit": 4,
+          "exercise": 2,
+          "q": "pastries",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Sweets",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-14-pears",
+          "unit": 4,
+          "exercise": 2,
+          "q": "pears",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Fruits",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-15-peas",
+          "unit": 4,
+          "exercise": 2,
+          "q": "peas",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Vegetables",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e2-16-strawberries",
+          "unit": 4,
+          "exercise": 2,
+          "q": "strawberries",
+          "options": [
+            "Meat dishes",
+            "Vegetables",
+            "Fruits",
+            "Sweets"
+          ],
+          "answer": "Fruits",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e3-1",
+          "unit": 4,
+          "exercise": 3,
+          "q": "What do you think about preparing a Mexican meal?",
+          "options": [
+            "a I think we should have something healthier.",
+            "b That sounds like a good idea. Let's do that.",
+            "c I think it might be too spicy for some people."
+          ],
+          "answer": "c",
+          "quote": "I think it might be too spicy for some people.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e3-2",
+          "unit": 4,
+          "exercise": 3,
+          "q": "We could have pizza. Everybody likes pizza.",
+          "options": [
+            "a I think we should have something healthier.",
+            "b That sounds like a good idea. Let's do that.",
+            "c I think it might be too spicy for some people."
+          ],
+          "answer": "a",
+          "quote": "I think we should have something healthier.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e3-3",
+          "unit": 4,
+          "exercise": 3,
+          "q": "I know! We could have salad and roast chicken.",
+          "options": [
+            "a I think we should have something healthier.",
+            "b That sounds like a good idea. Let's do that.",
+            "c I think it might be too spicy for some people."
+          ],
+          "answer": "b",
+          "quote": "That sounds like a good idea. And it's fairly simple to prepare. Let's do that.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e4-1",
+          "unit": 4,
+          "exercise": 4,
+          "q": "How are they going to prepare the potatoes?",
+          "options": [
+            "A boil",
+            "B bake",
+            "C fry"
+          ],
+          "answer": "A",
+          "quote": "I know, I'll boil them and then put them with Elly's salad.",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e5-1",
+          "unit": 4,
+          "exercise": 5,
+          "q": "Arcadia",
+          "options": [
+            "A vegetables",
+            "B meat",
+            "C fruit",
+            "D sweets"
+          ],
+          "answer": "C",
+          "quote": "OK, well you went to Arcadia, so I imagine that you got the strawberries and apples from there?",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e5-2",
+          "unit": 4,
+          "exercise": 5,
+          "q": "Best Buy",
+          "options": [
+            "A vegetables",
+            "B meat",
+            "C fruit",
+            "D sweets"
+          ],
+          "answer": "A",
+          "quote": "I went over to Best Buy, and I got some nice carrots and peas",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e5-3",
+          "unit": 4,
+          "exercise": 5,
+          "q": "Hampton's",
+          "options": [
+            "A vegetables",
+            "B meat",
+            "C fruit",
+            "D sweets"
+          ],
+          "answer": "B",
+          "quote": "We can get those after we've been to Hampton's to get the lamb and chicken.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e6-1",
+          "unit": 4,
+          "exercise": 6,
+          "q": "Adam's",
+          "options": [
+            "A vegetarian",
+            "B steakhouse",
+            "C seafood",
+            "D Italian",
+            "E international",
+            "F French",
+            "G fast food"
+          ],
+          "answer": "E",
+          "quote": "the chef is French, but it serves food from all over the world.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e6-2",
+          "unit": 4,
+          "exercise": 6,
+          "q": "The Duke",
+          "options": [
+            "A vegetarian",
+            "B steakhouse",
+            "C seafood",
+            "D Italian",
+            "E international",
+            "F French",
+            "G fast food"
+          ],
+          "answer": "C",
+          "quote": "it's the fish dishes that make it famous in the town.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e6-3",
+          "unit": 4,
+          "exercise": 6,
+          "q": "The Tower",
+          "options": [
+            "A vegetarian",
+            "B steakhouse",
+            "C seafood",
+            "D Italian",
+            "E international",
+            "F French",
+            "G fast food"
+          ],
+          "answer": "D",
+          "quote": "it isn't a fast food restaurant, it specialises in all different types of food from Italy.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e8-1",
+          "unit": 4,
+          "exercise": 8,
+          "q": "crowded",
+          "options": [],
+          "answer": "busy",
+          "quote": "it gets really busy at weekends",
+          "type": "fill"
+        },
+        {
+          "id": "u4-e8-2",
+          "unit": 4,
+          "exercise": 8,
+          "q": "delicious",
+          "options": [],
+          "answer": "tasty",
+          "quote": "I had lobster and it was really tasty.",
+          "type": "fill"
+        },
+        {
+          "id": "u4-e8-3",
+          "unit": 4,
+          "exercise": 8,
+          "q": "cheap",
+          "options": [],
+          "answer": "low-cost",
+          "quote": "The food isn't that low-cost though",
+          "type": "fill"
+        },
+        {
+          "id": "u4-e8-4",
+          "unit": 4,
+          "exercise": 8,
+          "q": "smart",
+          "options": [],
+          "answer": "fashionable",
+          "quote": "The Tower in Market Street is a fashionable restaurant",
+          "type": "fill"
+        },
+        {
+          "id": "u4-e8-5",
+          "unit": 4,
+          "exercise": 8,
+          "q": "inexpensive",
+          "options": [],
+          "answer": "reasonable",
+          "quote": "people can get a good meal at a reasonable price",
+          "type": "fill"
+        },
+        {
+          "id": "u4-e9-1",
+          "unit": 4,
+          "exercise": 9,
+          "q": "The price of food in the restaurant is cheap.",
+          "options": [
+            "A The price of a meal in the restaurant is reasonable.",
+            "B The restaurant is excellent if you want a budget meal.",
+            "C The food in the restaurant is overpriced."
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e9-2",
+          "unit": 4,
+          "exercise": 9,
+          "q": "Marco cooked us a really tasty meal.",
+          "options": [
+            "A The meal Marco prepared was delicious.",
+            "B Marco cooked us a really unappetising meal.",
+            "C The meal Marco made for us was mouth-watering."
+          ],
+          "answer": "B",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e9-3",
+          "unit": 4,
+          "exercise": 9,
+          "q": "We were served food that was cooked in the old-fashioned way.",
+          "options": [
+            "A The meal we had was very contemporary in style.",
+            "B The meal we had was very traditional.",
+            "C The meal was made from a historic recipe."
+          ],
+          "answer": "A",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e9-4",
+          "unit": 4,
+          "exercise": 9,
+          "q": "When I went to Thailand, I really enjoyed trying the street food.",
+          "options": [
+            "A I really liked tasting the food that was sold outdoors in Thailand.",
+            "B In Thailand I loved the food we bought from stalls in the streets.",
+            "C I enjoyed eating at restaurants when I was in Thailand."
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e9-5",
+          "unit": 4,
+          "exercise": 9,
+          "q": "The chef at the Lodge Hotel is very skilful.",
+          "options": [
+            "A The chef at the Lodge Hotel is bad at his job.",
+            "B The chef at the Lodge Hotel has a lot of expertise.",
+            "C The chef at the Lodge Hotel is highly trained."
+          ],
+          "answer": "A",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e9-6",
+          "unit": 4,
+          "exercise": 9,
+          "q": "The ingredients for the recipe can be changed to ones you have available.",
+          "options": [
+            "A You can use different ingredients to make this dish if you can't find everything.",
+            "B You can be flexible about what ingredients you add to this recipe.",
+            "C You should follow the recipe strictly or it won't taste good."
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e9-7",
+          "unit": 4,
+          "exercise": 9,
+          "q": "The chef at the new restaurant is famous across the country.",
+          "options": [
+            "A The chef at the new restaurant is well known nationally.",
+            "B The chef at the new restaurant is recognised across the country.",
+            "C The chef at the new restaurant is unknown outside of his town."
+          ],
+          "answer": "C",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e9-8",
+          "unit": 4,
+          "exercise": 9,
+          "q": "I didn't like the soup; it was too spicy.",
+          "options": [
+            "A The soup had too much pepper.",
+            "B The soup wasn't tasty.",
+            "C The soup was a bit too hot for my taste."
+          ],
+          "answer": "B",
+          "quote": "",
+          "type": "mcq"
+        },
+        {
+          "id": "u4-e11-1",
+          "unit": 4,
+          "exercise": 11,
+          "q": "They use chopsticks made of several different materials.",
+          "options": [
+            "A China",
+            "B Japan",
+            "C Korea"
+          ],
+          "answer": "B",
+          "quote": "In Japan they use a variety of things to make chopsticks. Wood and plastic are the most popular now, but you can find bone, metal and even ivory ones.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e11-2",
+          "unit": 4,
+          "exercise": 11,
+          "q": "You can find a lot of different types of regional cooking here.",
+          "options": [
+            "A China",
+            "B Japan",
+            "C Korea"
+          ],
+          "answer": "A",
+          "quote": "it's very difficult to talk about China in general terms because it has many different cuisines.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e11-3",
+          "unit": 4,
+          "exercise": 11,
+          "q": "This place is famous for hot, peppery food.",
+          "options": [
+            "A China",
+            "B Japan",
+            "C Korea"
+          ],
+          "answer": "C",
+          "quote": "Koreans tend to like spicier food and red peppers can be found in a wide number of dishes.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e11-4",
+          "unit": 4,
+          "exercise": 11,
+          "q": "In this country people use recipes that came from different countries.",
+          "options": [
+            "A China",
+            "B Japan",
+            "C Korea"
+          ],
+          "answer": "B",
+          "quote": "you can also find a lot of influences from all over Asia and even Europe, for example tempura, which came to Japan from Portugal.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e11-5",
+          "unit": 4,
+          "exercise": 11,
+          "q": "This country is well known for its grilled meat.",
+          "options": [
+            "A China",
+            "B Japan",
+            "C Korea"
+          ],
+          "answer": "C",
+          "quote": "Barbecues of all types are popular in Korea and beef forms the basis of many special meals in both of the countries.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e12-1",
+          "unit": 4,
+          "exercise": 12,
+          "q": "Which of the foods: is often enjoyed by children?",
+          "options": [
+            "A Beijing duck",
+            "B kebabs",
+            "C dumplings",
+            "D noodles",
+            "E hotpot",
+            "F jellyfish"
+          ],
+          "answer": "B",
+          "quote": "They're especially popular as a tasty snack at lunchtime for school pupils.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e12-2",
+          "unit": 4,
+          "exercise": 12,
+          "q": "Which of the foods: can be cooked in a short time by the dinner guests?",
+          "options": [
+            "A Beijing duck",
+            "B kebabs",
+            "C dumplings",
+            "D noodles",
+            "E hotpot",
+            "F jellyfish"
+          ],
+          "answer": "E",
+          "quote": "we were given a dish of raw food and we chose what we wanted and put it into the pot ourselves, and got it out when it was ready.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e12-3",
+          "unit": 4,
+          "exercise": 12,
+          "q": "Which of the foods: needs expertise to make?",
+          "options": [
+            "A Beijing duck",
+            "B kebabs",
+            "C dumplings",
+            "D noodles",
+            "E hotpot",
+            "F jellyfish"
+          ],
+          "answer": "D",
+          "quote": "to make the noodles by hand you need to be quite a skilful chef.",
+          "type": "matching"
+        },
+        {
+          "id": "u4-e12-4",
+          "unit": 4,
+          "exercise": 12,
+          "q": "Which of the foods: can be adapted to your tastes?",
+          "options": [
+            "A Beijing duck",
+            "B kebabs",
+            "C dumplings",
+            "D noodles",
+            "E hotpot",
+            "F jellyfish"
+          ],
+          "answer": "C",
+          "quote": "the beauty of this dish is that it's very flexible. You can fill them with whatever you like.",
+          "type": "matching"
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "title": "CONSUMERISM",
+      "items": [
+        {
+          "id": "u5-e1-a",
+          "unit": 5,
+          "exercise": 1,
+          "q": "A",
+          "options": [
+            "coffee shop",
+            "department store",
+            "outdoor market",
+            "shopping centre",
+            "supermarket"
+          ],
+          "answer": "supermarket",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e1-b",
+          "unit": 5,
+          "exercise": 1,
+          "q": "B",
+          "options": [
+            "coffee shop",
+            "department store",
+            "outdoor market",
+            "shopping centre",
+            "supermarket"
+          ],
+          "answer": "shopping centre",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e1-c",
+          "unit": 5,
+          "exercise": 1,
+          "q": "C",
+          "options": [
+            "coffee shop",
+            "department store",
+            "outdoor market",
+            "shopping centre",
+            "supermarket"
+          ],
+          "answer": "outdoor market",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e1-d",
+          "unit": 5,
+          "exercise": 1,
+          "q": "D",
+          "options": [
+            "coffee shop",
+            "department store",
+            "outdoor market",
+            "shopping centre",
+            "supermarket"
+          ],
+          "answer": "department store",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e1-e",
+          "unit": 5,
+          "exercise": 1,
+          "q": "E",
+          "options": [
+            "coffee shop",
+            "department store",
+            "outdoor market",
+            "shopping centre",
+            "supermarket"
+          ],
+          "answer": "coffee shop",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e2-1",
+          "unit": 5,
+          "exercise": 2,
+          "q": "1",
+          "options": [
+            "A supermarket",
+            "B shopping centre",
+            "C outdoor market",
+            "D department store",
+            "E coffee shop"
+          ],
+          "answer": "D department store",
+          "quote": "You'll find a good selection of styles and colours in our footwear department situated right next to the coffee shop.",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e2-2",
+          "unit": 5,
+          "exercise": 2,
+          "q": "2",
+          "options": [
+            "A supermarket",
+            "B shopping centre",
+            "C outdoor market",
+            "D department store",
+            "E coffee shop"
+          ],
+          "answer": "C outdoor market",
+          "quote": "That's because you spent most of your time there looking at all the jewellery! And relaxing in all that fresh air, of course!",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e2-3",
+          "unit": 5,
+          "exercise": 2,
+          "q": "3",
+          "options": [
+            "A supermarket",
+            "B shopping centre",
+            "C outdoor market",
+            "D department store",
+            "E coffee shop"
+          ],
+          "answer": "B shopping centre",
+          "quote": "different shops all under one roof and there's a car park too.",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e3-1",
+          "unit": 5,
+          "exercise": 3,
+          "q": "The new sport shop is going to be located in the ________ of the town.",
+          "options": [],
+          "answer": "east",
+          "quote": "but they have finally decided to open in the east, near the football stadium.",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e3-2",
+          "unit": 5,
+          "exercise": 3,
+          "q": "What does the tour guide recommend they buy?",
+          "options": [],
+          "answer": "tea",
+          "quote": "there are plenty of teashops nearby and they also sell boxes of tea that make really good presents.",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e3-3",
+          "unit": 5,
+          "exercise": 3,
+          "q": "The shopping centre opens at ________ o'clock on Sundays.",
+          "options": [],
+          "answer": "11 / eleven",
+          "quote": "on Sunday, our doors open at eleven o'clock and we close at five o'clock.",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e3-4",
+          "unit": 5,
+          "exercise": 3,
+          "q": "What is the most popular product in the shop?",
+          "options": [],
+          "answer": "trousers",
+          "quote": "in the shop itself, we sell trousers more than any other item.",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-05",
+          "unit": 5,
+          "exercise": 4,
+          "q": "5 ________",
+          "options": [],
+          "answer": "south",
+          "quote": "the branch in the south of Grinstead that opened two years ago",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-06",
+          "unit": 5,
+          "exercise": 4,
+          "q": "6 ________",
+          "options": [],
+          "answer": "north",
+          "quote": "There was talk of them opening a new store in the Meadows Shopping Centre in the north of the town",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-07",
+          "unit": 5,
+          "exercise": 4,
+          "q": "7 ________",
+          "options": [],
+          "answer": "souvenirs",
+          "quote": "If you want to buy souvenirs, you might find them cheaper near the hotel.",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-08",
+          "unit": 5,
+          "exercise": 4,
+          "q": "8 ________",
+          "options": [],
+          "answer": "cameras",
+          "quote": "you'll find a lot of cheap electronic stores offering cameras at really low prices.",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-09",
+          "unit": 5,
+          "exercise": 4,
+          "q": "9 ________ o'clock",
+          "options": [],
+          "answer": "9 / nine",
+          "quote": "Monday to Saturday we are open from nine o'clock until six o'clock",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-10",
+          "unit": 5,
+          "exercise": 4,
+          "q": "10 ________ o'clock",
+          "options": [],
+          "answer": "6 / six",
+          "quote": "Monday to Saturday we are open from nine o'clock until six o'clock",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-11",
+          "unit": 5,
+          "exercise": 4,
+          "q": "11 ________ o'clock",
+          "options": [],
+          "answer": "5 / five",
+          "quote": "we close at five o'clock.",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-12",
+          "unit": 5,
+          "exercise": 4,
+          "q": "12 ________",
+          "options": [],
+          "answer": "shirts",
+          "quote": "we mainly sold shirts and jackets that I had designed",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e4-13",
+          "unit": 5,
+          "exercise": 4,
+          "q": "13 ________",
+          "options": [],
+          "answer": "jackets",
+          "quote": "we mainly sold shirts and jackets that I had designed",
+          "type": "fill"
+        },
+        {
+          "id": "u5-e5-1",
+          "unit": 5,
+          "exercise": 5,
+          "q": "a good selection",
+          "options": [
+            "a in one building",
+            "b photograph",
+            "c on Saturday and Sunday",
+            "d footwear",
+            "e a wide choice",
+            "f go on foot"
+          ],
+          "answer": "e",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e5-2",
+          "unit": 5,
+          "exercise": 5,
+          "q": "at the weekend",
+          "options": [
+            "a in one building",
+            "b photograph",
+            "c on Saturday and Sunday",
+            "d footwear",
+            "e a wide choice",
+            "f go on foot"
+          ],
+          "answer": "c",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e5-3",
+          "unit": 5,
+          "exercise": 5,
+          "q": "shoes",
+          "options": [
+            "a in one building",
+            "b photograph",
+            "c on Saturday and Sunday",
+            "d footwear",
+            "e a wide choice",
+            "f go on foot"
+          ],
+          "answer": "d",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e5-4",
+          "unit": 5,
+          "exercise": 5,
+          "q": "under one roof",
+          "options": [
+            "a in one building",
+            "b photograph",
+            "c on Saturday and Sunday",
+            "d footwear",
+            "e a wide choice",
+            "f go on foot"
+          ],
+          "answer": "a",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e5-5",
+          "unit": 5,
+          "exercise": 5,
+          "q": "walk",
+          "options": [
+            "a in one building",
+            "b photograph",
+            "c on Saturday and Sunday",
+            "d footwear",
+            "e a wide choice",
+            "f go on foot"
+          ],
+          "answer": "f",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e5-6",
+          "unit": 5,
+          "exercise": 5,
+          "q": "picture",
+          "options": [
+            "a in one building",
+            "b photograph",
+            "c on Saturday and Sunday",
+            "d footwear",
+            "e a wide choice",
+            "f go on foot"
+          ],
+          "answer": "b",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e6-1",
+          "unit": 5,
+          "exercise": 6,
+          "q": "What kind of T-shirts does the man sell most of?",
+          "options": [
+            "A T-shirts with a picture on them",
+            "B T-shirts with words on them",
+            "C plain T-shirts"
+          ],
+          "answer": "C",
+          "quote": "now we sell more T-shirts with nothing on them at all.",
+          "type": "mcq"
+        },
+        {
+          "id": "u5-e6-A",
+          "unit": 5,
+          "exercise": 6,
+          "q": "A T-shirts with a picture on them",
+          "options": [
+            "1 nothing on them",
+            "2 writing on them",
+            "3 photograph on them"
+          ],
+          "answer": "3",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e6-B",
+          "unit": 5,
+          "exercise": 6,
+          "q": "B T-shirts with words on them",
+          "options": [
+            "1 nothing on them",
+            "2 writing on them",
+            "3 photograph on them"
+          ],
+          "answer": "2",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e6-C",
+          "unit": 5,
+          "exercise": 6,
+          "q": "C plain T-shirts",
+          "options": [
+            "1 nothing on them",
+            "2 writing on them",
+            "3 photograph on them"
+          ],
+          "answer": "1",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e7-2",
+          "unit": 5,
+          "exercise": 7,
+          "q": "The writer will arrive at",
+          "options": [
+            "A 12.00 pm.",
+            "B 2.15 pm.",
+            "C 3.30 pm."
+          ],
+          "answer": "B",
+          "quote": "He is expected to get there at quarter past two and will stay until half past three.",
+          "type": "mcq"
+        },
+        {
+          "id": "u5-e7-A",
+          "unit": 5,
+          "exercise": 7,
+          "q": "A 12.00 pm.",
+          "options": [
+            "midnight",
+            "noon"
+          ],
+          "answer": "noon",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e7-B",
+          "unit": 5,
+          "exercise": 7,
+          "q": "B 2.15 pm.",
+          "options": [
+            "quarter to two",
+            "quarter past two"
+          ],
+          "answer": "quarter past two",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e7-C",
+          "unit": 5,
+          "exercise": 7,
+          "q": "C 3.30 pm.",
+          "options": [
+            "half past three",
+            "half past four"
+          ],
+          "answer": "half past three",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u5-e8-3",
+          "unit": 5,
+          "exercise": 8,
+          "q": "What does the woman complain about?",
+          "options": [
+            "A the staff",
+            "B the litter",
+            "C the food"
+          ],
+          "answer": "B",
+          "quote": "the annoying thing was the amount of rubbish I saw around me.",
+          "type": "mcq"
+        },
+        {
+          "id": "u5-e8-syn",
+          "unit": 5,
+          "exercise": 8,
+          "q": "Which ONE is incorrect? Why?",
+          "options": [
+            "A the customers",
+            "B the rubbish",
+            "C the lunch"
+          ],
+          "answer": "Paraphrase A is wrong. The staff are the people who serve the customers.",
+          "quote": "",
+          "type": "other"
+        },
+        {
+          "id": "u5-e9-1",
+          "unit": 5,
+          "exercise": 9,
+          "q": "The Shopping Tour bus is outside",
+          "options": [
+            "A the theatre.",
+            "B the train station.",
+            "C some cafés."
+          ],
+          "answer": "A",
+          "quote": "we're parked just in front of the main theatre.",
+          "type": "mcq"
+        },
+        {
+          "id": "u5-e9-2",
+          "unit": 5,
+          "exercise": 9,
+          "q": "Nowadays the theatre is popular because of",
+          "options": [
+            "A its modern architecture.",
+            "B its music performances.",
+            "C the famous actors that appear there."
+          ],
+          "answer": "C",
+          "quote": "These days, its popularity is mainly due to the fact that it attracts a lot of well-known performers.",
+          "type": "mcq"
+        },
+        {
+          "id": "u5-e9-3",
+          "unit": 5,
+          "exercise": 9,
+          "q": "The shopping tour will begin at ...",
+          "options": [
+            "A 9.10.",
+            "B 9.30.",
+            "C 9.45."
+          ],
+          "answer": "B",
+          "quote": "Now, in a few minutes' time - at 9.30 -we'll be starting our tour.",
+          "type": "mcq"
+        },
+        {
+          "id": "u5-e9-4",
+          "unit": 5,
+          "exercise": 9,
+          "q": "What can people buy in Market Place today?",
+          "options": [
+            "A souvenirs",
+            "B fruit and vegetables",
+            "C clothes"
+          ],
+          "answer": "A",
+          "quote": "It's now a craft market and I think you'll find lots to interest you - especially if you want to take presents home.",
+          "type": "mcq"
+        },
+        {
+          "id": "u5-e9-5",
+          "unit": 5,
+          "exercise": 9,
+          "q": "The main purpose of the visit to the Regional Food Centre is",
+          "options": [
+            "A to have a meal.",
+            "B to buy local fruit juices.",
+            "C to taste cheeses from the region."
+          ],
+          "answer": "A",
+          "quote": "the real reason for our visit is lunch.",
+          "type": "mcq"
+        },
+        {
+          "id": "u5-e9-6",
+          "unit": 5,
+          "exercise": 9,
+          "q": "At the Fashion Fair, how will people on the tour know which building the footwear is in?",
+          "options": [
+            "A It is a red building.",
+            "B It has a green roof.",
+            "C It has blue doors."
+          ],
+          "answer": "B",
+          "quote": "You can easily find it because it has a green roof.",
+          "type": "mcq"
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "title": "LEISURE TIME",
+      "items": [
+        {
+          "id": "u6-e1-1",
+          "unit": 6,
+          "exercise": 1,
+          "q": "1",
+          "options": [
+            "behind",
+            "go past",
+            "go straight ahead / straight on",
+            "in front of",
+            "next to",
+            "opposite",
+            "turn left",
+            "turn right"
+          ],
+          "answer": "turn right",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e1-2",
+          "unit": 6,
+          "exercise": 1,
+          "q": "2",
+          "options": [
+            "behind",
+            "go past",
+            "go straight ahead / straight on",
+            "in front of",
+            "next to",
+            "opposite",
+            "turn left",
+            "turn right"
+          ],
+          "answer": "go straight ahead / straight on",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e1-3",
+          "unit": 6,
+          "exercise": 1,
+          "q": "3",
+          "options": [
+            "behind",
+            "go past",
+            "go straight ahead / straight on",
+            "in front of",
+            "next to",
+            "opposite",
+            "turn left",
+            "turn right"
+          ],
+          "answer": "turn left",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e1-4",
+          "unit": 6,
+          "exercise": 1,
+          "q": "4",
+          "options": [
+            "behind",
+            "go past",
+            "go straight ahead / straight on",
+            "in front of",
+            "next to",
+            "opposite",
+            "turn left",
+            "turn right"
+          ],
+          "answer": "go past",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e1-5",
+          "unit": 6,
+          "exercise": 1,
+          "q": "5",
+          "options": [
+            "behind",
+            "go past",
+            "go straight ahead / straight on",
+            "in front of",
+            "next to",
+            "opposite",
+            "turn left",
+            "turn right"
+          ],
+          "answer": "next to",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e1-6",
+          "unit": 6,
+          "exercise": 1,
+          "q": "6",
+          "options": [
+            "behind",
+            "go past",
+            "go straight ahead / straight on",
+            "in front of",
+            "next to",
+            "opposite",
+            "turn left",
+            "turn right"
+          ],
+          "answer": "opposite",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e1-7",
+          "unit": 6,
+          "exercise": 1,
+          "q": "7",
+          "options": [
+            "behind",
+            "go past",
+            "go straight ahead / straight on",
+            "in front of",
+            "next to",
+            "opposite",
+            "turn left",
+            "turn right"
+          ],
+          "answer": "in front of",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e1-8",
+          "unit": 6,
+          "exercise": 1,
+          "q": "8",
+          "options": [
+            "behind",
+            "go past",
+            "go straight ahead / straight on",
+            "in front of",
+            "next to",
+            "opposite",
+            "turn left",
+            "turn right"
+          ],
+          "answer": "behind",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e3-1",
+          "unit": 6,
+          "exercise": 3,
+          "q": "1",
+          "options": [
+            "bridge",
+            "crossroads",
+            "park",
+            "traffic lights",
+            "river",
+            "roundabout",
+            "pond",
+            "zebra crossing"
+          ],
+          "answer": "roundabout",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e3-2",
+          "unit": 6,
+          "exercise": 3,
+          "q": "2",
+          "options": [
+            "bridge",
+            "crossroads",
+            "park",
+            "traffic lights",
+            "river",
+            "roundabout",
+            "pond",
+            "zebra crossing"
+          ],
+          "answer": "park",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e3-3",
+          "unit": 6,
+          "exercise": 3,
+          "q": "3",
+          "options": [
+            "bridge",
+            "crossroads",
+            "park",
+            "traffic lights",
+            "river",
+            "roundabout",
+            "pond",
+            "zebra crossing"
+          ],
+          "answer": "traffic lights",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e3-4",
+          "unit": 6,
+          "exercise": 3,
+          "q": "4",
+          "options": [
+            "bridge",
+            "crossroads",
+            "park",
+            "traffic lights",
+            "river",
+            "roundabout",
+            "pond",
+            "zebra crossing"
+          ],
+          "answer": "pond",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e3-5",
+          "unit": 6,
+          "exercise": 3,
+          "q": "5",
+          "options": [
+            "bridge",
+            "crossroads",
+            "park",
+            "traffic lights",
+            "river",
+            "roundabout",
+            "pond",
+            "zebra crossing"
+          ],
+          "answer": "zebra crossing",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e3-6",
+          "unit": 6,
+          "exercise": 3,
+          "q": "6",
+          "options": [
+            "bridge",
+            "crossroads",
+            "park",
+            "traffic lights",
+            "river",
+            "roundabout",
+            "pond",
+            "zebra crossing"
+          ],
+          "answer": "crossroads",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e3-7",
+          "unit": 6,
+          "exercise": 3,
+          "q": "7",
+          "options": [
+            "bridge",
+            "crossroads",
+            "park",
+            "traffic lights",
+            "river",
+            "roundabout",
+            "pond",
+            "zebra crossing"
+          ],
+          "answer": "river",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e3-8",
+          "unit": 6,
+          "exercise": 3,
+          "q": "8",
+          "options": [
+            "bridge",
+            "crossroads",
+            "park",
+            "traffic lights",
+            "river",
+            "roundabout",
+            "pond",
+            "zebra crossing"
+          ],
+          "answer": "bridge",
+          "quote": "",
+          "type": "matching"
+        },
+        {
+          "id": "u6-e4-1",
+          "unit": 6,
+          "exercise": 4,
+          "q": "1 Main Street",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "answer": "G",
+          "quote": "Then, you need to turn left at the traffic lights and then take a sharp right onto Main Street.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e4-2",
+          "unit": 6,
+          "exercise": 4,
+          "q": "2 Silver Street",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "answer": "D",
+          "quote": "When you get to the roundabout, take the first turning on the left, onto Silver Street.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e4-3",
+          "unit": 6,
+          "exercise": 4,
+          "q": "3 Melissa's house",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "answer": "C",
+          "quote": "As you approach the crossroads here, my house is the first on the corner.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e5-4",
+          "unit": 6,
+          "exercise": 5,
+          "q": "4 New Road",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "answer": "K",
+          "quote": "Then after the zebra crossing, take the first turning on your left onto New Road.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e5-5",
+          "unit": 6,
+          "exercise": 5,
+          "q": "5 Sarah's house",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "answer": "I",
+          "quote": "Sarah's house is the second house after the bridge. That's on the right; there are shops on the left.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e5-6",
+          "unit": 6,
+          "exercise": 5,
+          "q": "6 Oak Avenue",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "answer": "B",
+          "quote": "Go straight ahead at the roundabout and then take the first turning on the right, Oak Avenue.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e6-1",
+          "unit": 6,
+          "exercise": 6,
+          "q": "(Question 1) Then, you need to turn left at the traffic lights and then take a sharp right onto Main Street. You can also go straight on here, past the surgery, but I usually drive down Main Street.",
+          "options": [],
+          "answer": "You can also go straight on here",
+          "quote": "You can also go straight on here, past the surgery, but I usually drive down Main Street.",
+          "type": "other"
+        },
+        {
+          "id": "u6-e6-4",
+          "unit": 6,
+          "exercise": 6,
+          "q": "(Question 4) Again, you need to turn right onto Maple Avenue, and up to the lights. Instead of turning left here, turn right, with the park on your left.",
+          "options": [],
+          "answer": "Instead of turning left here",
+          "quote": "Instead of turning left here, turn right, with the park on your left.",
+          "type": "other"
+        },
+        {
+          "id": "u6-e6-5",
+          "unit": 6,
+          "exercise": 6,
+          "q": "(Question 5) Drive along New Road until you reach the bridge. Sarah's house is the second house after the bridge. That's on the right; there are shops on the left.",
+          "options": [],
+          "answer": "there are shops on the left.",
+          "quote": "Drive along New Road until you reach the bridge. Sarah's house is the second house after the bridge. That's on the right; there are shops on the left.",
+          "type": "other"
+        },
+        {
+          "id": "u6-e7-1",
+          "unit": 6,
+          "exercise": 7,
+          "q": "1",
+          "options": [
+            "A art gallery",
+            "B cinema",
+            "C live music",
+            "D car park",
+            "E restaurants",
+            "F exhibition centre",
+            "G Arena",
+            "H shopping centre"
+          ],
+          "answer": "F",
+          "quote": "It's right at the end, after you pass the art gallery on the right.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e7-2",
+          "unit": 6,
+          "exercise": 7,
+          "q": "2",
+          "options": [
+            "A art gallery",
+            "B cinema",
+            "C live music",
+            "D car park",
+            "E restaurants",
+            "F exhibition centre",
+            "G Arena",
+            "H shopping centre"
+          ],
+          "answer": "A",
+          "quote": "There used to be a cinema here, but they moved it when they finished building the Arena.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e7-3",
+          "unit": 6,
+          "exercise": 7,
+          "q": "3",
+          "options": [
+            "A art gallery",
+            "B cinema",
+            "C live music",
+            "D car park",
+            "E restaurants",
+            "F exhibition centre",
+            "G Arena",
+            "H shopping centre"
+          ],
+          "answer": "H",
+          "quote": "after we've had a coffee, to get into the Arena we just need to go through the shopping centre, which will be on our right once we go back down Main Avenue.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e7-4",
+          "unit": 6,
+          "exercise": 7,
+          "q": "4",
+          "options": [
+            "A art gallery",
+            "B cinema",
+            "C live music",
+            "D car park",
+            "E restaurants",
+            "F exhibition centre",
+            "G Arena",
+            "H shopping centre"
+          ],
+          "answer": "G",
+          "quote": "as the Arena is the other side of it.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e9-1",
+          "unit": 6,
+          "exercise": 9,
+          "q": "1",
+          "options": [],
+          "answer": "diving",
+          "quote": "in front of the beach, we have an area reserved for diving.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e9-2",
+          "unit": 6,
+          "exercise": 9,
+          "q": "2",
+          "options": [],
+          "answer": "badminton",
+          "quote": "just behind the beach you can practise badminton in the large building.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e9-3",
+          "unit": 6,
+          "exercise": 9,
+          "q": "3",
+          "options": [],
+          "answer": "basketball",
+          "quote": "now you can play it on the court behind the building.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e9-4",
+          "unit": 6,
+          "exercise": 9,
+          "q": "4",
+          "options": [],
+          "answer": "swimming",
+          "quote": "this part of the lake which is perfect for swimming",
+          "type": "map"
+        },
+        {
+          "id": "u6-e9-5",
+          "unit": 6,
+          "exercise": 9,
+          "q": "5",
+          "options": [],
+          "answer": "cycling",
+          "quote": "just across the lake, a track for cycling.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e9-6",
+          "unit": 6,
+          "exercise": 9,
+          "q": "6",
+          "options": [],
+          "answer": "football",
+          "quote": "On our left, you can see there's a football field.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e9-7",
+          "unit": 6,
+          "exercise": 9,
+          "q": "7",
+          "options": [],
+          "answer": "table tennis",
+          "quote": "It also has some table tennis tables, so you can go there and have a game if the weather turns bad.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e10-1",
+          "unit": 6,
+          "exercise": 10,
+          "q": "1 tickets on sale here",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "answer": "J",
+          "quote": "The gift shop will be where tickets are on sale and therefore needs to be near the entrance.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e10-2",
+          "unit": 6,
+          "exercise": 10,
+          "q": "2 picnic field",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "answer": "L",
+          "quote": "There will also be a picnic field behind the cafe for the warmer months. It's the area just to the right of the cafe as you look at the map.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e10-3",
+          "unit": 6,
+          "exercise": 10,
+          "q": "3 barbecue area",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "answer": "M",
+          "quote": "in the bottom right-hand corner of the picnic field we're planning to have a barbecue area",
+          "type": "map"
+        },
+        {
+          "id": "u6-e10-4",
+          "unit": 6,
+          "exercise": 10,
+          "q": "4 Tree Tops Challenge",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "answer": "I",
+          "quote": "To the west of the gift shop is where the Tree Tops Challenge will take place.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e10-5",
+          "unit": 6,
+          "exercise": 10,
+          "q": "5 playground for young children",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "answer": "B",
+          "quote": "The young children's playground will have a fence around it, making it safer and keeping them away from the lake.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e10-6",
+          "unit": 6,
+          "exercise": 10,
+          "q": "6 indoor play area",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "answer": "F",
+          "quote": "The indoor play area, only for the very young, will be on the east side of the farm, near the cafe and just inside the picnic area.",
+          "type": "map"
+        },
+        {
+          "id": "u6-e10-7",
+          "unit": 6,
+          "exercise": 10,
+          "q": "7 sheep",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "answer": "G",
+          "quote": "The sheep will be in this first area on the right here, directly opposite the pigs",
+          "type": "map"
+        },
+        {
+          "id": "u6-e10-8",
+          "unit": 6,
+          "exercise": 10,
+          "q": "8 goats",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "answer": "E",
+          "quote": "and the goats will go at the very end there.",
+          "type": "map"
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "title": "FAME AND THE MEDIA",
+      "items": [
+        {
+          "id": "7-2-1",
+          "unit": 7,
+          "exercise": 2,
+          "q": "He learnt how to play a variety of instruments: 1 ______, guitar, drums and trumpet.",
+          "options": [],
+          "answer": "piano",
+          "quote": "not only learnt how to play the piano as well, but also mastered the drums and even the trumpet!",
+          "type": "fill"
+        },
+        {
+          "id": "7-2-2",
+          "unit": 7,
+          "exercise": 2,
+          "q": "He entered talent 2 ______ in his home town and his mother posted some videos on YouTube.",
+          "options": [],
+          "answer": "competitions",
+          "quote": "his mother used to arrange for him to take part in local competitions. He came second in one",
+          "type": "fill"
+        },
+        {
+          "id": "7-2-3",
+          "unit": 7,
+          "exercise": 2,
+          "q": "The YouTube clips brought him a lot of 3 ______.",
+          "options": [],
+          "answer": "fans",
+          "quote": "these attracted a number of fans who started following him",
+          "type": "fill"
+        },
+        {
+          "id": "7-2-4",
+          "unit": 7,
+          "exercise": 2,
+          "q": "He was discovered by a 4 ______.",
+          "options": [],
+          "answer": "music executive",
+          "quote": "His big break came when a music executive came across these videos by accident",
+          "type": "fill"
+        },
+        {
+          "id": "7-2-5",
+          "unit": 7,
+          "exercise": 2,
+          "q": "He signed a recording 5 ______ and became a 6 ______.",
+          "options": [],
+          "answer": "contract",
+          "quote": "gave the teenager a contract with his recording company.",
+          "type": "fill"
+        },
+        {
+          "id": "7-2-6",
+          "unit": 7,
+          "exercise": 2,
+          "q": "He signed a recording 5 ______ and became a 6 ______.",
+          "options": [],
+          "answer": "(global) superstar",
+          "quote": "He shot to fame in just two years and is now a global superstar",
+          "type": "fill"
+        },
+        {
+          "id": "7-3-1",
+          "unit": 7,
+          "exercise": 3,
+          "q": "Were the words in the recording exactly the same as the words in the flow-chart?",
+          "options": [],
+          "answer": "No",
+          "quote": "he taught himself how to play a whole selection of musical instruments",
+          "type": "other"
+        },
+        {
+          "id": "7-3-2",
+          "unit": 7,
+          "exercise": 3,
+          "q": "Was there extra information in the listening which you didn't need to use and which might have led you to give the wrong answer?",
+          "options": [],
+          "answer": "Yes",
+          "quote": "One day he hopes to learn the violin.",
+          "type": "other"
+        },
+        {
+          "id": "7-4-1",
+          "unit": 7,
+          "exercise": 4,
+          "q": "I wouldn't like to be famous. I would hate people to 1 ______ me all the time.",
+          "options": [],
+          "answer": "verb",
+          "quote": "I would hate people to recognise me all the time.",
+          "type": "fill"
+        },
+        {
+          "id": "7-4-2",
+          "unit": 7,
+          "exercise": 4,
+          "q": "You would always be followed by 2 ______ and never able to have a private life.",
+          "options": [],
+          "answer": "noun",
+          "quote": "You would always be followed by journalists and never able to have a private life.",
+          "type": "fill"
+        },
+        {
+          "id": "7-4-3",
+          "unit": 7,
+          "exercise": 4,
+          "q": "Being followed on a good day, when you've been to the hairdresser and are wearing your best jeans, is perhaps 3 ______, but can you imagine how it would make you feel on a bad day?",
+          "options": [],
+          "answer": "adjective",
+          "quote": "Being followed on a good day, when you've been to the hairdresser and are wearing your best jeans, is perhaps acceptable",
+          "type": "fill"
+        },
+        {
+          "id": "7-4-4",
+          "unit": 7,
+          "exercise": 4,
+          "q": "I would love to be famous. I would adore all the 4 ______ and the special treatment.",
+          "options": [],
+          "answer": "noun",
+          "quote": "I would adore all the attention and the special treatment.",
+          "type": "fill"
+        },
+        {
+          "id": "7-4-5",
+          "unit": 7,
+          "exercise": 4,
+          "q": "Everywhere I went, people would know my name and I wouldn't need to 5 ______ any more.",
+          "options": [],
+          "answer": "verb",
+          "quote": "Everywhere I went, people would know my name and I wouldn't need to queue any more.",
+          "type": "fill"
+        },
+        {
+          "id": "7-4-6",
+          "unit": 7,
+          "exercise": 4,
+          "q": "The best part, though, would be meeting other famous people. I can imagine that would be so 6 ______.",
+          "options": [],
+          "answer": "adjective",
+          "quote": "I can imagine that would be so interesting.",
+          "type": "fill"
+        },
+        {
+          "id": "7-4-7",
+          "unit": 7,
+          "exercise": 4,
+          "q": "They would come to my 7 ______ yacht and I would 8 ______ their mansions.",
+          "options": [],
+          "answer": "adjective",
+          "quote": "They would come to my private yacht",
+          "type": "fill"
+        },
+        {
+          "id": "7-4-8",
+          "unit": 7,
+          "exercise": 4,
+          "q": "They would come to my 7 ______ yacht and I would 8 ______ their mansions.",
+          "options": [],
+          "answer": "verb",
+          "quote": "I would visit their mansions.",
+          "type": "fill"
+        },
+        {
+          "id": "7-5-1",
+          "unit": 7,
+          "exercise": 5,
+          "q": "I wouldn't like to be famous. I would hate people to 1 ______ me all the time.",
+          "options": [],
+          "answer": "recognise",
+          "quote": "I would hate people to recognise me all the time.",
+          "type": "fill"
+        },
+        {
+          "id": "7-5-2",
+          "unit": 7,
+          "exercise": 5,
+          "q": "You would always be followed by 2 ______ and never able to have a private life.",
+          "options": [],
+          "answer": "journalists",
+          "quote": "You would always be followed by journalists and never able to have a private life.",
+          "type": "fill"
+        },
+        {
+          "id": "7-5-3",
+          "unit": 7,
+          "exercise": 5,
+          "q": "Being followed on a good day, when you've been to the hairdresser and are wearing your best jeans, is perhaps 3 ______, but can you imagine how it would make you feel on a bad day?",
+          "options": [],
+          "answer": "acceptable",
+          "quote": "Being followed on a good day, when you've been to the hairdresser and are wearing your best jeans, is perhaps acceptable",
+          "type": "fill"
+        },
+        {
+          "id": "7-5-4",
+          "unit": 7,
+          "exercise": 5,
+          "q": "I would love to be famous. I would adore all the 4 ______ and the special treatment.",
+          "options": [],
+          "answer": "attention",
+          "quote": "I would adore all the attention and the special treatment.",
+          "type": "fill"
+        },
+        {
+          "id": "7-5-5",
+          "unit": 7,
+          "exercise": 5,
+          "q": "Everywhere I went, people would know my name and I wouldn't need to 5 ______ any more.",
+          "options": [],
+          "answer": "queue",
+          "quote": "Everywhere I went, people would know my name and I wouldn't need to queue any more.",
+          "type": "fill"
+        },
+        {
+          "id": "7-5-6",
+          "unit": 7,
+          "exercise": 5,
+          "q": "The best part, though, would be meeting other famous people. I can imagine that would be so 6 ______.",
+          "options": [],
+          "answer": "interesting",
+          "quote": "I can imagine that would be so interesting.",
+          "type": "fill"
+        },
+        {
+          "id": "7-5-7",
+          "unit": 7,
+          "exercise": 5,
+          "q": "They would come to my 7 ______ yacht and I would 8 ______ their mansions.",
+          "options": [],
+          "answer": "private",
+          "quote": "They would come to my private yacht",
+          "type": "fill"
+        },
+        {
+          "id": "7-5-8",
+          "unit": 7,
+          "exercise": 5,
+          "q": "They would come to my 7 ______ yacht and I would 8 ______ their mansions.",
+          "options": [],
+          "answer": "visit",
+          "quote": "I would visit their mansions.",
+          "type": "fill"
+        },
+        {
+          "id": "7-6-1",
+          "unit": 7,
+          "exercise": 6,
+          "q": "Find something you like doing and 1 ______ at becoming the best in that particular skill.",
+          "options": [],
+          "answer": "verb",
+          "quote": "Choose something you enjoy and then work hard at doing well in that area.",
+          "type": "fill"
+        },
+        {
+          "id": "7-6-2",
+          "unit": 7,
+          "exercise": 6,
+          "q": "Study 2 ______ and try to learn as much as possible.",
+          "options": [],
+          "answer": "noun or adverb",
+          "quote": "Well, a good way to be the best is to learn from the experts.",
+          "type": "fill"
+        },
+        {
+          "id": "7-6-3",
+          "unit": 7,
+          "exercise": 6,
+          "q": "Create 3 ______ and market yourself. You need to be able to sell yourself. Social media is a great way to do this these days.",
+          "options": [],
+          "answer": "noun",
+          "quote": "You have to make opportunities for yourself.",
+          "type": "fill"
+        },
+        {
+          "id": "7-6-4",
+          "unit": 7,
+          "exercise": 6,
+          "q": "Don't worry if sometimes you 4 ______. You can learn from the experience.",
+          "options": [],
+          "answer": "verb",
+          "quote": "People who fail at some point often say that the experience has been a great lesson",
+          "type": "fill"
+        },
+        {
+          "id": "7-7-1",
+          "unit": 7,
+          "exercise": 7,
+          "q": "Find something you like doing and 1 ______ at becoming the best in that particular skill.",
+          "options": [],
+          "answer": "work (hard)",
+          "quote": "Choose something you enjoy and then work hard at doing well in that area.",
+          "type": "fill"
+        },
+        {
+          "id": "7-7-2",
+          "unit": 7,
+          "exercise": 7,
+          "q": "Study 2 ______ and try to learn as much as possible.",
+          "options": [],
+          "answer": "(the) experts",
+          "quote": "Well, a good way to be the best is to learn from the experts.",
+          "type": "fill"
+        },
+        {
+          "id": "7-7-3",
+          "unit": 7,
+          "exercise": 7,
+          "q": "Create 3 ______ and market yourself. You need to be able to sell yourself. Social media is a great way to do this these days.",
+          "options": [],
+          "answer": "opportunities",
+          "quote": "You have to make opportunities for yourself.",
+          "type": "fill"
+        },
+        {
+          "id": "7-7-4",
+          "unit": 7,
+          "exercise": 7,
+          "q": "Don't worry if sometimes you 4 ______. You can learn from the experience.",
+          "options": [],
+          "answer": "fail",
+          "quote": "People who fail at some point often say that the experience has been a great lesson",
+          "type": "fill"
+        },
+        {
+          "id": "7-8-1",
+          "unit": 7,
+          "exercise": 8,
+          "q": "Most camcorders can perform all necessary tasks using automatic functions. But for a more professional result, you must also learn how to use the 1 ______ controls.",
+          "options": [],
+          "answer": "adjective",
+          "quote": "you should have some knowledge of the camcorder's manual functions too.",
+          "type": "fill"
+        },
+        {
+          "id": "7-8-2",
+          "unit": 7,
+          "exercise": 8,
+          "q": "The Focus function on the camera is very 2 ______.",
+          "options": [],
+          "answer": "adjective",
+          "quote": "It's a particularly useful function if used correctly.",
+          "type": "fill"
+        },
+        {
+          "id": "7-8-3",
+          "unit": 7,
+          "exercise": 8,
+          "q": "You need to turn the focus ring one way or the other, depending on whether the object you want to film is 3 ______ or further away.",
+          "options": [],
+          "answer": "adjective",
+          "quote": "clockwise for a closer focus.",
+          "type": "fill"
+        },
+        {
+          "id": "7-8-4",
+          "unit": 7,
+          "exercise": 8,
+          "q": "The Iris is an adjustable opening (aperture) which controls the amount of 4 ______ coming through the lens (the exposure).",
+          "options": [],
+          "answer": "noun",
+          "quote": "It manages how much light appears through the lens, through the adjustable opening called the aperture.",
+          "type": "fill"
+        },
+        {
+          "id": "7-8-5",
+          "unit": 7,
+          "exercise": 8,
+          "q": "As you open the iris, more light comes in and the picture appears 5 ______.",
+          "options": [],
+          "answer": "adjective",
+          "quote": "As you let more light into the shot, it naturally becomes brighter.",
+          "type": "fill"
+        },
+        {
+          "id": "7-8-6",
+          "unit": 7,
+          "exercise": 8,
+          "q": "Finally, the Zoom is a very 6 ______ manual function and therefore often over-used.",
+          "options": [],
+          "answer": "adjective",
+          "quote": "this very popular feature can be a really useful tool.",
+          "type": "fill"
+        },
+        {
+          "id": "7-8-7",
+          "unit": 7,
+          "exercise": 8,
+          "q": "This feature moves your shot closer or further away from the subject. For 7 ______ zooms a tripod is recommended.",
+          "options": [],
+          "answer": "adjective",
+          "quote": "whilst shooting a long zoom, you use a tripod.",
+          "type": "fill"
+        },
+        {
+          "id": "7-10-1",
+          "unit": 7,
+          "exercise": 10,
+          "q": "Most camcorders can perform all necessary tasks using automatic functions. But for a more professional result, you must also learn how to use the 1 ______ controls.",
+          "options": [
+            "A bigger",
+            "B brighter",
+            "C closer",
+            "D important",
+            "E light",
+            "F long",
+            "G manual",
+            "H popular",
+            "I short",
+            "J useful"
+          ],
+          "answer": "G manual",
+          "quote": "you should have some knowledge of the camcorder's manual functions too.",
+          "type": "matching"
+        },
+        {
+          "id": "7-10-2",
+          "unit": 7,
+          "exercise": 10,
+          "q": "The Focus function on the camera is very 2 ______.",
+          "options": [
+            "A bigger",
+            "B brighter",
+            "C closer",
+            "D important",
+            "E light",
+            "F long",
+            "G manual",
+            "H popular",
+            "I short",
+            "J useful"
+          ],
+          "answer": "J useful",
+          "quote": "It's a particularly useful function if used correctly.",
+          "type": "matching"
+        },
+        {
+          "id": "7-10-3",
+          "unit": 7,
+          "exercise": 10,
+          "q": "You need to turn the focus ring one way or the other, depending on whether the object you want to film is 3 ______ or further away.",
+          "options": [
+            "A bigger",
+            "B brighter",
+            "C closer",
+            "D important",
+            "E light",
+            "F long",
+            "G manual",
+            "H popular",
+            "I short",
+            "J useful"
+          ],
+          "answer": "C closer",
+          "quote": "clockwise for a closer focus.",
+          "type": "matching"
+        },
+        {
+          "id": "7-10-4",
+          "unit": 7,
+          "exercise": 10,
+          "q": "The Iris is an adjustable opening (aperture) which controls the amount of 4 ______ coming through the lens (the exposure).",
+          "options": [
+            "A bigger",
+            "B brighter",
+            "C closer",
+            "D important",
+            "E light",
+            "F long",
+            "G manual",
+            "H popular",
+            "I short",
+            "J useful"
+          ],
+          "answer": "E light",
+          "quote": "It manages how much light appears through the lens, through the adjustable opening called the aperture.",
+          "type": "matching"
+        },
+        {
+          "id": "7-10-5",
+          "unit": 7,
+          "exercise": 10,
+          "q": "As you open the iris, more light comes in and the picture appears 5 ______.",
+          "options": [
+            "A bigger",
+            "B brighter",
+            "C closer",
+            "D important",
+            "E light",
+            "F long",
+            "G manual",
+            "H popular",
+            "I short",
+            "J useful"
+          ],
+          "answer": "B brighter",
+          "quote": "As you let more light into the shot, it naturally becomes brighter.",
+          "type": "matching"
+        },
+        {
+          "id": "7-10-6",
+          "unit": 7,
+          "exercise": 10,
+          "q": "Finally, the Zoom is a very 6 ______ manual function and therefore often over-used.",
+          "options": [
+            "A bigger",
+            "B brighter",
+            "C closer",
+            "D important",
+            "E light",
+            "F long",
+            "G manual",
+            "H popular",
+            "I short",
+            "J useful"
+          ],
+          "answer": "H popular",
+          "quote": "this very popular feature can be a really useful tool.",
+          "type": "matching"
+        },
+        {
+          "id": "7-10-7",
+          "unit": 7,
+          "exercise": 10,
+          "q": "This feature moves your shot closer or further away from the subject. For 7 ______ zooms a tripod is recommended.",
+          "options": [
+            "A bigger",
+            "B brighter",
+            "C closer",
+            "D important",
+            "E light",
+            "F long",
+            "G manual",
+            "H popular",
+            "I short",
+            "J useful"
+          ],
+          "answer": "F long",
+          "quote": "whilst shooting a long zoom, you use a tripod.",
+          "type": "matching"
+        },
+        {
+          "id": "7-11-1",
+          "unit": 7,
+          "exercise": 11,
+          "q": "When deciding which type of film to make, use the 1 ______ you have among you.",
+          "options": [],
+          "answer": "talents",
+          "quote": "choose a style of film that suits the talents of the group.",
+          "type": "fill"
+        },
+        {
+          "id": "7-11-2",
+          "unit": 7,
+          "exercise": 11,
+          "q": "Make the plot of your film 2 ______.",
+          "options": [],
+          "answer": "simple",
+          "quote": "Keep it simple - the simplest ideas are often the ones that work the best.",
+          "type": "fill"
+        },
+        {
+          "id": "7-11-3",
+          "unit": 7,
+          "exercise": 11,
+          "q": "Have a 3 ______ with you at all times.",
+          "options": [],
+          "answer": "notebook",
+          "quote": "keep a notebook in your pocket and carry it everywhere.",
+          "type": "fill"
+        },
+        {
+          "id": "7-11-4",
+          "unit": 7,
+          "exercise": 11,
+          "q": "Write the screenplay: a description of the scene, the location, the actors' words, the 4 ______ and directions for the actors about what they should do.",
+          "options": [],
+          "answer": "camera movements",
+          "quote": "it should also describe the camera movements, and give directions to the actors about how they should move.",
+          "type": "fill"
+        },
+        {
+          "id": "7-11-5",
+          "unit": 7,
+          "exercise": 11,
+          "q": "Prepare a storyboard. This is a bit like a 5 ______.",
+          "options": [],
+          "answer": "comic book",
+          "quote": "This is similar to a comic-book version of your film, but without speech balloons.",
+          "type": "fill"
+        },
+        {
+          "id": "7-11-6",
+          "unit": 7,
+          "exercise": 11,
+          "q": "Choose a director. He or she is in control of the 6 ______ elements of the film.",
+          "options": [],
+          "answer": "creative",
+          "quote": "This person will have responsibility for the creative side of the project.",
+          "type": "fill"
+        },
+        {
+          "id": "7-11-7",
+          "unit": 7,
+          "exercise": 11,
+          "q": "Cast your film. One way to find actors might be to 7 ______.",
+          "options": [],
+          "answer": "advertise",
+          "quote": "Perhaps you could advertise on social media.",
+          "type": "fill"
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "title": "NATURAL WORLD",
+      "items": [
+        {
+          "id": "u8-e1-a",
+          "unit": 8,
+          "exercise": 1,
+          "q": "A",
+          "options": [
+            "Arabian leopard",
+            "blue ring octopus",
+            "mountain gorilla",
+            "Pere David's deer"
+          ],
+          "answer": "mountain gorilla",
+          "quote": "This creature is found in the mountains of Central Africa.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e1-b",
+          "unit": 8,
+          "exercise": 1,
+          "q": "B",
+          "options": [
+            "Arabian leopard",
+            "blue ring octopus",
+            "mountain gorilla",
+            "Pere David's deer"
+          ],
+          "answer": "blue ring octopus",
+          "quote": "Its name comes from the bright blue rings that show up when it's frightened.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e1-c",
+          "unit": 8,
+          "exercise": 1,
+          "q": "C",
+          "options": [
+            "Arabian leopard",
+            "blue ring octopus",
+            "mountain gorilla",
+            "Pere David's deer"
+          ],
+          "answer": "Pere David's deer",
+          "quote": "it has antlers like most deer, but it has a neck like a camel and hooves or feet like a cow.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e1-d",
+          "unit": 8,
+          "exercise": 1,
+          "q": "D",
+          "options": [
+            "Arabian leopard",
+            "blue ring octopus",
+            "mountain gorilla",
+            "Pere David's deer"
+          ],
+          "answer": "Arabian leopard",
+          "quote": "Their tails help them to balance when they are climbing or sleeping in trees.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e2-1",
+          "unit": 8,
+          "exercise": 2,
+          "q": "1",
+          "options": [
+            "Arabian leopard",
+            "blue ring octopus",
+            "mountain gorilla",
+            "Pere David's deer"
+          ],
+          "answer": "mountain gorilla",
+          "quote": "This creature is found in the mountains of Central Africa.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e2-2",
+          "unit": 8,
+          "exercise": 2,
+          "q": "2",
+          "options": [
+            "Arabian leopard",
+            "blue ring octopus",
+            "mountain gorilla",
+            "Pere David's deer"
+          ],
+          "answer": "blue ring octopus",
+          "quote": "Its name comes from the bright blue rings that show up when it's frightened.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e2-3",
+          "unit": 8,
+          "exercise": 2,
+          "q": "3",
+          "options": [
+            "Arabian leopard",
+            "blue ring octopus",
+            "mountain gorilla",
+            "Pere David's deer"
+          ],
+          "answer": "Arabian leopard",
+          "quote": "These creatures live mainly in desert areas and can survive in both mountains and valleys.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e2-4",
+          "unit": 8,
+          "exercise": 2,
+          "q": "4",
+          "options": [
+            "Arabian leopard",
+            "blue ring octopus",
+            "mountain gorilla",
+            "Pere David's deer"
+          ],
+          "answer": "Pere David's deer",
+          "quote": "it has antlers like most deer, but it has a neck like a camel and hooves or feet like a cow.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e3-1",
+          "unit": 8,
+          "exercise": 3,
+          "q": "Country of origin",
+          "options": [
+            "a What does it eat?",
+            "b Where does it come from?",
+            "c Where does it live?",
+            "d What does it look like?",
+            "e What threats does it face?"
+          ],
+          "answer": "b",
+          "quote": "They originate in Africa - Central Africa, in fact.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e3-2",
+          "unit": 8,
+          "exercise": 3,
+          "q": "Dangers",
+          "options": [
+            "a What does it eat?",
+            "b Where does it come from?",
+            "c Where does it live?",
+            "d What does it look like?",
+            "e What threats does it face?"
+          ],
+          "answer": "e",
+          "quote": "I'd like to conclude by talking about some of the threats that mountain gorillas face.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e3-3",
+          "unit": 8,
+          "exercise": 3,
+          "q": "Diet",
+          "options": [
+            "a What does it eat?",
+            "b Where does it come from?",
+            "c Where does it live?",
+            "d What does it look like?",
+            "e What threats does it face?"
+          ],
+          "answer": "a",
+          "quote": "Interestingly, mountain gorillas are herbivores. In other words, they survive on a diet of plants.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e3-4",
+          "unit": 8,
+          "exercise": 3,
+          "q": "Habitat",
+          "options": [
+            "a What does it eat?",
+            "b Where does it come from?",
+            "c Where does it live?",
+            "d What does it look like?",
+            "e What threats does it face?"
+          ],
+          "answer": "c",
+          "quote": "As you can probably guess, and as you can see in this first photo, their name reflects the environment they live in - tropical mountain forests.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e3-5",
+          "unit": 8,
+          "exercise": 3,
+          "q": "Physical description",
+          "options": [
+            "a What does it eat?",
+            "b Where does it come from?",
+            "c Where does it live?",
+            "d What does it look like?",
+            "e What threats does it face?"
+          ],
+          "answer": "d",
+          "quote": "So, I'll move on to talk about the physical features of the mountain gorilla. In other words, what it looks like.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e4-a",
+          "unit": 8,
+          "exercise": 4,
+          "q": "People are using its land for cows and sheep",
+          "options": [
+            "1 Country of origin",
+            "2 Dangers",
+            "3 Diet",
+            "4 Habitat",
+            "5 Physical description"
+          ],
+          "answer": "2",
+          "quote": "people are damaging the mountain forests where these gorillas live. They're cutting down the trees to build farms and towns.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e4-b",
+          "unit": 8,
+          "exercise": 4,
+          "q": "Mainly eats grass",
+          "options": [
+            "1 Country of origin",
+            "2 Dangers",
+            "3 Diet",
+            "4 Habitat",
+            "5 Physical description"
+          ],
+          "answer": "3",
+          "quote": "They eat mainly grass",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e4-c",
+          "unit": 8,
+          "exercise": 4,
+          "q": "Has long arms",
+          "options": [
+            "1 Country of origin",
+            "2 Dangers",
+            "3 Diet",
+            "4 Habitat",
+            "5 Physical description"
+          ],
+          "answer": "5",
+          "quote": "they have long tentacles, or arms.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e4-d",
+          "unit": 8,
+          "exercise": 4,
+          "q": "Lives on wet lands",
+          "options": [
+            "1 Country of origin",
+            "2 Dangers",
+            "3 Diet",
+            "4 Habitat",
+            "5 Physical description"
+          ],
+          "answer": "4",
+          "quote": "This strange-looking animal lives in wet areas",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e4-e",
+          "unit": 8,
+          "exercise": 4,
+          "q": "Comes from Africa",
+          "options": [
+            "1 Country of origin",
+            "2 Dangers",
+            "3 Diet",
+            "4 Habitat",
+            "5 Physical description"
+          ],
+          "answer": "1",
+          "quote": "They originate in Africa - Central Africa, in fact.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e5-1",
+          "unit": 8,
+          "exercise": 5,
+          "q": "So, now I'm going to talk a little about ...",
+          "options": [
+            "a The speaker is going to talk about a new topic and this will be the last thing he/she talks about (might be the last heading on the Notes).",
+            "b The speaker is going to talk about a new topic - which might be a new heading on the Notes.",
+            "c The speaker is going to say the same thing using different words.",
+            "d The speaker is going to give two reasons - listen carefully for both.",
+            "e Here is the first (reason) ... and here is the second (reason)."
+          ],
+          "answer": "b",
+          "quote": "So now I'm going to talk a little about where they live.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e5-2",
+          "unit": 8,
+          "exercise": 5,
+          "q": "Let's have a look at two reasons why ...",
+          "options": [
+            "a The speaker is going to talk about a new topic and this will be the last thing he/she talks about (might be the last heading on the Notes).",
+            "b The speaker is going to talk about a new topic - which might be a new heading on the Notes.",
+            "c The speaker is going to say the same thing using different words.",
+            "d The speaker is going to give two reasons - listen carefully for both.",
+            "e Here is the first (reason) ... and here is the second (reason)."
+          ],
+          "answer": "d",
+          "quote": "Let's have a look at two reasons why they're in such danger.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e5-3",
+          "unit": 8,
+          "exercise": 5,
+          "q": "So, I'll move on to talk about ...",
+          "options": [
+            "a The speaker is going to talk about a new topic and this will be the last thing he/she talks about (might be the last heading on the Notes).",
+            "b The speaker is going to talk about a new topic - which might be a new heading on the Notes.",
+            "c The speaker is going to say the same thing using different words.",
+            "d The speaker is going to give two reasons - listen carefully for both.",
+            "e Here is the first (reason) ... and here is the second (reason)."
+          ],
+          "answer": "b",
+          "quote": "So, I'll move on to talk about the physical features of the mountain gorilla.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e5-4",
+          "unit": 8,
+          "exercise": 5,
+          "q": "Firstly ... Secondly ...",
+          "options": [
+            "a The speaker is going to talk about a new topic and this will be the last thing he/she talks about (might be the last heading on the Notes).",
+            "b The speaker is going to talk about a new topic - which might be a new heading on the Notes.",
+            "c The speaker is going to say the same thing using different words.",
+            "d The speaker is going to give two reasons - listen carefully for both.",
+            "e Here is the first (reason) ... and here is the second (reason)."
+          ],
+          "answer": "e",
+          "quote": "Firstly, people are damaging the mountain forests where these gorillas live. ... Secondly, gorillas are also suffering as a result of hunting.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e5-5",
+          "unit": 8,
+          "exercise": 5,
+          "q": "I'd like to conclude by talking about ...",
+          "options": [
+            "a The speaker is going to talk about a new topic and this will be the last thing he/she talks about (might be the last heading on the Notes).",
+            "b The speaker is going to talk about a new topic - which might be a new heading on the Notes.",
+            "c The speaker is going to say the same thing using different words.",
+            "d The speaker is going to give two reasons - listen carefully for both.",
+            "e Here is the first (reason) ... and here is the second (reason)."
+          ],
+          "answer": "a",
+          "quote": "I'd like to conclude by talking about some of the threats that mountain gorillas face.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e5-6",
+          "unit": 8,
+          "exercise": 5,
+          "q": "In other words ...",
+          "options": [
+            "a The speaker is going to talk about a new topic and this will be the last thing he/she talks about (might be the last heading on the Notes).",
+            "b The speaker is going to talk about a new topic - which might be a new heading on the Notes.",
+            "c The speaker is going to say the same thing using different words.",
+            "d The speaker is going to give two reasons - listen carefully for both.",
+            "e Here is the first (reason) ... and here is the second (reason)."
+          ],
+          "answer": "c",
+          "quote": "In other words, what it looks like.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e7-1",
+          "unit": 8,
+          "exercise": 7,
+          "q": "Builds a nest on the 1 ______",
+          "options": [
+            "a a colour",
+            "b something gorillas need to eat or drink",
+            "c something bad for gorillas",
+            "d a name",
+            "e the name of a place"
+          ],
+          "answer": "e",
+          "quote": "mountain gorillas make them on the ground instead.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e7-2",
+          "unit": 8,
+          "exercise": 7,
+          "q": "Older males have a 2 ______ coloured coat",
+          "options": [
+            "a a colour",
+            "b something gorillas need to eat or drink",
+            "c something bad for gorillas",
+            "d a name",
+            "e the name of a place"
+          ],
+          "answer": "a",
+          "quote": "As you can see, his coat is grey.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e7-3",
+          "unit": 8,
+          "exercise": 7,
+          "q": "Younger males are called 3 ______",
+          "options": [
+            "a a colour",
+            "b something gorillas need to eat or drink",
+            "c something bad for gorillas",
+            "d a name",
+            "e the name of a place"
+          ],
+          "answer": "d",
+          "quote": "Younger male gorillas are called blackbacks.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e7-4",
+          "unit": 8,
+          "exercise": 7,
+          "q": "Plants provide the 4 ______ they require",
+          "options": [
+            "a a colour",
+            "b something gorillas need to eat or drink",
+            "c something bad for gorillas",
+            "d a name",
+            "e the name of a place"
+          ],
+          "answer": "b",
+          "quote": "It appears they get all the water they need from plants.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e7-5",
+          "unit": 8,
+          "exercise": 7,
+          "q": "Dangers for gorillas: • 5 ______",
+          "options": [
+            "a a colour",
+            "b something gorillas need to eat or drink",
+            "c something bad for gorillas",
+            "d a name",
+            "e the name of a place"
+          ],
+          "answer": "c",
+          "quote": "Secondly, gorillas are also suffering as a result of hunting.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e8-1",
+          "unit": 8,
+          "exercise": 8,
+          "q": "So, now I'm going to talk a little about ...",
+          "options": [],
+          "answer": "Heard",
+          "quote": "So now I'm going to talk a little about where they live.",
+          "type": "other"
+        },
+        {
+          "id": "u8-e8-2",
+          "unit": 8,
+          "exercise": 8,
+          "q": "Let's have a look at two reasons why ...",
+          "options": [],
+          "answer": "Heard",
+          "quote": "Let's have a look at two reasons why they're in such danger.",
+          "type": "other"
+        },
+        {
+          "id": "u8-e8-3",
+          "unit": 8,
+          "exercise": 8,
+          "q": "So, I'll move on to talk about ...",
+          "options": [],
+          "answer": "Heard",
+          "quote": "So, I'll move on to talk about the physical features of the mountain gorilla.",
+          "type": "other"
+        },
+        {
+          "id": "u8-e8-4",
+          "unit": 8,
+          "exercise": 8,
+          "q": "Firstly ... Secondly ...",
+          "options": [],
+          "answer": "Heard",
+          "quote": "Firstly, people are damaging the mountain forests where these gorillas live. ... Secondly, gorillas are also suffering as a result of hunting.",
+          "type": "other"
+        },
+        {
+          "id": "u8-e8-5",
+          "unit": 8,
+          "exercise": 8,
+          "q": "I'd like to conclude by talking about ...",
+          "options": [],
+          "answer": "Heard",
+          "quote": "I'd like to conclude by talking about some of the threats that mountain gorillas face.",
+          "type": "other"
+        },
+        {
+          "id": "u8-e8-6",
+          "unit": 8,
+          "exercise": 8,
+          "q": "In other words ...",
+          "options": [],
+          "answer": "Heard",
+          "quote": "In other words, what it looks like.",
+          "type": "other"
+        },
+        {
+          "id": "u8-e9-1",
+          "unit": 8,
+          "exercise": 9,
+          "q": "Builds a nest on the 1 ______",
+          "options": [],
+          "answer": "ground",
+          "quote": "mountain gorillas make them on the ground instead.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e9-2",
+          "unit": 8,
+          "exercise": 9,
+          "q": "Older males have a 2 ______ coloured coat",
+          "options": [],
+          "answer": "grey",
+          "quote": "As you can see, his coat is grey.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e9-3",
+          "unit": 8,
+          "exercise": 9,
+          "q": "Younger males are called 3 ______",
+          "options": [],
+          "answer": "blackbacks / black backs",
+          "quote": "Younger male gorillas are called blackbacks.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e9-4",
+          "unit": 8,
+          "exercise": 9,
+          "q": "Plants provide the 4 ______ they require",
+          "options": [],
+          "answer": "water",
+          "quote": "It appears they get all the water they need from plants.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e9-5",
+          "unit": 8,
+          "exercise": 9,
+          "q": "Dangers for gorillas: • 5 ______",
+          "options": [],
+          "answer": "Hunting",
+          "quote": "Secondly, gorillas are also suffering as a result of hunting.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e10-1",
+          "unit": 8,
+          "exercise": 10,
+          "q": "was introduced into the UK at the beginning of the 1 ______ century",
+          "options": [
+            "a How much does it weigh?",
+            "b What colour is the throat of the male?",
+            "c What part of its body is flat?",
+            "d When did it come to Britain?",
+            "e What kind of animals does it eat?",
+            "f How much money has been spent on control measures?"
+          ],
+          "answer": "d",
+          "quote": "it was brought to Britain in the early 19th century",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e10-2",
+          "unit": 8,
+          "exercise": 10,
+          "q": "female weighs up to 2 ______ grams",
+          "options": [
+            "a How much does it weigh?",
+            "b What colour is the throat of the male?",
+            "c What part of its body is flat?",
+            "d When did it come to Britain?",
+            "e What kind of animals does it eat?",
+            "f How much money has been spent on control measures?"
+          ],
+          "answer": "a",
+          "quote": "they can weigh up to 750 grams",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e10-3",
+          "unit": 8,
+          "exercise": 10,
+          "q": "has a flat 3 ______",
+          "options": [
+            "a How much does it weigh?",
+            "b What colour is the throat of the male?",
+            "c What part of its body is flat?",
+            "d When did it come to Britain?",
+            "e What kind of animals does it eat?",
+            "f How much money has been spent on control measures?"
+          ],
+          "answer": "c",
+          "quote": "Take a look at its head - it's really broad and flat, isn't it?",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e10-4",
+          "unit": 8,
+          "exercise": 10,
+          "q": "male frog has a 4 ______ coloured throat",
+          "options": [
+            "a How much does it weigh?",
+            "b What colour is the throat of the male?",
+            "c What part of its body is flat?",
+            "d When did it come to Britain?",
+            "e What kind of animals does it eat?",
+            "f How much money has been spent on control measures?"
+          ],
+          "answer": "b",
+          "quote": "the male's throat is yellow",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e10-5",
+          "unit": 8,
+          "exercise": 10,
+          "q": "eats the food of native British frogs - insects, fish, birds and animals including 5 ______ - and also eats the frogs themselves!",
+          "options": [
+            "a How much does it weigh?",
+            "b What colour is the throat of the male?",
+            "c What part of its body is flat?",
+            "d When did it come to Britain?",
+            "e What kind of animals does it eat?",
+            "f How much money has been spent on control measures?"
+          ],
+          "answer": "e",
+          "quote": "they eat insects, fish and have even been known to eat birds and snakes!",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e10-6",
+          "unit": 8,
+          "exercise": 10,
+          "q": "financial cost - a total of £ 6 ______ already spent on research into American bullfrogs",
+          "options": [
+            "a How much does it weigh?",
+            "b What colour is the throat of the male?",
+            "c What part of its body is flat?",
+            "d When did it come to Britain?",
+            "e What kind of animals does it eat?",
+            "f How much money has been spent on control measures?"
+          ],
+          "answer": "f",
+          "quote": "Around £100,000 has been spent monitoring the American bullfrog in the wild.",
+          "type": "matching"
+        },
+        {
+          "id": "u8-e11-1",
+          "unit": 8,
+          "exercise": 11,
+          "q": "was introduced into the UK at the beginning of the 1 ______ century",
+          "options": [],
+          "answer": "19th / nineteenth",
+          "quote": "it was brought to Britain in the early 19th century",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e11-2",
+          "unit": 8,
+          "exercise": 11,
+          "q": "female weighs up to 2 ______ grams",
+          "options": [],
+          "answer": "750 / seven hundred and fifty",
+          "quote": "they can weigh up to 750 grams",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e11-3",
+          "unit": 8,
+          "exercise": 11,
+          "q": "has a flat 3 ______",
+          "options": [],
+          "answer": "head",
+          "quote": "Take a look at its head - it's really broad and flat, isn't it?",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e11-4",
+          "unit": 8,
+          "exercise": 11,
+          "q": "male frog has a 4 ______ coloured throat",
+          "options": [],
+          "answer": "yellow",
+          "quote": "the male's throat is yellow",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e11-5",
+          "unit": 8,
+          "exercise": 11,
+          "q": "eats the food of native British frogs - insects, fish, birds and animals including 5 ______ - and also eats the frogs themselves!",
+          "options": [],
+          "answer": "snakes",
+          "quote": "they eat insects, fish and have even been known to eat birds and snakes!",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e11-6",
+          "unit": 8,
+          "exercise": 11,
+          "q": "financial cost - a total of £ 6 ______ already spent on research into American bullfrogs",
+          "options": [],
+          "answer": "100,000 / one hundred thousand",
+          "quote": "Around £100,000 has been spent monitoring the American bullfrog in the wild.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e13-1",
+          "unit": 8,
+          "exercise": 13,
+          "q": "Most dangerous box jellyfish found in the sea near 1 ______",
+          "options": [],
+          "answer": "Australia",
+          "quote": "the most dangerous ones are found in the oceans around Australia.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e13-2",
+          "unit": 8,
+          "exercise": 13,
+          "q": "Tentacles grow up to 2 ______ metres in length",
+          "options": [],
+          "answer": "3 / three",
+          "quote": "these tentacles can grow to a length of three metres!",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e13-3",
+          "unit": 8,
+          "exercise": 13,
+          "q": "Has 3 ______ eyes",
+          "options": [],
+          "answer": "24 / twenty-four",
+          "quote": "that's six eyes on each of its four sides, so 24 altogether.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e13-4",
+          "unit": 8,
+          "exercise": 13,
+          "q": "when tentacles touch a human or a fish, they 4 ______ to them and deliver a strong sting",
+          "options": [],
+          "answer": "stick",
+          "quote": "If the tentacles come into contact with a fish, or a person, they stick to their skin.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e13-5",
+          "unit": 8,
+          "exercise": 13,
+          "q": "if a swimmer can't swim back to the shore because the sting has caused such great 5 ______",
+          "options": [],
+          "answer": "pain",
+          "quote": "sometimes a swimmer goes into shock and can't make it back to the beach because they are in such extreme pain.",
+          "type": "fill"
+        },
+        {
+          "id": "u8-e13-6",
+          "unit": 8,
+          "exercise": 13,
+          "q": "if vinegar not available, put 6 ______ on the skin",
+          "options": [],
+          "answer": "(sea)water",
+          "quote": "if you get stung and don't have any vinegar, you should pour seawater on the skin.",
+          "type": "fill"
+        }
+      ]
+    }
+  ]
+}
