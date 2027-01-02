@@ -1,6 +1,8 @@
 (() => {
-  const M = window.C21_MODELS, S = window.C21_SECTIONS;
-  if (!M || !S) return;
+  const M = window.C21_MODELS, raw = window.C21_SECTIONS;
+  if (!M || !raw) return;
+  // 老师说的“所有填空”是 Reading；剑21 的按范围页只保留阅读。
+  const S = { ...raw, sections: raw.sections.filter(x => x.skill === "Reading") };
   const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const $ = s => document.querySelector(s), $$ = s => Array.from(document.querySelectorAll(s));
   $("#modelList").innerHTML = M.models.map(m => `<article class="section-card" id="model-${m.id}">
